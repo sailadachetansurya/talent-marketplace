@@ -1,28 +1,49 @@
-import { useState, useEffect } from 'react';
+import { createContext, createElement, useContext, useEffect, useMemo, useState } from 'react';
 
-export const useAuth = () => {
-  const [user, setUser] = useState(null);
+const AuthContext = createContext(null);
+
+export const AuthProvider = ({ children }) => {
+  const [token, setToken] = useState(localStorage.getItem('token'));
+  const [user, setUser] = useState(() => {
+    const raw = localStorage.getItem('user');
+    return raw ? JSON.parse(raw) : null;
+  });
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    const token = localStorage.getItem('token');
-    if (token) {
-      // Decode token to get user info
-      const decoded = JSON.parse(atob(token.split('.')[1]));
-      setUser({ id: decoded.userId });
-    }
     setLoading(false);
   }, []);
 
-  const login = (token, userData) => {
-    localStorage.setItem('token', token);
+  const login = (nextToken, userData) => {
+    localStorage.setItem('token', nextToken);
+    localStorage.setItem('user', JSON.stringify(userData));
+    setToken(nextToken);
     setUser(userData);
   };
 
   const logout = () => {
     localStorage.removeItem('token');
+    localStorage.removeItem('user');
+    setToken(null);
     setUser(null);
   };
 
-  return { user, login, logout, loading };
+  const value = useMemo(() => ({
+    token,
+    user,
+    loading,
+    isAuthenticated: Boolean(token),
+    login,
+    logout
+  }), [token, user, loading]);
+
+  return createElement(AuthContext.Provider, { value }, children);
+};
+
+export const useAuth = () => {
+  const context = useContext(AuthContext);
+  if (!context) {
+    throw new Error('useAuth must be used inside AuthProvider');
+  }
+  return context;
 };

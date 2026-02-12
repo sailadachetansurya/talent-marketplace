@@ -18,7 +18,26 @@ export const authAPI = {
 
 export const projectsAPI = {
   create: (data) => api.post('/projects', data),
-  nearby: () => api.get('/projects/nearby'),
+  nearby: ({ lat, lng }) => api.get(`/projects/nearby?lat=${lat}&lng=${lng}`),
+  search: ({ q, location, lat, lng }) => {
+    const params = new URLSearchParams();
+    if (q) params.set('q', q);
+    if (location) params.set('location', location);
+    if (lat !== undefined && lng !== undefined) {
+      params.set('lat', String(lat));
+      params.set('lng', String(lng));
+    }
+    return api.get(`/projects/search?${params.toString()}`);
+  },
+  getById: (id, { lat, lng } = {}) => {
+    const params = new URLSearchParams();
+    if (lat !== undefined && lng !== undefined) {
+      params.set('lat', String(lat));
+      params.set('lng', String(lng));
+    }
+    const suffix = params.toString() ? `?${params.toString()}` : '';
+    return api.get(`/projects/${id}${suffix}`);
+  },
   myProjects: () => api.get('/projects/my-projects'),
 };
 

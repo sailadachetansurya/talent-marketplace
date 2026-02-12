@@ -20,4 +20,8 @@ userSchema.pre('save', async function(next) {
   next();
 });
 
+userSchema.methods.matchPassword = function(candidatePassword) {
+  return bcrypt.compare(candidatePassword, this.password);
+};
+
 module.exports = mongoose.model('User', userSchema);

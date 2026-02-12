@@ -1,16 +1,45 @@
 const User = require('../models/User');
 const jwt = require('jsonwebtoken');
+const { parseCoordinates } = require('../utils/geoHelpers');
+
+const getToken = (userId) => jwt.sign({ userId }, process.env.JWT_SECRET, { expiresIn: '7d' });
 
 exports.register = async (req, res) => {
   try {
-    const { name, email, password, role } = req.body;
-    const user = new User({ name, email, password, role });
+    const { name, email, password, role, location } = req.body;
+
+    if (!name || !email || !password || !role) {
+      return res.status(400).json({ error: 'name, email, password and role are required' });
+    }
+
+    const exists = await User.findOne({ email });
+    if (exists) {
+      return res.status(409).json({ error: 'Email already registered' });
+    }
+
+    const coordinates = parseCoordinates(location);
+    const user = new User({
+      name,
+      email,
+      password,
+      role,
+      ...(coordinates ? { location: { type: 'Point', coordinates } } : {})
+    });
+
     await user.save();
-    
-    const token = jwt.sign({ userId: user._id }, process.env.JWT_SECRET, { expiresIn: '7d' });
-    res.status(201).json({ token, user: { id: user._id, name, role } });
+
+    const token = getToken(user._id);
+    return res.status(201).json({
+      token,
+      user: {
+        id: user._id,
+        name: user.name,
+        role: user.role,
+        location: user.location
+      }
+    });
   } catch (error) {
-    res.status(400).json({ error: error.message });
+    return res.status(400).json({ error: error.message });
   }
 };
 
@@ -21,10 +50,18 @@ exports.login = async (req, res) => {
     if (!user || !(await user.matchPassword(password))) {
       return res.status(401).json({ error: 'Invalid credentials' });
     }
-    
-    const token = jwt.sign({ userId: user._id }, process.env.JWT_SECRET, { expiresIn: '7d' });
-    res.json({ token, user: { id: user._id, name: user.name, role: user.role } });
+
+    const token = getToken(user._id);
+    return res.json({
+      token,
+      user: {
+        id: user._id,
+        name: user.name,
+        role: user.role,
+        location: user.location
+      }
+    });
   } catch (error) {
-    res.status(400).json({ error: error.message });
+    return res.status(400).json({ error: error.message });
   }
 };
