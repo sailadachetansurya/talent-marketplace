@@ -1,5 +1,7 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import Landing from './pages/Landing';
 import Login from './pages/Login';
+import Register from './pages/Register';
 import Dashboard from './pages/Dashboard';
 import BrowseProjects from './pages/BrowseProjects';
 import { useAuth } from './hooks/useAuth';
@@ -30,7 +32,9 @@ function App() {
     <Router>
       <div className="app-shell">
         <Routes>
+          <Route path="/" element={<Landing />} />
           <Route path="/login" element={<Login />} />
+          <Route path="/register" element={<Register />} />
           <Route
             path="/dashboard"
             element={(
@@ -49,7 +53,6 @@ function App() {
           />
           <Route path="/browse" element={<BrowseProjects />} />
           <Route path="/projects/:id" element={<ProjectDetailsPage />} />
-          <Route path="/" element={<Navigate to="/dashboard" replace />} />
         </Routes>
       </div>
     </Router>

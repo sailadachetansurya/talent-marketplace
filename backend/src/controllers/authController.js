@@ -6,10 +6,10 @@ const getToken = (userId) => jwt.sign({ userId }, process.env.JWT_SECRET, { expi
 
 exports.register = async (req, res) => {
   try {
-    const { name, email, password, role, location } = req.body;
+    const { name, email, password, location } = req.body; // role removed from required fields
 
-    if (!name || !email || !password || !role) {
-      return res.status(400).json({ error: 'name, email, password and role are required' });
+    if (!name || !email || !password) {
+      return res.status(400).json({ error: 'name, email, and password are required' });
     }
 
     const exists = await User.findOne({ email });
@@ -17,13 +17,34 @@ exports.register = async (req, res) => {
       return res.status(409).json({ error: 'Email already registered' });
     }
 
-    const coordinates = parseCoordinates(location);
+    // Prepare location data
+    let locationData = { type: 'Point', coordinates: [0, 0] };
+    
+    if (location) {
+      // Check if it's the new format (country, state, city)
+      if (location.country || location.state || location.city) {
+        locationData = {
+          country: location.country || '',
+          state: location.state || '',
+          city: location.city || '',
+          type: 'Point',
+          coordinates: [0, 0]
+        };
+      } else {
+        // Legacy format with lat/lng coordinates
+        const coordinates = parseCoordinates(location);
+        if (coordinates) {
+          locationData = { type: 'Point', coordinates };
+        }
+      }
+    }
+
     const user = new User({
       name,
       email,
       password,
-      role,
-      ...(coordinates ? { location: { type: 'Point', coordinates } } : {})
+      // role: role || 'client', // Commented out - using default from model
+      location: locationData
     });
 
     await user.save();
