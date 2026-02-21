@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import PropTypes from 'prop-types';
 
 const initialState = {
   title: '',
@@ -162,5 +163,9 @@ function ProjectForm({ onSuccess }) {
     </form>
   );
 }
+
+ProjectForm.propTypes = {
+  onSuccess: PropTypes.func.isRequired
+};
 
 export default ProjectForm;

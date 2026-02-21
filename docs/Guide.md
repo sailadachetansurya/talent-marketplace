@@ -10,6 +10,25 @@
 - `GET /api/projects/search?q=python&location=nearby&lat=&lng=` - combined text + geo filtering.
 - `GET /api/projects/:id` - public project details including optional viewer distance.
 
+## Security Hardening (Latest Update)
+
+The backend now centralizes input sanitization and safer query construction:
+
+- Added shared sanitizer module: `backend/src/utils/sanitize.js`
+	- `normalizeEmail(value)`
+	- `toTrimmedString(value)`
+	- `normalizeSkillsInput(value)`
+	- `sanitizeSearchQuery(value, maxLength)`
+	- `escapeRegex(value)`
+- `authController` now validates + normalizes email before querying:
+	- Prevents constructing auth queries from raw user-controlled input.
+- `projectsController` now sanitizes create payload fields before persistence:
+	- Normalizes title, description, skills, budget, deadline.
+- Search endpoint no longer builds regex directly from raw `q`:
+	- Query string is trimmed + length-limited, then regex-escaped before `RegExp` creation.
+
+These changes reduce risk of NoSQL/operator injection and regex abuse patterns.
+
 ## Implemented Frontend Flows
 
 - Auth context with localStorage persistence for token + user profile.
@@ -22,6 +41,14 @@
 - Skill search input + location mode (`nearby` / any location).
 - Public project detail page from list click showing full project fields, location, and distance when available.
 
+## Frontend Validation Hardening (Latest Update)
+
+- Added `prop-types` runtime prop validation for key components:
+	- `ProjectDetail`, `ProjectForm`, `NearbyProjectsList`, `MyProjectsList`, `RegisterForm`
+- Replaced number parsing checks in browse flow to preferred APIs:
+	- `Number.parseFloat(...)` instead of `parseFloat(...)`
+	- `Number.isNaN(...)` instead of `isNaN(...)`
+
 ## Optional Leaflet Map
 
 The current implementation leaves a clear optional map section placeholder in browsing. You can integrate Leaflet next by adding:
@@ -30,22 +57,62 @@ The current implementation leaves a clear optional map section placeholder in br
 2. Marker rendering from nearby projects
 3. Popup links to project detail page
 
-## Run Commands
+## Command Reference
 
-### Backend
+### Install Dependencies
 
 ```bash
 cd backend
 npm install
-npm test
+
+cd ../frontend
+npm install
+```
+
+### Run Backend API (development)
+
+```bash
+cd backend
 npm run dev
 ```
 
-### Frontend
+### Run Frontend (development)
 
 ```bash
 cd frontend
-npm install
 npm run dev
+```
+
+### Run All Backend Tests
+
+```bash
+cd backend
+npm test
+```
+
+### Run a Specific Backend Test File
+
+```bash
+cd backend
+npm test -- tests/projects.api.test.js
+```
+
+### Build Frontend for Production
+
+```bash
+cd frontend
 npm run build
+```
+
+### Seed Tester User + Sample Projects
+
+```bash
+cd backend
+npm run seed:tester
+```
+
+### Start with Docker Compose
+
+```bash
+docker compose up --build
 ```

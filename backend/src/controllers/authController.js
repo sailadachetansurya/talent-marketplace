@@ -1,18 +1,20 @@
 const User = require('../models/User');
 const jwt = require('jsonwebtoken');
 const { parseCoordinates } = require('../utils/geoHelpers');
+const { normalizeEmail } = require('../utils/sanitize');
 
 const getToken = (userId) => jwt.sign({ userId }, process.env.JWT_SECRET, { expiresIn: '7d' });
 
 exports.register = async (req, res) => {
   try {
     const { name, email, password, location } = req.body; // role removed from required fields
+    const normalizedEmail = normalizeEmail(email);
 
-    if (!name || !email || !password) {
+    if (!name || !normalizedEmail || !password) {
       return res.status(400).json({ error: 'name, email, and password are required' });
     }
 
-    const exists = await User.findOne({ email });
+    const exists = await User.findOne({ email: normalizedEmail });
     if (exists) {
       return res.status(409).json({ error: 'Email already registered' });
     }
@@ -41,7 +43,7 @@ exports.register = async (req, res) => {
 
     const user = new User({
       name,
-      email,
+      email: normalizedEmail,
       password,
       // role: role || 'client', // Commented out - using default from model
       location: locationData
@@ -67,7 +69,12 @@ exports.register = async (req, res) => {
 exports.login = async (req, res) => {
   try {
     const { email, password } = req.body;
-    const user = await User.findOne({ email });
+    const normalizedEmail = normalizeEmail(email);
+    if (!normalizedEmail || typeof password !== 'string') {
+      return res.status(401).json({ error: 'Invalid credentials' });
+    }
+
+    const user = await User.findOne({ email: normalizedEmail });
     if (!user || !(await user.matchPassword(password))) {
       return res.status(401).json({ error: 'Invalid credentials' });
     }

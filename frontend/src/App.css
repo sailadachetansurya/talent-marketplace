@@ -185,8 +185,8 @@
 /* Add secondary rotating borders with teal/blue */
 .panel-animated .border-line {
   position: absolute;
-  top: 0;
   inset: 0;
+  top: 0;
   z-index: 1;
 }
 

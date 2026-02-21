@@ -10,6 +10,17 @@
 - Added new pages: My Projects and Project Details.
 - Added auth provider architecture and protected routes.
 
+## Latest Security + Validation Updates
+
+- Added shared sanitization utility at `backend/src/utils/sanitize.js`.
+- Refactored auth flow to normalize/validate email before `findOne` queries.
+- Refactored project creation to normalize/sanitize user-provided fields before `Project.create`.
+- Refactored project search to avoid unsafe regex construction from raw query text.
+- Added missing PropTypes validation across major frontend components.
+- Replaced legacy numeric checks with preferred APIs:
+	- `Number.parseFloat` over `parseFloat`
+	- `Number.isNaN` over `isNaN`
+
 ## Tests Added
 
 Backend integration tests in `backend/tests/projects.api.test.js` validate:
@@ -23,6 +34,52 @@ Backend integration tests in `backend/tests/projects.api.test.js` validate:
 
 - Backend tests: **PASS** (`4/4`).
 - Frontend build: **PASS** (`vite build`).
+
+## Command Cheat Sheet
+
+### Development
+
+```bash
+cd backend
+npm run dev
+```
+
+```bash
+cd frontend
+npm run dev
+```
+
+### Testing
+
+```bash
+cd backend
+npm test
+```
+
+```bash
+cd backend
+npm test -- tests/projects.api.test.js
+```
+
+### Build
+
+```bash
+cd frontend
+npm run build
+```
+
+### Seed Data
+
+```bash
+cd backend
+npm run seed:tester
+```
+
+### Docker
+
+```bash
+docker compose up --build
+```
 
 ## Notes
 

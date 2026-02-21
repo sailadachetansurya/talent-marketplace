@@ -77,10 +77,10 @@ function BrowseProjects() {
 	};
 
 	const handleManualLocationSubmit = () => {
-		const lat = parseFloat(manualLocation.lat);
-		const lng = parseFloat(manualLocation.lng);
+		const lat = Number.parseFloat(manualLocation.lat);
+		const lng = Number.parseFloat(manualLocation.lng);
 		
-		if (isNaN(lat) || isNaN(lng)) {
+		if (Number.isNaN(lat) || Number.isNaN(lng)) {
 			setError('Please enter valid coordinates');
 			return;
 		}

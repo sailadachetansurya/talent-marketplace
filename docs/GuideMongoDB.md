@@ -2,6 +2,16 @@
 
 This guide shows how to verify seeded/test data and inspect collections created by the app.
 
+## What changed (security + validation)
+
+Recent backend updates now sanitize/normalize important fields before database use:
+
+- Email is normalized before auth lookups.
+- Search query text is trimmed, bounded, and regex-escaped.
+- Project create payload fields are normalized before persistence.
+
+Use the checks below to confirm data shape in MongoDB after creating users/projects through the API/UI.
+
 ## 1) Start the stack
 
 Use either local services or Docker:
@@ -65,6 +75,11 @@ db.users.find(
 ).pretty()
 ```
 
+Validation checks:
+
+- `email` should be stored in normalized lowercase format.
+- `location` should remain a valid object shape used by the app.
+
 ## 7) Inspect generated projects
 
 ```javascript
@@ -73,6 +88,13 @@ db.projects.find(
   { title: 1, skills: 1, budget: 1, status: 1, location: 1, clientId: 1, createdAt: 1 }
 ).limit(10).pretty()
 ```
+
+Validation checks:
+
+- `title` and `description` are expected to be clean strings.
+- `skills` should be an array of non-empty strings.
+- `budget` should be numeric.
+- `deadline` should be stored as a valid date.
 
 Filter by tester user projects:
 
@@ -117,6 +139,25 @@ In MongoDB Compass:
 4. Use filter examples:
    - `{ "email": "tester.client@talent.local" }`
    - `{ "skills": "python" }`
+
+## 10) Useful API verification commands
+
+Run these to generate/verify data paths affected by sanitization:
+
+```bash
+cd backend
+npm test -- tests/projects.api.test.js
+```
+
+```bash
+cd backend
+npm test
+```
+
+```bash
+cd backend
+npm run seed:tester
+```
 
 ## Notes
 

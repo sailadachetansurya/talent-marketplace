@@ -1,6 +1,14 @@
 const mongoose = require('mongoose');
 const Project = require('../models/Project');
 const { parseCoordinates, getPointFromBodyOrUser, haversineDistanceKm } = require('../utils/geoHelpers');
+const {
+	toTrimmedString,
+	escapeRegex,
+	sanitizeSearchQuery,
+	normalizeSkillsInput
+} = require('../utils/sanitize');
+
+const MAX_SEARCH_LENGTH = 100;
 
 exports.createProject = async (req, res) => {
 	try {
@@ -13,7 +21,13 @@ exports.createProject = async (req, res) => {
 			location
 		} = req.body;
 
-		if (!title || !description || !budget || !deadline) {
+		const normalizedTitle = toTrimmedString(title);
+		const normalizedDescription = toTrimmedString(description);
+		const normalizedSkills = normalizeSkillsInput(skills);
+		const budgetNumber = Number(budget);
+		const deadlineDate = new Date(deadline);
+
+		if (!normalizedTitle || !normalizedDescription || !Number.isFinite(budgetNumber) || Number.isNaN(deadlineDate.getTime())) {
 			return res.status(400).json({ error: 'title, description, budget and deadline are required' });
 		}
 
@@ -22,19 +36,12 @@ exports.createProject = async (req, res) => {
 			return res.status(400).json({ error: 'Valid location is required (lng/lat)' });
 		}
 
-		const normalizedSkills = Array.isArray(skills)
-			? skills
-			: String(skills || '')
-					.split(',')
-					.map((value) => value.trim())
-					.filter(Boolean);
-
 		const project = await Project.create({
-			title,
-			description,
+			title: normalizedTitle,
+			description: normalizedDescription,
 			skills: normalizedSkills,
-			budget: Number(budget),
-			deadline,
+			budget: budgetNumber,
+			deadline: deadlineDate,
 			location: projectPoint,
 			clientId: req.user._id,
 			status: 'open'
@@ -95,10 +102,11 @@ exports.getNearbyProjects = async (req, res) => {
 
 exports.searchProjects = async (req, res) => {
 	try {
-		const q = String(req.query.q || '').trim();
+		const q = sanitizeSearchQuery(req.query.q, MAX_SEARCH_LENGTH);
 		const locationType = String(req.query.location || '').trim();
 
-		const skillRegex = q ? new RegExp(q, 'i') : null;
+		const escapedQuery = q ? escapeRegex(q) : null;
+		const skillRegex = escapedQuery ? new RegExp(escapedQuery, 'i') : null;
 
 		if (locationType === 'nearby') {
 			const location = parseCoordinates(req.query);

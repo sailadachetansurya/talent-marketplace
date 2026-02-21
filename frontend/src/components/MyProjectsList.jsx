@@ -1,3 +1,5 @@
+import PropTypes from 'prop-types';
+
 function MyProjectsList({ projects }) {
   if (!projects.length) {
     return <p className="empty-state">No projects posted</p>;
@@ -16,5 +18,17 @@ function MyProjectsList({ projects }) {
     </div>
   );
 }
+
+MyProjectsList.propTypes = {
+  projects: PropTypes.arrayOf(
+    PropTypes.shape({
+      _id: PropTypes.string.isRequired,
+      title: PropTypes.string,
+      description: PropTypes.string,
+      status: PropTypes.string,
+      budget: PropTypes.oneOfType([PropTypes.number, PropTypes.string])
+    })
+  ).isRequired
+};
 
 export default MyProjectsList;

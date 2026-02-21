@@ -1,4 +1,5 @@
 import { useState, useMemo } from 'react';
+import PropTypes from 'prop-types';
 
 const locationData = {
   'United States': {
@@ -198,5 +199,10 @@ function RegisterForm({ onSubmit, loading = false }) {
     </form>
   );
 }
+
+RegisterForm.propTypes = {
+  onSubmit: PropTypes.func.isRequired,
+  loading: PropTypes.bool
+};
 
 export default RegisterForm;

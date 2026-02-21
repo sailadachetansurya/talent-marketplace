@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import PropTypes from 'prop-types';
 
 function NearbyProjectsList({ projects }) {
   const sorted = [...projects].sort((a, b) => (a.distanceKm ?? 999999) - (b.distanceKm ?? 999999));
@@ -21,5 +22,17 @@ function NearbyProjectsList({ projects }) {
     </div>
   );
 }
+
+NearbyProjectsList.propTypes = {
+  projects: PropTypes.arrayOf(
+    PropTypes.shape({
+      _id: PropTypes.string.isRequired,
+      title: PropTypes.string,
+      description: PropTypes.string,
+      distanceKm: PropTypes.number,
+      status: PropTypes.string
+    })
+  ).isRequired
+};
 
 export default NearbyProjectsList;

@@ -1,3 +1,5 @@
+import PropTypes from 'prop-types';
+
 function ProjectDetail({ project }) {
   if (!project) {
     return <p className="helper-text">Project not found.</p>;
@@ -18,5 +20,20 @@ function ProjectDetail({ project }) {
     </section>
   );
 }
+
+ProjectDetail.propTypes = {
+  project: PropTypes.shape({
+    title: PropTypes.string,
+    description: PropTypes.string,
+    skills: PropTypes.arrayOf(PropTypes.string),
+    budget: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
+    deadline: PropTypes.oneOfType([PropTypes.string, PropTypes.instanceOf(Date)]),
+    status: PropTypes.string,
+    distanceKm: PropTypes.number,
+    location: PropTypes.shape({
+      coordinates: PropTypes.arrayOf(PropTypes.number)
+    })
+  })
+};
 
 export default ProjectDetail;
