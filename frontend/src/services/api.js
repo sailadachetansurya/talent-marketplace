@@ -1,7 +1,24 @@
 import axios from 'axios';
 
+const normalizeApiBaseUrl = (value) => {
+  const fallback = 'http://localhost:5000/api';
+  if (typeof value !== 'string' || !value.trim()) {
+    return fallback;
+  }
+
+  let normalized = value.trim();
+  normalized = normalized.replace(/([^:]\/)\/+/g, '$1');
+  normalized = normalized.replace(/\/+$/, '');
+
+  if (!normalized.toLowerCase().endsWith('/api')) {
+    normalized = `${normalized}/api`;
+  }
+
+  return normalized;
+};
+
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api',
+  baseURL: normalizeApiBaseUrl(import.meta.env.VITE_API_BASE_URL),
 });
 
 // Add token to requests

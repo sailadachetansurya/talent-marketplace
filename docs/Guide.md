@@ -116,3 +116,51 @@ npm run seed:tester
 ```bash
 docker compose up --build
 ```
+
+## Deploy on Vercel (Website UI, no terminal)
+
+This repo is deployed as **two Vercel projects** from the same Git repository:
+
+- Backend project (root directory: `backend`)
+- Frontend project (root directory: `frontend`)
+
+### 1) Import repository in Vercel
+
+1. Open Vercel dashboard.
+2. Click **Add New → Project**.
+3. Import your Git repository.
+4. Create the first project for backend (set Root Directory = `backend`).
+5. Repeat and create second project for frontend (set Root Directory = `frontend`).
+
+### 2) Backend project settings (Root: `backend`)
+
+- Framework Preset: **Other**
+- Vercel files already added in backend:
+	- `api/index.js` (serverless entry)
+	- `vercel.json` (routing/build config)
+- Environment Variables:
+	- `MONGODB_URI`
+	- `JWT_SECRET`
+
+After deploy, copy backend production URL, e.g.:
+
+`https://your-backend-project.vercel.app`
+
+### 3) Frontend project settings (Root: `frontend`)
+
+- Framework Preset: **Vite**
+- Build Command: `npm run build`
+- Output Directory: `dist`
+- Environment Variable:
+	- `VITE_API_BASE_URL=https://your-backend-project.vercel.app/api`
+
+Frontend is already configured to use:
+
+- `import.meta.env.VITE_API_BASE_URL`
+- fallback: `http://localhost:5000/api` (for local dev)
+
+### 4) Redeploy flow
+
+- Push changes to Git branch connected in Vercel.
+- Vercel auto-deploys both projects.
+- If you change env vars in UI, click **Redeploy** for the affected project.
