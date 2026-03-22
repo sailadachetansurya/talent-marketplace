@@ -96,6 +96,12 @@
   border-color: var(--warning);
 }
 
+.badge.city {
+  background: rgba(59, 130, 246, 0.12);
+  color: #93c5fd;
+  border-color: rgba(59, 130, 246, 0.45);
+}
+
 .panel {
   position: relative;
   width: 100%;

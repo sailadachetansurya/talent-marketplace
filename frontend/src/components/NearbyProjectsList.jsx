@@ -20,7 +20,7 @@ function NearbyProjectsList({ projects }) {
               <h3>{project.title}</h3>
               <VerifiedBadge verified={project.clientId?.verified} compact />
               {parsed.summary ? <p>{parsed.summary}</p> : null}
-              {parsed.preferredLocation ? <p><strong>Preferred location:</strong> {parsed.preferredLocation}</p> : null}
+              {parsed.preferredLocation ? <p><span className="badge city">City: {parsed.preferredLocation}</span></p> : null}
               {parsed.requiredSkills.length ? <p><strong>Required skills:</strong> {parsed.requiredSkills.join(', ')}</p> : null}
               <p><span className="badge">{Number(project.distanceKm || 0).toFixed(1)}km away</span></p>
               <p><span className="badge warn">{project.status || 'open'}</span></p>
