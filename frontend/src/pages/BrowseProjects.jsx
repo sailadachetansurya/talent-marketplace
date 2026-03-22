@@ -200,7 +200,7 @@ function BrowseProjects() {
 
 			<section className="panel stack">
 				<h2>Results</h2>
-				<NearbyProjectsList projects={projects} />
+				<NearbyProjectsList projects={projects} originCoordinates={coordinates} />
 			</section>
 
 			<section className="panel">
