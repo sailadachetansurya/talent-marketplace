@@ -45,6 +45,7 @@ const initialForm = {
   name: '',
   email: '',
   password: '',
+  role: 'client',
   country: '',
   state: '',
   city: ''
@@ -86,7 +87,8 @@ function RegisterForm({ onSubmit, loading = false }) {
     const payload = {
       name: form.name,
       email: form.email,
-      password: form.password
+      password: form.password,
+      role: form.role
     };
 
     // Add location if at least one field is filled
@@ -140,6 +142,14 @@ function RegisterForm({ onSubmit, loading = false }) {
           value={form.password} 
           onChange={handleChange} 
         />
+      </div>
+
+      <div className="field">
+        <label htmlFor="register-role">I am joining as</label>
+        <select id="register-role" name="role" value={form.role} onChange={handleChange}>
+          <option value="client">Client</option>
+          <option value="talent">Talent</option>
+        </select>
       </div>
 
       <div className="location-section">

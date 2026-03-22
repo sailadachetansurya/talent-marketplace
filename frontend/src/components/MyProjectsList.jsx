@@ -1,4 +1,5 @@
 import PropTypes from 'prop-types';
+import VerifiedBadge from './VerifiedBadge';
 
 function MyProjectsList({ projects }) {
   if (!projects.length) {
@@ -12,6 +13,11 @@ function MyProjectsList({ projects }) {
           <h3>{project.title}</h3>
           <p>{project.description}</p>
           <p><span className="badge success">{project.status === 'assigned' || project.status === 'completed' ? project.status : 'open'}</span></p>
+          {project.assignedTalentId ? (
+            <p>
+              Assigned to {project.assignedTalentId.name} <VerifiedBadge verified={project.assignedTalentId.verified} compact />
+            </p>
+          ) : null}
           <p>Budget: ${project.budget}</p>
         </article>
       ))}
@@ -26,7 +32,11 @@ MyProjectsList.propTypes = {
       title: PropTypes.string,
       description: PropTypes.string,
       status: PropTypes.string,
-      budget: PropTypes.oneOfType([PropTypes.number, PropTypes.string])
+      budget: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
+      assignedTalentId: PropTypes.shape({
+        name: PropTypes.string,
+        verified: PropTypes.bool
+      })
     })
   ).isRequired
 };

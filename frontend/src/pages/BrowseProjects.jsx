@@ -157,6 +157,7 @@ function BrowseProjects() {
 						<>
 							<Link className="badge" to="/dashboard">Dashboard</Link>
 							<Link className="badge" to="/my-projects">My Projects</Link>
+							<Link className="badge" to="/portfolio">Portfolio</Link>
 						</>
 					) : (
 						<>

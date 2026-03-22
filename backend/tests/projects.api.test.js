@@ -19,6 +19,20 @@ const registerUser = async ({
   return response.body;
 };
 
+const createProject = (token, payload = {}) =>
+  request(app)
+    .post('/api/projects')
+    .set('Authorization', `Bearer ${token}`)
+    .send({
+      title: 'Project Alpha',
+      description: 'Initial project scope',
+      skills: ['node', 'react'],
+      budget: 1200,
+      deadline: '2026-05-01',
+      location: { lat: 12.9716, lng: 77.5946 },
+      ...payload
+    });
+
 describe('Projects API', () => {
   beforeAll(async () => {
     process.env.JWT_SECRET = 'test-secret';
@@ -164,5 +178,114 @@ describe('Projects API', () => {
 
     expect(response.body.projects).toHaveLength(1);
     expect(response.body.projects[0].skills).toContain('python');
+  });
+
+  test('POST /api/projects/:id/proposals allows talent submission', async () => {
+    const client = await registerUser({ name: 'Client Proposal', email: 'proposal-client@test.com', role: 'client' });
+    const talent = await registerUser({ name: 'Talent Proposal', email: 'proposal-talent@test.com', role: 'talent' });
+
+    const projectResponse = await createProject(client.token).expect(201);
+    const projectId = projectResponse.body.project._id;
+
+    const response = await request(app)
+      .post(`/api/projects/${projectId}/proposals`)
+      .set('Authorization', `Bearer ${talent.token}`)
+      .field('pitch', 'I can deliver this in 7 days')
+      .field('rate', '850')
+      .expect(201);
+
+    expect(response.body.proposal.pitch).toContain('deliver');
+    expect(response.body.proposal.status).toBe('submitted');
+  });
+
+  test('GET /api/projects/:id/proposals is owner-only', async () => {
+    const client = await registerUser({ name: 'Client Owner', email: 'owner@test.com', role: 'client' });
+    const talent = await registerUser({ name: 'Talent Owner', email: 'talent-owner@test.com', role: 'talent' });
+    const outsider = await registerUser({ name: 'Client Outsider', email: 'outsider@test.com', role: 'client' });
+
+    const projectResponse = await createProject(client.token).expect(201);
+    const projectId = projectResponse.body.project._id;
+
+    await request(app)
+      .post(`/api/projects/${projectId}/proposals`)
+      .set('Authorization', `Bearer ${talent.token}`)
+      .field('pitch', 'Experienced full-stack talent')
+      .field('rate', '500')
+      .expect(201);
+
+    await request(app)
+      .get(`/api/projects/${projectId}/proposals`)
+      .set('Authorization', `Bearer ${outsider.token}`)
+      .expect(403);
+
+    const ownerView = await request(app)
+      .get(`/api/projects/${projectId}/proposals`)
+      .set('Authorization', `Bearer ${client.token}`)
+      .expect(200);
+
+    expect(ownerView.body.proposals).toHaveLength(1);
+    expect(ownerView.body.proposals[0].talentId.name).toBe('Talent Owner');
+  });
+
+  test('PUT /api/projects/:id/assign/:talentId assigns selected proposal', async () => {
+    const client = await registerUser({ name: 'Client Hire', email: 'hire-client@test.com', role: 'client' });
+    const talentA = await registerUser({ name: 'Talent A', email: 'hire-a@test.com', role: 'talent' });
+    const talentB = await registerUser({ name: 'Talent B', email: 'hire-b@test.com', role: 'talent' });
+
+    const projectResponse = await createProject(client.token, { title: 'Hire Flow Project' }).expect(201);
+    const projectId = projectResponse.body.project._id;
+
+    await request(app)
+      .post(`/api/projects/${projectId}/proposals`)
+      .set('Authorization', `Bearer ${talentA.token}`)
+      .field('pitch', 'Proposal A')
+      .field('rate', '400')
+      .expect(201);
+
+    await request(app)
+      .post(`/api/projects/${projectId}/proposals`)
+      .set('Authorization', `Bearer ${talentB.token}`)
+      .field('pitch', 'Proposal B')
+      .field('rate', '350')
+      .expect(201);
+
+    await request(app)
+      .put(`/api/projects/${projectId}/assign/${talentB.user.id}`)
+      .set('Authorization', `Bearer ${client.token}`)
+      .expect(200);
+
+    const updatedProject = await request(app)
+      .get(`/api/projects/${projectId}`)
+      .expect(200);
+
+    expect(updatedProject.body.project.status).toBe('assigned');
+    expect(String(updatedProject.body.project.assignedTalentId._id)).toBe(String(talentB.user.id));
+
+    const proposalsView = await request(app)
+      .get(`/api/projects/${projectId}/proposals`)
+      .set('Authorization', `Bearer ${client.token}`)
+      .expect(200);
+
+    const assigned = proposalsView.body.proposals.find((proposal) => proposal.talentId._id === talentB.user.id);
+    const rejected = proposalsView.body.proposals.find((proposal) => proposal.talentId._id === talentA.user.id);
+    expect(assigned.status).toBe('assigned');
+    expect(rejected.status).toBe('rejected');
+  });
+
+  test('PUT /api/users/:id/verify allows admin verification', async () => {
+    const admin = await registerUser({ name: 'Admin', email: 'admin@test.com', role: 'client' });
+    const talent = await registerUser({ name: 'Unverified Talent', email: 'verify-talent@test.com', role: 'talent' });
+
+    await mongoose.connection.collection('users').updateOne(
+      { email: 'admin@test.com' },
+      { $set: { role: 'admin' } }
+    );
+
+    const response = await request(app)
+      .put(`/api/users/${talent.user.id}/verify`)
+      .set('Authorization', `Bearer ${admin.token}`)
+      .expect(200);
+
+    expect(response.body.user.verified).toBe(true);
   });
 });

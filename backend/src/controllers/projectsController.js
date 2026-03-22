@@ -1,5 +1,6 @@
 const mongoose = require('mongoose');
 const Project = require('../models/Project');
+const Proposal = require('../models/Proposal');
 const { parseCoordinates, getPointFromBodyOrUser, haversineDistanceKm } = require('../utils/geoHelpers');
 const {
 	toTrimmedString,
@@ -56,6 +57,8 @@ exports.createProject = async (req, res) => {
 exports.getMyProjects = async (req, res) => {
 	try {
 		const projects = await Project.find({ clientId: req.user._id })
+			.populate('clientId', 'name verified role')
+			.populate('assignedTalentId', 'name verified role portfolio')
 			.sort({ createdAt: -1 })
 			.lean();
 
@@ -167,7 +170,10 @@ exports.getProjectById = async (req, res) => {
 			return res.status(400).json({ error: 'Invalid project id' });
 		}
 
-		const project = await Project.findById(id).populate('clientId', 'name location').lean();
+		const project = await Project.findById(id)
+			.populate('clientId', 'name location verified role')
+			.populate('assignedTalentId', 'name location verified role portfolio')
+			.lean();
 		if (!project) {
 			return res.status(404).json({ error: 'Project not found' });
 		}
@@ -185,6 +191,169 @@ exports.getProjectById = async (req, res) => {
 				...project,
 				distanceKm
 			}
+		});
+	} catch (error) {
+		return res.status(500).json({ error: error.message });
+	}
+};
+
+exports.submitProposal = async (req, res) => {
+	try {
+		const { id } = req.params;
+		if (!mongoose.Types.ObjectId.isValid(id)) {
+			return res.status(400).json({ error: 'Invalid project id' });
+		}
+
+		const project = await Project.findById(id);
+		if (!project) {
+			return res.status(404).json({ error: 'Project not found' });
+		}
+
+		if (String(project.clientId) === String(req.user._id)) {
+			return res.status(400).json({ error: 'Project owner cannot submit proposal' });
+		}
+
+		if (project.status !== 'open') {
+			return res.status(400).json({ error: 'Project is not open for proposals' });
+		}
+
+		const pitch = toTrimmedString(req.body.pitch);
+		const rate = Number(req.body.rate);
+		if (!pitch || !Number.isFinite(rate) || rate < 0) {
+			return res.status(400).json({ error: 'Valid pitch and rate are required' });
+		}
+
+		const uploadedPortfolio = Array.isArray(req.uploadedFileUrls) ? req.uploadedFileUrls : [];
+		const bodyPortfolio = Array.isArray(req.body.portfolio)
+			? req.body.portfolio
+			: (typeof req.body.portfolio === 'string' ? [req.body.portfolio] : []);
+		const portfolio = [...uploadedPortfolio, ...bodyPortfolio.filter((item) => typeof item === 'string' && item.trim())];
+
+		const proposal = await Proposal.create({
+			projectId: project._id,
+			talentId: req.user._id,
+			pitch,
+			rate,
+			portfolio,
+			status: 'submitted'
+		});
+
+		project.proposals = [...(project.proposals || []), proposal._id];
+		await project.save();
+
+		let distanceKm = null;
+		if (req.user?.location?.coordinates?.length === 2 && project?.location?.coordinates?.length === 2) {
+			distanceKm = Number(
+				haversineDistanceKm(req.user.location.coordinates, project.location.coordinates).toFixed(2)
+			);
+		}
+
+		return res.status(201).json({
+			proposal,
+			match: {
+				distanceKm,
+				geoAware: distanceKm !== null
+			}
+		});
+	} catch (error) {
+		if (error.code === 11000) {
+			return res.status(409).json({ error: 'You have already submitted a proposal for this project' });
+		}
+		return res.status(400).json({ error: error.message });
+	}
+};
+
+exports.getProjectProposals = async (req, res) => {
+	try {
+		const { id } = req.params;
+		if (!mongoose.Types.ObjectId.isValid(id)) {
+			return res.status(400).json({ error: 'Invalid project id' });
+		}
+
+		const project = await Project.findById(id)
+			.populate('clientId', 'name verified role')
+			.populate('assignedTalentId', 'name verified role portfolio');
+		if (!project) {
+			return res.status(404).json({ error: 'Project not found' });
+		}
+
+		const isOwner = String(project.clientId?._id || project.clientId) === String(req.user._id);
+		if (!isOwner && req.user.role !== 'admin') {
+			return res.status(403).json({ error: 'Only project owners can view proposals' });
+		}
+
+		const proposals = await Proposal.find({ projectId: id })
+			.populate('talentId', 'name email role verified portfolio location')
+			.sort({ createdAt: -1 })
+			.lean();
+
+		const normalized = proposals
+			.map((proposal) => {
+				let distanceKm = null;
+				if (proposal.talentId?.location?.coordinates?.length === 2 && project.location?.coordinates?.length === 2) {
+					distanceKm = Number(
+						haversineDistanceKm(proposal.talentId.location.coordinates, project.location.coordinates).toFixed(2)
+					);
+				}
+				return {
+					...proposal,
+					distanceKm
+				};
+			})
+			.sort((a, b) => {
+				if ((a.rate ?? Infinity) !== (b.rate ?? Infinity)) {
+					return (a.rate ?? Infinity) - (b.rate ?? Infinity);
+				}
+				return (a.distanceKm ?? Infinity) - (b.distanceKm ?? Infinity);
+			});
+
+		return res.json({
+			project,
+			proposals: normalized
+		});
+	} catch (error) {
+		return res.status(500).json({ error: error.message });
+	}
+};
+
+exports.assignTalent = async (req, res) => {
+	try {
+		const { id, talentId } = req.params;
+		if (!mongoose.Types.ObjectId.isValid(id) || !mongoose.Types.ObjectId.isValid(talentId)) {
+			return res.status(400).json({ error: 'Invalid project or talent id' });
+		}
+
+		const project = await Project.findById(id);
+		if (!project) {
+			return res.status(404).json({ error: 'Project not found' });
+		}
+
+		const isOwner = String(project.clientId) === String(req.user._id);
+		if (!isOwner && req.user.role !== 'admin') {
+			return res.status(403).json({ error: 'Only project owners can assign talent' });
+		}
+
+		const proposal = await Proposal.findOne({ projectId: id, talentId });
+		if (!proposal) {
+			return res.status(404).json({ error: 'Proposal not found for selected talent' });
+		}
+
+		await Proposal.updateMany({ projectId: id }, { status: 'rejected' });
+		proposal.status = 'assigned';
+		await proposal.save();
+
+		project.assignedTalentId = talentId;
+		project.status = 'assigned';
+		await project.save();
+
+		const populatedProject = await Project.findById(id)
+			.populate('clientId', 'name role verified')
+			.populate('assignedTalentId', 'name role verified portfolio')
+			.lean();
+
+		return res.json({
+			message: 'Talent assigned successfully',
+			project: populatedProject
 		});
 	} catch (error) {
 		return res.status(500).json({ error: error.message });

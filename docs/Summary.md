@@ -9,6 +9,9 @@
 - Added required components: `ProjectForm`, `MyProjectsList`, `NearbyProjectsList`, `RegisterForm`, `ProjectDetail`.
 - Added new pages: My Projects and Project Details.
 - Added auth provider architecture and protected routes.
+- Added Sprint 2 backend proposal lifecycle APIs (submit, review, assign).
+- Added Sprint 2 user profile APIs (verify + portfolio upload).
+- Added Sprint 2 frontend proposal/review/hire components and pages integration.
 
 ## Latest Security + Validation Updates
 
@@ -29,11 +32,22 @@ Backend integration tests in `backend/tests/projects.api.test.js` validate:
 2. Authenticated user sees only their own projects.
 3. Nearby projects sort correctly by GPS proximity.
 4. Skill search (`python`) only returns matching projects.
+5. Talent proposal submission for open projects.
+6. Proposal visibility restricted to owners/admin.
+7. Assignment flow updates project + proposal statuses.
+8. Admin verification endpoint behavior.
+
+Frontend RTL tests in `frontend/src/tests/` validate:
+
+1. Proposal form validation and successful submit callback.
+2. Proposal list render and hire action callback.
+3. Verified badge visibility behavior.
 
 ## Validation Results
 
-- Backend tests: **PASS** (`4/4`).
+- Backend tests: **PASS** (`8/8`).
 - Frontend build: **PASS** (`vite build`).
+- Frontend RTL tests: **PASS** (Vitest + RTL).
 
 ## Command Cheat Sheet
 
@@ -66,6 +80,13 @@ npm test -- tests/projects.api.test.js
 ```bash
 cd frontend
 npm run build
+```
+
+### Frontend RTL Tests
+
+```bash
+cd frontend
+npm test
 ```
 
 ### Seed Data

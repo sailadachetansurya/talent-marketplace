@@ -56,6 +56,20 @@ export const projectsAPI = {
     return api.get(`/projects/${id}${suffix}`);
   },
   myProjects: () => api.get('/projects/my-projects'),
+  submitProposal: (projectId, data) => api.post(`/projects/${projectId}/proposals`, data, {
+    headers: { 'Content-Type': 'multipart/form-data' }
+  }),
+  getProposals: (projectId) => api.get(`/projects/${projectId}/proposals`),
+  assignTalent: (projectId, talentId) => api.put(`/projects/${projectId}/assign/${talentId}`),
+};
+
+export const usersAPI = {
+  me: () => api.get('/users/me'),
+  getProfile: (id) => api.get(`/users/${id}`),
+  verify: (id) => api.put(`/users/${id}/verify`),
+  uploadPortfolio: (formData) => api.post('/users/me/portfolio', formData, {
+    headers: { 'Content-Type': 'multipart/form-data' }
+  })
 };
 
 export default api;

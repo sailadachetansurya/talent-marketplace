@@ -56,6 +56,7 @@ Expected app collections:
 
 - `users`
 - `projects`
+- `proposals`
 
 You may also see Mongo internal/system collections depending on environment.
 
@@ -64,6 +65,7 @@ You may also see Mongo internal/system collections depending on environment.
 ```javascript
 db.users.countDocuments()
 db.projects.countDocuments()
+db.proposals.countDocuments()
 ```
 
 ## 6) Inspect tester user
@@ -117,6 +119,15 @@ You should see:
 - `location_2dsphere`
 - `skills_1`
 
+Sprint 2 fields to verify in `projects`:
+
+```javascript
+db.projects.find(
+  {},
+  { title: 1, status: 1, assignedTalentId: 1, proposals: 1 }
+).limit(10).pretty()
+```
+
 `users` indexes:
 
 ```javascript
@@ -128,6 +139,36 @@ You should see:
 - `_id_`
 - `email_1` (unique)
 - `location_2dsphere`
+
+Sprint 2 user fields to verify:
+
+```javascript
+db.users.find(
+  {},
+  { name: 1, role: 1, verified: 1, portfolio: 1 }
+).limit(10).pretty()
+```
+
+`proposals` indexes:
+
+```javascript
+db.proposals.getIndexes()
+```
+
+You should see:
+
+- `_id_`
+- `projectId_1`
+- `projectId_1_talentId_1` (unique)
+
+Inspect proposals with talent + project links:
+
+```javascript
+db.proposals.find(
+  {},
+  { projectId: 1, talentId: 1, pitch: 1, rate: 1, status: 1, portfolio: 1, createdAt: 1 }
+).limit(20).pretty()
+```
 
 ## 9) Compass alternative
 

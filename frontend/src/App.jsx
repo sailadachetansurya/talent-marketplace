@@ -7,6 +7,7 @@ import BrowseProjects from './pages/BrowseProjects';
 import { useAuth } from './hooks/useAuth';
 import MyProjects from './pages/MyProjects';
 import ProjectDetailsPage from './pages/ProjectDetailsPage';
+import Portfolio from './pages/Portfolio';
 import './App.css';
 
 function ProtectedRoute({ children }) {
@@ -48,6 +49,14 @@ function App() {
             element={(
               <ProtectedRoute>
                 <MyProjects />
+              </ProtectedRoute>
+            )}
+          />
+          <Route
+            path="/portfolio"
+            element={(
+              <ProtectedRoute>
+                <Portfolio />
               </ProtectedRoute>
             )}
           />

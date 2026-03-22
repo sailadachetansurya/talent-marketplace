@@ -38,6 +38,7 @@ connectDB()
 // Routes
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/projects', require('./routes/projects'));
+app.use('/api/users', require('./routes/users'));
 
 app.get('/api/test', (req, res) => res.json({ message: 'Backend ready!' }));
 

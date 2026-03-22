@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import PropTypes from 'prop-types';
+import VerifiedBadge from './VerifiedBadge';
 
 function NearbyProjectsList({ projects }) {
   const sorted = [...projects].sort((a, b) => (a.distanceKm ?? 999999) - (b.distanceKm ?? 999999));
@@ -13,6 +14,7 @@ function NearbyProjectsList({ projects }) {
       {sorted.map((project) => (
         <article key={project._id} className="project-card">
           <h3>{project.title}</h3>
+          <VerifiedBadge verified={project.clientId?.verified} compact />
           <p>{project.description}</p>
           <p><span className="badge">{Number(project.distanceKm || 0).toFixed(1)}km away</span></p>
           <p><span className="badge warn">{project.status || 'open'}</span></p>
@@ -30,7 +32,10 @@ NearbyProjectsList.propTypes = {
       title: PropTypes.string,
       description: PropTypes.string,
       distanceKm: PropTypes.number,
-      status: PropTypes.string
+      status: PropTypes.string,
+      clientId: PropTypes.shape({
+        verified: PropTypes.bool
+      })
     })
   ).isRequired
 };

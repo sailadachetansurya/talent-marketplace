@@ -28,13 +28,19 @@ export const AuthProvider = ({ children }) => {
     setUser(null);
   };
 
+  const updateUser = (nextUser) => {
+    setUser(nextUser);
+    localStorage.setItem('user', JSON.stringify(nextUser));
+  };
+
   const value = useMemo(() => ({
     token,
     user,
     loading,
     isAuthenticated: Boolean(token),
     login,
-    logout
+    logout,
+    updateUser
   }), [token, user, loading]);
 
   return createElement(AuthContext.Provider, { value }, children);

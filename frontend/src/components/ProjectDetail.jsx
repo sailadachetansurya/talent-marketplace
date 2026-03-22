@@ -1,4 +1,5 @@
 import PropTypes from 'prop-types';
+import VerifiedBadge from './VerifiedBadge';
 
 function ProjectDetail({ project }) {
   if (!project) {
@@ -10,6 +11,7 @@ function ProjectDetail({ project }) {
   return (
     <section className="stack">
       <h2>{project.title}</h2>
+      {project.clientId?.verified ? <VerifiedBadge verified compact /> : null}
       <p>{project.description}</p>
       <p><strong>Skills:</strong> {project.skills?.join(', ')}</p>
       <p><strong>Budget:</strong> ${project.budget}</p>
@@ -32,6 +34,9 @@ ProjectDetail.propTypes = {
     distanceKm: PropTypes.number,
     location: PropTypes.shape({
       coordinates: PropTypes.arrayOf(PropTypes.number)
+    }),
+    clientId: PropTypes.shape({
+      verified: PropTypes.bool
     })
   })
 };

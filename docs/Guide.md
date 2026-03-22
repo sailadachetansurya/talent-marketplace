@@ -10,6 +10,16 @@
 - `GET /api/projects/search?q=python&location=nearby&lat=&lng=` - combined text + geo filtering.
 - `GET /api/projects/:id` - public project details including optional viewer distance.
 
+### Sprint 2 Endpoints
+
+- `POST /api/projects/:id/proposals` - protected (`talent`/`admin`); submit proposal with `pitch`, `rate`, and optional portfolio files.
+- `GET /api/projects/:id/proposals` - protected; only project owner/admin can review proposals.
+- `PUT /api/projects/:id/assign/:talentId` - protected; owner/admin assigns selected talent.
+- `GET /api/users/me` - protected; fetch authenticated profile.
+- `GET /api/users/:id` - protected; fetch user profile by id.
+- `PUT /api/users/:id/verify` - protected (`admin` only); mark a user as verified.
+- `POST /api/users/me/portfolio` - protected; upload portfolio files with Multer + Cloudinary URLs.
+
 ## Security Hardening (Latest Update)
 
 The backend now centralizes input sanitization and safer query construction:
@@ -40,6 +50,16 @@ These changes reduce risk of NoSQL/operator injection and regex abuse patterns.
 - Browse Nearby Projects page (`NearbyProjectsList`) sorted by proximity with badges (`X.Xkm away`).
 - Skill search input + location mode (`nearby` / any location).
 - Public project detail page from list click showing full project fields, location, and distance when available.
+
+### Sprint 2 Frontend Flows
+
+- `ProposalForm` with pitch textarea, rate input, and file upload.
+- `ProposalList` for owner review with proposal comparison cards.
+- `HireButton` confirmation modal wired to assignment API.
+- `ProfilePortfolio` drag-drop upload and thumbnail grid.
+- `VerifiedBadge` on profiles and relevant cards.
+- Protected review behavior where only owners can view project proposals.
+- UI status transitions for proposals and assignment lifecycle.
 
 ## Frontend Validation Hardening (Latest Update)
 
@@ -95,6 +115,20 @@ npm test
 ```bash
 cd backend
 npm test -- tests/projects.api.test.js
+```
+
+### Run Frontend RTL Tests
+
+```bash
+cd frontend
+npm test
+```
+
+### Run Frontend RTL in UI Mode
+
+```bash
+cd frontend
+npm run test:ui
 ```
 
 ### Build Frontend for Production
@@ -164,3 +198,9 @@ Frontend is already configured to use:
 - Push changes to Git branch connected in Vercel.
 - Vercel auto-deploys both projects.
 - If you change env vars in UI, click **Redeploy** for the affected project.
+
+## Sprint 2 Data Notes
+
+- New collection: `proposals`.
+- `projects` now includes `assignedTalentId` and `proposals[]`.
+- `users` includes `verified` and `portfolio[]` fields.

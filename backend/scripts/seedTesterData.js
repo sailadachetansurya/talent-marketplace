@@ -15,6 +15,17 @@ const TESTER = {
   }
 };
 
+const ADMIN = {
+  name: 'Tester Admin',
+  email: 'tester.admin@talent.local',
+  password: 'Admin@12345',
+  role: 'admin',
+  location: {
+    type: 'Point',
+    coordinates: [77.5946, 12.9716]
+  }
+};
+
 const skillsPool = [
   'python',
   'react',
@@ -48,6 +59,19 @@ const descriptionPool = [
   'The task requires modern standards, maintainable code and quick turnaround.'
 ];
 
+const southIndiaCities = [
+  { name: 'Bengaluru', coordinates: [77.5946, 12.9716] },
+  { name: 'Chennai', coordinates: [80.2707, 13.0827] },
+  { name: 'Hyderabad', coordinates: [78.4867, 17.385] },
+  { name: 'Kochi', coordinates: [76.2673, 9.9312] },
+  { name: 'Coimbatore', coordinates: [76.9558, 11.0168] },
+  { name: 'Mysuru', coordinates: [76.6394, 12.2958] },
+  { name: 'Mangaluru', coordinates: [74.856, 12.9141] },
+  { name: 'Vijayawada', coordinates: [80.648, 16.5062] },
+  { name: 'Visakhapatnam', coordinates: [83.2185, 17.6868] },
+  { name: 'Thiruvananthapuram', coordinates: [76.9366, 8.5241] }
+];
+
 const randomInt = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;
 const randomPick = (array) => array[randomInt(0, array.length - 1)];
 
@@ -60,17 +84,25 @@ const randomSkills = () => {
   return [...unique];
 };
 
-const randomLocationNearTester = () => {
-  const [baseLng, baseLat] = TESTER.location.coordinates;
-  const latOffset = (Math.random() - 0.5) * 0.08;
-  const lngOffset = (Math.random() - 0.5) * 0.08;
-  return {
-    type: 'Point',
-    coordinates: [
-      Number((baseLng + lngOffset).toFixed(6)),
-      Number((baseLat + latOffset).toFixed(6))
-    ]
-  };
+const randomSouthIndiaCity = () => randomPick(southIndiaCities);
+
+const ensureSeedUser = async (seedUser) => {
+  const existingUser = await User.findOne({ email: seedUser.email });
+
+  if (!existingUser) {
+    const created = await User.create(seedUser);
+    console.log(`Created seed user: ${seedUser.email} (${seedUser.role})`);
+    return created;
+  }
+
+  existingUser.name = seedUser.name;
+  existingUser.role = seedUser.role;
+  existingUser.location = seedUser.location;
+  existingUser.password = seedUser.password;
+  await existingUser.save();
+
+  console.log(`Updated seed user: ${seedUser.email} (${seedUser.role})`);
+  return existingUser;
 };
 
 const run = async () => {
@@ -82,26 +114,16 @@ const run = async () => {
 
   await connectDB();
 
-  let testerUser = await User.findOne({ email: TESTER.email });
-
-  if (!testerUser) {
-    testerUser = await User.create(TESTER);
-    console.log(`Created tester user: ${TESTER.email}`);
-  } else {
-    testerUser.name = TESTER.name;
-    testerUser.role = TESTER.role;
-    testerUser.location = TESTER.location;
-    testerUser.password = TESTER.password;
-    await testerUser.save();
-    console.log(`Updated tester user: ${TESTER.email}`);
-  }
+  const testerUser = await ensureSeedUser(TESTER);
+  await ensureSeedUser(ADMIN);
 
   await Project.deleteMany({ clientId: testerUser._id });
 
   const projects = Array.from({ length: count }).map((_, index) => {
     const skills = randomSkills();
+    const city = randomSouthIndiaCity();
     const title = `${randomPick(titlePool)} #${index + 1}`;
-    const description = `${randomPick(descriptionPool)} Required skills: ${skills.join(', ')}.`;
+    const description = `${randomPick(descriptionPool)} Preferred location: ${city.name}. Required skills: ${skills.join(', ')}.`;
 
     const deadline = new Date();
     deadline.setDate(deadline.getDate() + randomInt(7, 90));
@@ -112,7 +134,10 @@ const run = async () => {
       skills,
       budget: randomInt(300, 5000),
       deadline,
-      location: randomLocationNearTester(),
+      location: {
+        type: 'Point',
+        coordinates: city.coordinates
+      },
       status: 'open',
       clientId: testerUser._id
     };
@@ -122,6 +147,7 @@ const run = async () => {
 
   console.log('Seed complete ✅');
   console.log(`Tester login: ${TESTER.email} / ${TESTER.password}`);
+  console.log(`Admin login: ${ADMIN.email} / ${ADMIN.password}`);
   console.log(`Projects generated: ${projects.length}`);
 
   process.exit(0);

@@ -7,7 +7,7 @@ const getToken = (userId) => jwt.sign({ userId }, process.env.JWT_SECRET, { expi
 
 exports.register = async (req, res) => {
   try {
-    const { name, email, password, location } = req.body; // role removed from required fields
+    const { name, email, password, location, role } = req.body;
     const normalizedEmail = normalizeEmail(email);
 
     if (!name || !normalizedEmail || !password) {
@@ -45,7 +45,7 @@ exports.register = async (req, res) => {
       name,
       email: normalizedEmail,
       password,
-      // role: role || 'client', // Commented out - using default from model
+      role: ['client', 'talent'].includes(role) ? role : 'client',
       location: locationData
     });
 
@@ -58,7 +58,9 @@ exports.register = async (req, res) => {
         id: user._id,
         name: user.name,
         role: user.role,
-        location: user.location
+        location: user.location,
+        verified: user.verified,
+        portfolio: user.portfolio || []
       }
     });
   } catch (error) {
@@ -86,7 +88,9 @@ exports.login = async (req, res) => {
         id: user._id,
         name: user.name,
         role: user.role,
-        location: user.location
+        location: user.location,
+        verified: user.verified,
+        portfolio: user.portfolio || []
       }
     });
   } catch (error) {

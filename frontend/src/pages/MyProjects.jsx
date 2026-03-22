@@ -32,6 +32,7 @@ function MyProjects() {
         </div>
         <div className="topbar-links">
           <Link className="badge" to="/dashboard">Dashboard</Link>
+          <Link className="badge" to="/portfolio">Portfolio</Link>
           <Link className="badge" to="/browse">Browse Nearby</Link>
         </div>
       </header>
