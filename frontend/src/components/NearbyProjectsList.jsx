@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import PropTypes from 'prop-types';
 import VerifiedBadge from './VerifiedBadge';
+import { splitProjectDescription } from '../utils/projectDescription';
 
 function NearbyProjectsList({ projects }) {
   const sorted = [...projects].sort((a, b) => (a.distanceKm ?? 999999) - (b.distanceKm ?? 999999));
@@ -12,14 +13,21 @@ function NearbyProjectsList({ projects }) {
   return (
     <div className="projects-grid">
       {sorted.map((project) => (
-        <article key={project._id} className="project-card">
-          <h3>{project.title}</h3>
-          <VerifiedBadge verified={project.clientId?.verified} compact />
-          <p>{project.description}</p>
-          <p><span className="badge">{Number(project.distanceKm || 0).toFixed(1)}km away</span></p>
-          <p><span className="badge warn">{project.status || 'open'}</span></p>
-          <Link to={`/projects/${project._id}`}>View Details</Link>
-        </article>
+        (() => {
+          const parsed = splitProjectDescription(project.description);
+          return (
+            <article key={project._id} className="project-card">
+              <h3>{project.title}</h3>
+              <VerifiedBadge verified={project.clientId?.verified} compact />
+              {parsed.summary ? <p>{parsed.summary}</p> : null}
+              {parsed.preferredLocation ? <p><strong>Preferred location:</strong> {parsed.preferredLocation}</p> : null}
+              {parsed.requiredSkills.length ? <p><strong>Required skills:</strong> {parsed.requiredSkills.join(', ')}</p> : null}
+              <p><span className="badge">{Number(project.distanceKm || 0).toFixed(1)}km away</span></p>
+              <p><span className="badge warn">{project.status || 'open'}</span></p>
+              <Link to={`/projects/${project._id}`}>View Details</Link>
+            </article>
+          );
+        })()
       ))}
     </div>
   );

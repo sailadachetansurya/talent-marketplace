@@ -192,7 +192,7 @@ function BrowseProjects() {
 				<div className="toolbar">
 					<button type="button" onClick={runSearch}>Search</button>
 					<button type="button" onClick={() => loadNearby()}>Refresh Nearby</button>
-					<span className="helper-text">Using coordinates: {coordinates.lat.toFixed(4)}, {coordinates.lng.toFixed(4)}</span>
+					<span className="helper-text">Your search origin: {coordinates.lat.toFixed(4)}, {coordinates.lng.toFixed(4)}</span>
 				</div>
 
 				{error ? <p className="error-text">{error}</p> : null}
