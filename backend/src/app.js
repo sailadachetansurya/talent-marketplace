@@ -1,5 +1,6 @@
 const express = require('express');
 const cors = require('cors');
+const mongoose = require('mongoose');
 require('dotenv').config();
 const connectDB = require('./config/db');
 
@@ -30,6 +31,18 @@ const corsOptions = {
 app.use(cors(corsOptions));
 app.options('*', cors(corsOptions));
 app.use(express.json({ limit: '10mb' }));
+
+app.use((req, res, next) => {
+  if (req.path === '/api/test') {
+    return next();
+  }
+
+  if (mongoose.connection.readyState !== 1) {
+    return res.status(503).json({ error: 'Database unavailable. Please try again in a moment.' });
+  }
+
+  return next();
+});
 
 connectDB()
   .then(() => console.log('MongoDB connected ✅'))
