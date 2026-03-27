@@ -288,4 +288,27 @@ describe('Projects API', () => {
 
     expect(response.body.user.verified).toBe(true);
   });
+
+  test('POST /api/projects/:id/proposals/quick allows any authenticated user and persists to user proposals', async () => {
+    const client = await registerUser({ name: 'Quick Owner', email: 'quick-owner@test.com', role: 'client' });
+    const anotherClient = await registerUser({ name: 'Quick Submitter', email: 'quick-submitter@test.com', role: 'client' });
+
+    const projectResponse = await createProject(client.token, { title: 'Quick Proposal Project' }).expect(201);
+    const projectId = projectResponse.body.project._id;
+
+    const quickResponse = await request(app)
+      .post(`/api/projects/${projectId}/proposals/quick`)
+      .set('Authorization', `Bearer ${anotherClient.token}`)
+      .expect(201);
+
+    expect(quickResponse.body.proposal.pitch).toContain('I, @quick_submitter, am willing to take on this project.');
+
+    const myProposals = await request(app)
+      .get('/api/users/me/proposals')
+      .set('Authorization', `Bearer ${anotherClient.token}`)
+      .expect(200);
+
+    expect(myProposals.body.proposals).toHaveLength(1);
+    expect(String(myProposals.body.proposals[0].projectId._id)).toBe(String(projectId));
+  });
 });

@@ -23,7 +23,8 @@ const userSchema = new mongoose.Schema({
     coordinates: { type: [Number], default: [0, 0] } // [lng, lat]
   },
   verified: { type: Boolean, default: false },
-  portfolio: [portfolioItemSchema]
+  portfolio: [portfolioItemSchema],
+  proposals: [{ type: mongoose.Schema.Types.ObjectId, ref: 'Proposal' }]
 }, { timestamps: true });
 
 userSchema.index({ location: '2dsphere' });

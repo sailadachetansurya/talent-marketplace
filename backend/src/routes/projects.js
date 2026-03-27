@@ -8,6 +8,7 @@ const projectsController = require('../controllers/projectsController');
 router.get('/nearby', projectsController.getNearbyProjects);
 router.get('/search', projectsController.searchProjects);
 router.get('/my-projects', auth, projectsController.getMyProjects);
+router.post('/:id/proposals/quick', auth, projectsController.submitQuickProposal);
 router.post('/:id/proposals', auth, requireRole('talent', 'admin'), upload.array('portfolio', 5), uploadPortfolioFiles, projectsController.submitProposal);
 router.get('/:id/proposals', auth, projectsController.getProjectProposals);
 router.put('/:id/assign/:talentId', auth, projectsController.assignTalent);

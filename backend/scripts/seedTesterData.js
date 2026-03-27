@@ -4,10 +4,21 @@ const connectDB = require('../src/config/db');
 const User = require('../src/models/User');
 const Project = require('../src/models/Project');
 
+const requireEnv = (key) => {
+  const value = String(process.env[key] || '').trim();
+  if (!value) {
+    throw new Error(`${key} is required for seeding users`);
+  }
+  return value;
+};
+
+const TESTER_PASSWORD = requireEnv('SEED_TESTER_PASSWORD');
+const ADMIN_PASSWORD = requireEnv('SEED_ADMIN_PASSWORD');
+
 const TESTER = {
   name: 'Tester Client',
   email: 'tester.client@talent.local',
-  password: 'Test@12345',
+  password: TESTER_PASSWORD,
   role: 'client',
   location: {
     type: 'Point',
@@ -18,7 +29,7 @@ const TESTER = {
 const ADMIN = {
   name: 'Tester Admin',
   email: 'tester.admin@talent.local',
-  password: 'Admin@12345',
+  password: ADMIN_PASSWORD,
   role: 'admin',
   location: {
     type: 'Point',

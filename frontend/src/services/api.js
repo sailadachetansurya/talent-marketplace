@@ -67,9 +67,7 @@ export const usersAPI = {
   me: () => api.get('/users/me'),
   getProfile: (id) => api.get(`/users/${id}`),
   verify: (id) => api.put(`/users/${id}/verify`),
-  uploadPortfolio: (formData) => api.post('/users/me/portfolio', formData, {
-    headers: { 'Content-Type': 'multipart/form-data' }
-  })
+  uploadPortfolio: (payload) => api.post('/users/me/portfolio', payload)
 };
 
 export default api;

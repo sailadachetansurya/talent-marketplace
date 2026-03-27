@@ -1,28 +1,14 @@
-import { useMemo, useRef, useState } from 'react';
+import { useState } from 'react';
 import PropTypes from 'prop-types';
 
 function ProfilePortfolio({ portfolio = [], onUpload }) {
-  const inputRef = useRef(null);
-  const [files, setFiles] = useState([]);
   const [projectName, setProjectName] = useState('');
   const [techStack, setTechStack] = useState('');
   const [timeline, setTimeline] = useState('');
   const [details, setDetails] = useState('');
+  const [imageUrl, setImageUrl] = useState('');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
-  const [dragOver, setDragOver] = useState(false);
-
-  const fileNames = useMemo(() => files.map((file) => file.name).join(', '), [files]);
-
-  const selectFiles = (nextFiles) => {
-    setFiles(Array.from(nextFiles || []));
-  };
-
-  const onDrop = (event) => {
-    event.preventDefault();
-    setDragOver(false);
-    selectFiles(event.dataTransfer.files);
-  };
 
   const upload = async () => {
     if (!projectName.trim()) {
@@ -33,21 +19,19 @@ function ProfilePortfolio({ portfolio = [], onUpload }) {
     setError('');
     setLoading(true);
     try {
-      const formData = new FormData();
-      formData.append('projectName', projectName.trim());
-      formData.append('techStack', techStack.trim());
-      formData.append('timeline', timeline.trim());
-      formData.append('details', details.trim());
-      if (files[0]) {
-        formData.append('portfolio', files[0]);
-      }
+      await onUpload({
+        projectName: projectName.trim(),
+        techStack: techStack.trim(),
+        timeline: timeline.trim(),
+        details: details.trim(),
+        imageUrl: imageUrl.trim()
+      });
 
-      await onUpload(formData);
-      setFiles([]);
       setProjectName('');
       setTechStack('');
       setTimeline('');
       setDetails('');
+      setImageUrl('');
     } finally {
       setLoading(false);
     }
@@ -97,27 +81,17 @@ function ProfilePortfolio({ portfolio = [], onUpload }) {
         </div>
       </div>
 
-      <div
-        className={`dropzone ${dragOver ? 'active' : ''}`}
-        onDragOver={(event) => {
-          event.preventDefault();
-          setDragOver(true);
-        }}
-        onDragLeave={() => setDragOver(false)}
-        onDrop={onDrop}
-        onClick={() => inputRef.current?.click()}
-      >
-        <p>Drag and drop one image here (optional), or click to browse</p>
+      <div className="field">
+        <label htmlFor="portfolio-image-url">Hosted Image URL (optional)</label>
         <input
-          ref={inputRef}
-          type="file"
-          accept="image/*"
-          onChange={(event) => selectFiles(event.target.files)}
-          style={{ display: 'none' }}
+          id="portfolio-image-url"
+          value={imageUrl}
+          onChange={(event) => setImageUrl(event.target.value)}
+          placeholder="https://images.example.com/my-project-cover.jpg"
         />
+        <p className="helper-text">Images stay hosted externally. The app stores only this link.</p>
       </div>
 
-      {fileNames ? <p className="helper-text">Selected media: {fileNames}</p> : null}
       {error ? <p className="error-text">{error}</p> : null}
       <button type="button" onClick={upload} disabled={loading}>
         {loading ? 'Saving...' : 'Add Portfolio Item'}

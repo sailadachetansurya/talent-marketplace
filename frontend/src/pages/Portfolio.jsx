@@ -32,7 +32,7 @@ function Portfolio() {
         <div>
           <h1 className="page-title">My Portfolio</h1>
           <p className="page-subtitle">
-            Manage portfolio files and showcase work samples.
+            Manage portfolio entries with hosted image links and showcase work samples.
             <VerifiedBadge verified={user?.verified} compact />
           </p>
         </div>

@@ -1,10 +1,10 @@
 const mongoose = require('mongoose');
 const Project = require('../models/Project');
 const Proposal = require('../models/Proposal');
+const User = require('../models/User');
 const { parseCoordinates, getPointFromBodyOrUser, haversineDistanceKm } = require('../utils/geoHelpers');
 const {
 	toTrimmedString,
-	escapeRegex,
 	sanitizeSearchQuery,
 	normalizeSkillsInput
 } = require('../utils/sanitize');
@@ -107,9 +107,25 @@ exports.searchProjects = async (req, res) => {
 	try {
 		const q = sanitizeSearchQuery(req.query.q, MAX_SEARCH_LENGTH);
 		const locationType = String(req.query.location || '').trim();
+		const normalizedQuery = q ? q.toLowerCase() : '';
 
-		const escapedQuery = q ? escapeRegex(q) : null;
-		const skillRegex = escapedQuery ? new RegExp(escapedQuery, 'i') : null;
+		const matchesQuery = (project) => {
+			if (!normalizedQuery) {
+				return true;
+			}
+
+			const title = String(project.title || '').toLowerCase();
+			const description = String(project.description || '').toLowerCase();
+			const skills = Array.isArray(project.skills)
+				? project.skills.map((skill) => String(skill || '').toLowerCase())
+				: [];
+
+			return (
+				title.includes(normalizedQuery) ||
+				description.includes(normalizedQuery) ||
+				skills.some((skill) => skill.includes(normalizedQuery))
+			);
+		};
 
 		if (locationType === 'nearby') {
 			const location = parseCoordinates(req.query);
@@ -123,41 +139,24 @@ exports.searchProjects = async (req, res) => {
 						near: { type: 'Point', coordinates: location },
 						distanceField: 'distanceMeters',
 						maxDistance: 10000,
-						spherical: true,
-						query: skillRegex
-							? {
-									$or: [
-										{ title: skillRegex },
-										{ description: skillRegex },
-										{ skills: { $elemMatch: { $regex: skillRegex } } }
-									]
-								}
-							: {}
+						spherical: true
 					}
 				},
 				{ $sort: { distanceMeters: 1 } }
 			]);
 
+			const filteredProjects = projects.filter(matchesQuery);
+
 			return res.json({
-				projects: projects.map((project) => ({
+				projects: filteredProjects.map((project) => ({
 					...project,
 					distanceKm: Number((project.distanceMeters / 1000).toFixed(2))
 				}))
 			});
 		}
 
-		const filter = skillRegex
-			? {
-					$or: [
-						{ title: skillRegex },
-						{ description: skillRegex },
-						{ skills: { $elemMatch: { $regex: skillRegex } } }
-					]
-				}
-			: {};
-
-		const projects = await Project.find(filter).sort({ createdAt: -1 }).lean();
-		return res.json({ projects });
+		const projects = await Project.find({}).sort({ createdAt: -1 }).lean();
+		return res.json({ projects: projects.filter(matchesQuery) });
 	} catch (error) {
 		return res.status(500).json({ error: error.message });
 	}
@@ -254,6 +253,53 @@ exports.submitProposal = async (req, res) => {
 				distanceKm,
 				geoAware: distanceKm !== null
 			}
+		});
+	} catch (error) {
+		if (error.code === 11000) {
+			return res.status(409).json({ error: 'You have already submitted a proposal for this project' });
+		}
+		return res.status(400).json({ error: error.message });
+	}
+};
+
+exports.submitQuickProposal = async (req, res) => {
+	try {
+		const { id } = req.params;
+		if (!mongoose.Types.ObjectId.isValid(id)) {
+			return res.status(400).json({ error: 'Invalid project id' });
+		}
+
+		const project = await Project.findById(id);
+		if (!project) {
+			return res.status(404).json({ error: 'Project not found' });
+		}
+
+		if (project.status !== 'open') {
+			return res.status(400).json({ error: 'Project is not open for proposals' });
+		}
+
+		const username = (req.user?.name || 'user').trim().replace(/\s+/g, '_').toLowerCase();
+		const pitch = `I, @${username}, am willing to take on this project.`;
+
+		const proposal = await Proposal.create({
+			projectId: project._id,
+			talentId: req.user._id,
+			pitch,
+			rate: 0,
+			portfolio: [],
+			status: 'submitted'
+		});
+
+		project.proposals = [...(project.proposals || []), proposal._id];
+		await project.save();
+
+		await User.findByIdAndUpdate(req.user._id, {
+			$addToSet: { proposals: proposal._id }
+		});
+
+		return res.status(201).json({
+			message: 'Quick proposal submitted',
+			proposal
 		});
 	} catch (error) {
 		if (error.code === 11000) {

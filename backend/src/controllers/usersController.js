@@ -1,5 +1,6 @@
 const mongoose = require('mongoose');
 const User = require('../models/User');
+const Proposal = require('../models/Proposal');
 
 const toTrimmedString = (value) => (typeof value === 'string' ? value.trim() : '');
 
@@ -99,13 +100,11 @@ exports.uploadPortfolio = async (req, res) => {
     const techStack = normalizeTechStack(req.body.techStack);
     const timeline = toTrimmedString(req.body.timeline);
     const details = toTrimmedString(req.body.details);
+    const mediaUrl = toTrimmedString(req.body.imageUrl || req.body.mediaUrl);
 
     if (!projectName) {
       return res.status(400).json({ error: 'projectName is required' });
     }
-
-    const newUrls = Array.isArray(req.uploadedFileUrls) ? req.uploadedFileUrls : [];
-    const mediaUrl = newUrls[0] || '';
 
     user.portfolio = normalizeLegacyPortfolio(user.portfolio || []);
     user.portfolio.push({
@@ -122,6 +121,19 @@ exports.uploadPortfolio = async (req, res) => {
       message: 'Portfolio item added',
       portfolio: user.portfolio
     });
+  } catch (error) {
+    return res.status(500).json({ error: error.message });
+  }
+};
+
+exports.getMyProposals = async (req, res) => {
+  try {
+    const proposals = await Proposal.find({ talentId: req.user._id })
+      .populate('projectId', 'title description budget deadline status')
+      .sort({ createdAt: -1 })
+      .lean();
+
+    return res.json({ proposals });
   } catch (error) {
     return res.status(500).json({ error: error.message });
   }

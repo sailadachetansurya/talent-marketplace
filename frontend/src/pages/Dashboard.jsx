@@ -22,11 +22,11 @@ function Dashboard() {
 		}, 800);
 	};
 
-	const handlePortfolioUpload = async (formData) => {
+	const handlePortfolioUpload = async (payload) => {
 		setError('');
 		setMessage('');
 		try {
-			const response = await usersAPI.uploadPortfolio(formData);
+			const response = await usersAPI.uploadPortfolio(payload);
 			updateUser({
 				...user,
 				portfolio: response.data.portfolio || []
