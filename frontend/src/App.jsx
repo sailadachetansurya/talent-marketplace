@@ -62,6 +62,7 @@ function App() {
           />
           <Route path="/browse" element={<BrowseProjects />} />
           <Route path="/projects/:id" element={<ProjectDetailsPage />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </div>
     </Router>
