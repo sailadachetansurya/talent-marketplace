@@ -10,7 +10,7 @@ const projectSchema = new mongoose.Schema({
     type: { type: String, default: 'Point' },
     coordinates: { type: [Number], required: true }
   },
-  status: { type: String, enum: ['open', 'assigned', 'completed'], default: 'open' },
+  status: { type: String, enum: ['open', 'accepted', 'assigned', 'completed'], default: 'open' },
   clientId: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true },
   assignedTalentId: { type: mongoose.Schema.Types.ObjectId, ref: 'User', default: null },
   proposals: [{ type: mongoose.Schema.Types.ObjectId, ref: 'Proposal' }]

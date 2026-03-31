@@ -405,3 +405,32 @@ exports.assignTalent = async (req, res) => {
 		return res.status(500).json({ error: error.message });
 	}
 };
+
+exports.acceptProject = async (req, res) => {
+	try {
+		const { id } = req.params;
+		if (!mongoose.Types.ObjectId.isValid(id)) {
+			return res.status(400).json({ error: 'Invalid project id' });
+		}
+
+		const project = await Project.findById(id);
+		if (!project) {
+			return res.status(404).json({ error: 'Project not found' });
+		}
+
+		project.status = 'accepted';
+		await project.save();
+
+		const populatedProject = await Project.findById(id)
+			.populate('clientId', 'name role verified')
+			.populate('assignedTalentId', 'name role verified portfolio')
+			.lean();
+
+		return res.json({
+			message: 'Project accepted',
+			project: populatedProject
+		});
+	} catch (error) {
+		return res.status(500).json({ error: error.message });
+	}
+};

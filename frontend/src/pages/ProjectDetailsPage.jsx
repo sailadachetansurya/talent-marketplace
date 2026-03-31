@@ -82,6 +82,18 @@ function ProjectDetailsPage() {
     }
   };
 
+  const handleAcceptProject = async () => {
+    try {
+      setToast('');
+      await projectsAPI.acceptProject(id);
+      const response = await projectsAPI.getById(id);
+      setProject(response.data.project);
+      setToast('Project accepted');
+    } catch (acceptError) {
+      setError(acceptError.response?.data?.error || 'Failed to accept project');
+    }
+  };
+
   return (
     <main className="page-container">
       <header className="topbar">
@@ -95,6 +107,11 @@ function ProjectDetailsPage() {
       </header>
       <section className="panel">
         {error ? <p className="error-text">{error}</p> : <ProjectDetail project={project} />}
+        {isAuthenticated && user?.role === 'admin' && project?.status !== 'accepted' ? (
+          <div className="toolbar">
+            <button type="button" onClick={handleAcceptProject}>Accept Project</button>
+          </div>
+        ) : null}
         {toast ? <p className="success-text">{toast}</p> : null}
       </section>
 

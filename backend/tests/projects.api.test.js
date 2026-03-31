@@ -289,6 +289,26 @@ describe('Projects API', () => {
     expect(response.body.user.verified).toBe(true);
   });
 
+  test('PUT /api/projects/:id/accept allows admin to mark project as accepted', async () => {
+    const admin = await registerUser({ name: 'Accept Admin', email: 'accept-admin@test.com', role: 'client' });
+    const owner = await registerUser({ name: 'Accept Owner', email: 'accept-owner@test.com', role: 'client' });
+
+    await mongoose.connection.collection('users').updateOne(
+      { email: 'accept-admin@test.com' },
+      { $set: { role: 'admin' } }
+    );
+
+    const projectResponse = await createProject(owner.token, { title: 'Approval Project' }).expect(201);
+    const projectId = projectResponse.body.project._id;
+
+    const acceptResponse = await request(app)
+      .put(`/api/projects/${projectId}/accept`)
+      .set('Authorization', `Bearer ${admin.token}`)
+      .expect(200);
+
+    expect(acceptResponse.body.project.status).toBe('accepted');
+  });
+
   test('POST /api/projects/:id/proposals/quick allows any authenticated user and persists to user proposals', async () => {
     const client = await registerUser({ name: 'Quick Owner', email: 'quick-owner@test.com', role: 'client' });
     const anotherClient = await registerUser({ name: 'Quick Submitter', email: 'quick-submitter@test.com', role: 'client' });

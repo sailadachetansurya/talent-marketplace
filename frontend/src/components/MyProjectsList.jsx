@@ -8,11 +8,13 @@ function MyProjectsList({ projects }) {
 
   return (
     <div className="projects-grid">
-      {projects.map((project) => (
+      {projects.map((project) => {
+        const displayStatus = ['accepted', 'assigned', 'completed'].includes(project.status) ? project.status : 'open';
+        return (
         <article key={project._id} className="project-card">
           <h3>{project.title}</h3>
           <p>{project.description}</p>
-          <p><span className="badge success">{project.status === 'assigned' || project.status === 'completed' ? project.status : 'open'}</span></p>
+          <p><span className="badge success">{displayStatus}</span></p>
           {project.assignedTalentId ? (
             <p>
               Assigned to {project.assignedTalentId.name} <VerifiedBadge verified={project.assignedTalentId.verified} compact />
@@ -20,7 +22,8 @@ function MyProjectsList({ projects }) {
           ) : null}
           <p>Budget: ${project.budget}</p>
         </article>
-      ))}
+        );
+      })}
     </div>
   );
 }

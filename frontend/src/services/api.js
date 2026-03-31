@@ -60,6 +60,7 @@ export const projectsAPI = {
     headers: { 'Content-Type': 'multipart/form-data' }
   }),
   getProposals: (projectId) => api.get(`/projects/${projectId}/proposals`),
+  acceptProject: (projectId) => api.put(`/projects/${projectId}/accept`),
   assignTalent: (projectId, talentId) => api.put(`/projects/${projectId}/assign/${talentId}`),
 };
 
