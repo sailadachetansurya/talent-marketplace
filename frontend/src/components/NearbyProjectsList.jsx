@@ -1,103 +1,45 @@
 import { Link } from 'react-router-dom';
-import PropTypes from 'prop-types';
-import VerifiedBadge from './VerifiedBadge';
-import { splitProjectDescription } from '../utils/projectDescription';
+import { MapPin, Target, ArrowRight } from 'lucide-react';
 
-const toRadians = (degrees) => (degrees * Math.PI) / 180;
-
-const haversineDistanceKm = (origin, destination) => {
-  const [lng1, lat1] = origin;
-  const [lng2, lat2] = destination;
-  const earthRadiusKm = 6371;
-
-  const deltaLat = toRadians(lat2 - lat1);
-  const deltaLng = toRadians(lng2 - lng1);
-
-  const a =
-    Math.sin(deltaLat / 2) ** 2 +
-    Math.cos(toRadians(lat1)) * Math.cos(toRadians(lat2)) * Math.sin(deltaLng / 2) ** 2;
-
-  return earthRadiusKm * (2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a)));
-};
-
-const resolveDistanceKm = (project, originCoordinates) => {
-  if (Number.isFinite(project.distanceKm)) {
-    return project.distanceKm;
-  }
-
-  if (!originCoordinates || !project?.location?.coordinates || project.location.coordinates.length !== 2) {
-    return null;
-  }
-
-  const origin = [Number(originCoordinates.lng), Number(originCoordinates.lat)];
-  const destination = [Number(project.location.coordinates[0]), Number(project.location.coordinates[1])];
-
-  if (origin.some((value) => !Number.isFinite(value)) || destination.some((value) => !Number.isFinite(value))) {
-    return null;
-  }
-
-  return Number(haversineDistanceKm(origin, destination).toFixed(2));
-};
-
-function NearbyProjectsList({ projects, originCoordinates }) {
-  const sorted = [...projects].sort((a, b) => {
-    const distanceA = resolveDistanceKm(a, originCoordinates);
-    const distanceB = resolveDistanceKm(b, originCoordinates);
-    return (distanceA ?? Number.POSITIVE_INFINITY) - (distanceB ?? Number.POSITIVE_INFINITY);
-  });
+function NearbyProjectsList({ projects }) {
+  const sorted = [...projects].sort((a, b) => (a.distanceKm ?? 999999) - (b.distanceKm ?? 999999));
 
   if (!sorted.length) {
-    return <p className="empty-state">No nearby projects found.</p>;
+    return (
+      <div className="empty-state">
+        <Target size={48} style={{ opacity: 0.2, marginBottom: '1rem' }} />
+        <p>No nearby projects found matching your criteria.</p>
+      </div>
+    );
   }
 
   return (
     <div className="projects-grid">
       {sorted.map((project) => (
-        (() => {
-          const parsed = splitProjectDescription(project.description);
-          const resolvedDistanceKm = resolveDistanceKm(project, originCoordinates);
-          return (
-            <article key={project._id} className="project-card">
-              <h3>{project.title}</h3>
-              <VerifiedBadge verified={project.clientId?.verified} compact />
-              {parsed.summary ? <p>{parsed.summary}</p> : null}
-              {parsed.preferredLocation ? <p><span className="badge city">City: {parsed.preferredLocation}</span></p> : null}
-              {parsed.requiredSkills.length ? <p><strong>Required skills:</strong> {parsed.requiredSkills.join(', ')}</p> : null}
-              <p>
-                <span className="badge">
-                  {resolvedDistanceKm !== null ? `${resolvedDistanceKm.toFixed(1)}km away` : 'Distance unavailable'}
-                </span>
-              </p>
-              <p><span className="badge warn">{project.status || 'open'}</span></p>
-              <Link to={`/projects/${project._id}`}>View Details</Link>
-            </article>
-          );
-        })()
+        <article key={project._id} className="project-card stack" style={{ display: 'flex', flexDirection: 'column' }}>
+          <div>
+            <h3>{project.title}</h3>
+            <p style={{ display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>
+              {project.description}
+            </p>
+          </div>
+          
+          <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginTop: 'auto', paddingTop: '1rem' }}>
+            <span className="badge" style={{ display: 'flex', alignItems: 'center', gap: '0.2rem' }}>
+              <MapPin size={14} /> {Number(project.distanceKm || 0).toFixed(1)}km
+            </span>
+            <span className="badge warn" style={{ textTransform: 'capitalize' }}>
+              {project.status || 'open'}
+            </span>
+          </div>
+          
+          <Link to={`/projects/${project._id}`} className="btn-secondary" style={{ marginTop: '1rem', display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '0.5rem', padding: '0.8rem' }}>
+            View Details <ArrowRight size={16} />
+          </Link>
+        </article>
       ))}
     </div>
   );
 }
-
-NearbyProjectsList.propTypes = {
-  projects: PropTypes.arrayOf(
-    PropTypes.shape({
-      _id: PropTypes.string.isRequired,
-      title: PropTypes.string,
-      description: PropTypes.string,
-      distanceKm: PropTypes.number,
-      status: PropTypes.string,
-      location: PropTypes.shape({
-        coordinates: PropTypes.arrayOf(PropTypes.number)
-      }),
-      clientId: PropTypes.shape({
-        verified: PropTypes.bool
-      })
-    })
-  ).isRequired,
-  originCoordinates: PropTypes.shape({
-    lat: PropTypes.number,
-    lng: PropTypes.number
-  })
-};
 
 export default NearbyProjectsList;

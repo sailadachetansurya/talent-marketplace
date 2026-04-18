@@ -39,16 +39,10 @@ function Login() {
 	};
 
 	return (
-		<main className="page-container">
-			<header className="topbar">
-				<div>
-					<h1 className="page-title">Welcome Back</h1>
-					<p className="page-subtitle">Sign in to your talent marketplace account</p>
-				</div>
-				<div className="topbar-links">
-					<Link className="badge" to="/">← Back to Home</Link>
-					<Link className="badge" to="/register">Need an account?</Link>
-				</div>
+		<main className="auth-container">
+			<header style={{ textAlign: 'center', marginBottom: '2rem' }}>
+				<h1 className="page-title">Welcome Back</h1>
+				<p className="page-subtitle">Sign in to your talent marketplace account</p>
 			</header>
 
 			<section className="centered-panel">
@@ -74,6 +68,12 @@ function Login() {
 								<button type="button" onClick={fillTesterCredentials}>Use Tester Credentials</button>
 							</div>
 							<p className="helper-text">Tester account: {TESTER_EMAIL} / {TESTER_PASSWORD}</p>
+							
+							<div style={{ marginTop: '1rem', textAlign: 'center' }}>
+								<p className="helper-text">
+									Don't have an account? <Link to="/register" style={{ color: 'var(--accent-primary)', fontWeight: 'bold' }}>Register here</Link>
+								</p>
+							</div>
 						</form>
 					</div>
 				</div>
