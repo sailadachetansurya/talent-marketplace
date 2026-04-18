@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { projectsAPI } from '../services/api';
 import ProjectDetail from '../components/ProjectDetail';
+import { ArrowLeft } from 'lucide-react';
 
 function ProjectDetailsPage() {
   const { id } = useParams();
@@ -23,18 +24,15 @@ function ProjectDetailsPage() {
 
   return (
     <main className="page-container">
-      <header className="topbar">
-        <div>
-          <h1 className="page-title">Project Details</h1>
-          <p className="page-subtitle">Detailed project context, location and distance data.</p>
-        </div>
-        <div className="topbar-links">
-          <Link className="badge" to="/browse">Back to Browse</Link>
-        </div>
-      </header>
-      <section className="panel">
-        {error ? <p className="error-text">{error}</p> : <ProjectDetail project={project} />}
-      </section>
+      <Link to="/browse" className="btn-text" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', marginBottom: '2rem', color: 'var(--text-secondary)' }}>
+        <ArrowLeft size={18} /> Back to Browse
+      </Link>
+      
+      {error ? (
+        <p className="error-text">{error}</p>
+      ) : (
+        <ProjectDetail project={project} />
+      )}
     </main>
   );
 }

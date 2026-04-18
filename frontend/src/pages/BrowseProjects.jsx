@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
 import { projectsAPI } from '../services/api';
 import NearbyProjectsList from '../components/NearbyProjectsList';
 import { useAuth } from '../hooks/useAuth';
+import { MapPin, Search, RefreshCw, Crosshair } from 'lucide-react';
 
 const defaultCoordinates = { lat: 12.9716, lng: 77.5946 };
 
@@ -105,8 +105,8 @@ function BrowseProjects() {
 								<p className="helper-text">To browse nearby projects, we need your location. Choose an option below:</p>
 								
 								<div className="stack">
-									<button type="button" onClick={handleUseCurrentLocation} className="btn-primary">
-										Use Current Location
+									<button type="button" onClick={handleUseCurrentLocation} className="btn-primary" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem' }}>
+										<Crosshair size={18} /> Use Current Location
 									</button>
 
 									<div style={{ textAlign: 'center', margin: '0.5rem 0', color: 'var(--text-muted)' }}>or</div>
@@ -147,65 +147,69 @@ function BrowseProjects() {
 				</div>
 			)}
 
-			<header className="topbar">
-				<div>
-					<h1 className="page-title">Browse Nearby Projects</h1>
-					<p className="page-subtitle">Search by skills and distance-first matching within your area.</p>
-				</div>
-				<div className="topbar-links">
-					{isAuthenticated ? (
-						<>
-							<Link className="badge" to="/dashboard">Dashboard</Link>
-							<Link className="badge" to="/my-projects">My Projects</Link>
-						</>
-					) : (
-						<>
-							<Link className="badge" to="/">← Back to Home</Link>
-							<Link className="badge" to="/login">Sign In</Link>
-							<Link className="badge" to="/register">Register</Link>
-						</>
-					)}
-				</div>
+			<header style={{ marginBottom: '2rem' }}>
+				<h1 className="page-title">Discover Projects</h1>
+				<p className="page-subtitle">Find high-quality opportunities tailored to your skills and location.</p>
 			</header>
 
-			<section className="panel stack">
-				<div className="grid-2">
-					<div className="field">
-						<label htmlFor="search-query">Skills / Keywords</label>
-						<input
-							id="search-query"
-							value={query}
-							onChange={(event) => setQuery(event.target.value)}
-							placeholder="python, react, figma"
-						/>
+			<div className="sidebar-layout">
+				<aside className="sidebar">
+					<div className="panel stack" style={{ padding: '1.5rem' }}>
+						<h3 style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--text-primary)', marginTop: 0 }}>
+							<Search size={18} /> Search Filters
+						</h3>
+						
+						<div className="field">
+							<label htmlFor="search-query">Skills / Keywords</label>
+							<input
+								id="search-query"
+								value={query}
+								onChange={(event) => setQuery(event.target.value)}
+								placeholder="e.g. python, react, figma"
+							/>
+						</div>
+						
+						<div className="field">
+							<label htmlFor="search-location-mode">Location Mode</label>
+							<select id="search-location-mode" value={locationMode} onChange={(event) => setLocationMode(event.target.value)}>
+								<option value="nearby">Nearby Only (10km)</option>
+								<option value="any">Any Location (Global)</option>
+							</select>
+						</div>
+
+						<div className="field" style={{ marginTop: '1rem' }}>
+							<button type="button" onClick={runSearch} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem' }}>
+								<Search size={16} /> Apply Filters
+							</button>
+							<button type="button" onClick={() => loadNearby()} className="btn-secondary" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem', padding: '0.85rem' }}>
+								<RefreshCw size={16} /> Refresh Nearby
+							</button>
+						</div>
+
+						{error ? <p className="error-text" style={{ fontSize: '0.85rem', padding: '0.5rem' }}>{error}</p> : null}
+
+						<div style={{ marginTop: '2rem', paddingTop: '1.5rem', borderTop: '1px solid var(--border-primary)' }}>
+							<h3 style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--text-primary)', marginTop: 0 }}>
+								<MapPin size={18} /> Active Location
+							</h3>
+							<p className="helper-text">
+								Lat: {coordinates.lat.toFixed(4)}<br/>
+								Lng: {coordinates.lng.toFixed(4)}
+							</p>
+							<button type="button" onClick={() => setShowLocationPrompt(true)} className="btn-text" style={{ padding: 0, marginTop: '0.5rem' }}>
+								Change Location
+							</button>
+						</div>
 					</div>
-					<div className="field">
-						<label htmlFor="search-location-mode">Location mode</label>
-						<select id="search-location-mode" value={locationMode} onChange={(event) => setLocationMode(event.target.value)}>
-							<option value="nearby">Nearby only</option>
-							<option value="any">Any location</option>
-						</select>
+				</aside>
+
+				<section>
+					<div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
+						<h2 style={{ margin: 0 }}>{projects.length} Results Found</h2>
 					</div>
-				</div>
-
-				<div className="toolbar">
-					<button type="button" onClick={runSearch}>Search</button>
-					<button type="button" onClick={() => loadNearby()}>Refresh Nearby</button>
-					<span className="helper-text">Using coordinates: {coordinates.lat.toFixed(4)}, {coordinates.lng.toFixed(4)}</span>
-				</div>
-
-				{error ? <p className="error-text">{error}</p> : null}
-			</section>
-
-			<section className="panel stack">
-				<h2>Results</h2>
-				<NearbyProjectsList projects={projects} />
-			</section>
-
-			<section className="panel">
-				<h3>Map (optional)</h3>
-				<p className="helper-text">Leaflet map integration is optional and can be added as next step with project pin markers.</p>
-			</section>
+					<NearbyProjectsList projects={projects} />
+				</section>
+			</div>
 		</main>
 	);
 }

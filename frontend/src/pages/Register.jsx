@@ -15,16 +15,10 @@ function Register() {
   };
 
   return (
-    <main className="page-container">
-      <header className="topbar">
-        <div>
-          <h1 className="page-title">Create Your Account</h1>
-          <p className="page-subtitle">Join the premium talent marketplace today</p>
-        </div>
-        <div className="topbar-links">
-          <Link className="badge" to="/">← Back to Home</Link>
-          <Link className="badge" to="/login">Already have an account?</Link>
-        </div>
+    <main className="auth-container">
+      <header style={{ textAlign: 'center', marginBottom: '2rem' }}>
+        <h1 className="page-title">Create Your Account</h1>
+        <p className="page-subtitle">Join the premium talent marketplace today</p>
       </header>
 
       <section className="centered-panel">
@@ -32,6 +26,11 @@ function Register() {
           <div className="border-line"></div>
           <div className="panel-content">
             <RegisterForm onSubmit={handleRegister} />
+            <div style={{ marginTop: '1.5rem', textAlign: 'center' }}>
+              <p className="helper-text">
+                Already have an account? <Link to="/login" style={{ color: 'var(--accent-primary)', fontWeight: 'bold' }}>Sign in here</Link>
+              </p>
+            </div>
           </div>
         </div>
       </section>

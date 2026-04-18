@@ -7,6 +7,7 @@ import BrowseProjects from './pages/BrowseProjects';
 import { useAuth } from './hooks/useAuth';
 import MyProjects from './pages/MyProjects';
 import ProjectDetailsPage from './pages/ProjectDetailsPage';
+import Navbar from './components/Navbar';
 import './App.css';
 
 function ProtectedRoute({ children }) {
@@ -31,6 +32,8 @@ function App() {
   return (
     <Router>
       <div className="app-shell">
+        <div className="grid-overlay"></div>
+        <Navbar />
         <Routes>
           <Route path="/" element={<Landing />} />
           <Route path="/login" element={<Login />} />
