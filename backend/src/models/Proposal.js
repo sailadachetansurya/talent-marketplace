@@ -16,4 +16,8 @@ const proposalSchema = new mongoose.Schema({
 proposalSchema.index({ projectId: 1 });
 proposalSchema.index({ projectId: 1, talentId: 1 }, { unique: true });
 
+proposalSchema.virtual('proposalId').get(function getProposalId() {
+  return this._id.toString();
+});
+
 module.exports = mongoose.model('Proposal', proposalSchema);

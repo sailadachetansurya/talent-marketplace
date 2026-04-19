@@ -1,11 +1,23 @@
 import { MapPin, DollarSign, Calendar, Navigation, Briefcase } from 'lucide-react';
 
+const extractProjectCity = (project) => {
+  const cityFromLocation = project?.location?.city || project?.city;
+  if (cityFromLocation) {
+    return cityFromLocation;
+  }
+
+  const description = String(project?.description || '');
+  const match = description.match(/Preferred location:\s*([^.,;]+)/i);
+  return match?.[1]?.trim() || '';
+};
+
 function ProjectDetail({ project }) {
   if (!project) {
     return <p className="helper-text" style={{ textAlign: 'center', padding: '3rem' }}>Loading project details...</p>;
   }
 
   const [lng, lat] = project.location?.coordinates || [];
+  const city = extractProjectCity(project);
 
   return (
     <div className="project-detail-layout">
@@ -88,7 +100,9 @@ function ProjectDetail({ project }) {
                 </div>
                 <div>
                   <p className="helper-text" style={{ fontSize: '0.8rem', textTransform: 'uppercase' }}>Distance from you</p>
-                  <p style={{ margin: 0, fontWeight: 700, fontSize: '1.1rem' }}>{Number(project.distanceKm).toFixed(1)} km</p>
+                  <p style={{ margin: 0, fontWeight: 700, fontSize: '1.1rem' }}>
+                    {Number(project.distanceKm).toFixed(1)} km{city ? ` • ${city}` : ''}
+                  </p>
                 </div>
               </div>
             )}

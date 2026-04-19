@@ -9,6 +9,7 @@ import MyProjects from './pages/MyProjects';
 import ProjectDetailsPage from './pages/ProjectDetailsPage';
 import Navbar from './components/Navbar';
 import './App.css';
+import Portfolio from './pages/Portfolio';
 
 function ProtectedRoute({ children }) {
   const { loading, isAuthenticated } = useAuth();
@@ -51,6 +52,14 @@ function App() {
             element={(
               <ProtectedRoute>
                 <MyProjects />
+              </ProtectedRoute>
+            )}
+          />
+          <Route
+            path="/portfolio"
+            element={(
+              <ProtectedRoute>
+                <Portfolio />
               </ProtectedRoute>
             )}
           />

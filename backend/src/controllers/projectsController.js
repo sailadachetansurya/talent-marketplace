@@ -11,6 +11,16 @@ const {
 
 const MAX_SEARCH_LENGTH = 100;
 
+const withProjectAlias = (project) => ({
+	...project,
+	projectId: String(project?._id || project?.projectId || '')
+});
+
+const withProposalAlias = (proposal) => ({
+	...proposal,
+	proposalId: String(proposal?._id || proposal?.proposalId || '')
+});
+
 exports.createProject = async (req, res) => {
 	try {
 		const {
@@ -48,7 +58,7 @@ exports.createProject = async (req, res) => {
 			status: 'open'
 		});
 
-		return res.status(201).json({ project });
+		return res.status(201).json({ project: withProjectAlias(project.toObject()) });
 	} catch (error) {
 		return res.status(400).json({ error: error.message });
 	}
@@ -64,6 +74,7 @@ exports.getMyProjects = async (req, res) => {
 
 		const normalizedProjects = projects.map((project) => ({
 			...project,
+			projectId: String(project._id),
 			status: project.status || 'open'
 		}));
 
@@ -95,6 +106,7 @@ exports.getNearbyProjects = async (req, res) => {
 		return res.json({
 			projects: projects.map((project) => ({
 				...project,
+				projectId: String(project._id),
 				distanceKm: Number((project.distanceMeters / 1000).toFixed(2))
 			}))
 		});
@@ -150,13 +162,14 @@ exports.searchProjects = async (req, res) => {
 			return res.json({
 				projects: filteredProjects.map((project) => ({
 					...project,
+					projectId: String(project._id),
 					distanceKm: Number((project.distanceMeters / 1000).toFixed(2))
 				}))
 			});
 		}
 
 		const projects = await Project.find({}).sort({ createdAt: -1 }).lean();
-		return res.json({ projects: projects.filter(matchesQuery) });
+		return res.json({ projects: projects.filter(matchesQuery).map(withProjectAlias) });
 	} catch (error) {
 		return res.status(500).json({ error: error.message });
 	}
@@ -187,7 +200,7 @@ exports.getProjectById = async (req, res) => {
 
 		return res.json({
 			project: {
-				...project,
+				...withProjectAlias(project),
 				distanceKm
 			}
 		});
@@ -248,7 +261,7 @@ exports.submitProposal = async (req, res) => {
 		}
 
 		return res.status(201).json({
-			proposal,
+			proposal: withProposalAlias(proposal.toObject()),
 			match: {
 				distanceKm,
 				geoAware: distanceKm !== null
@@ -299,7 +312,7 @@ exports.submitQuickProposal = async (req, res) => {
 
 		return res.status(201).json({
 			message: 'Quick proposal submitted',
-			proposal
+			proposal: withProposalAlias(proposal.toObject())
 		});
 	} catch (error) {
 		if (error.code === 11000) {
@@ -342,7 +355,7 @@ exports.getProjectProposals = async (req, res) => {
 					);
 				}
 				return {
-					...proposal,
+					...withProposalAlias(proposal),
 					distanceKm
 				};
 			})
@@ -354,7 +367,7 @@ exports.getProjectProposals = async (req, res) => {
 			});
 
 		return res.json({
-			project,
+			project: withProjectAlias(project.toObject()),
 			proposals: normalized
 		});
 	} catch (error) {
@@ -399,7 +412,7 @@ exports.assignTalent = async (req, res) => {
 
 		return res.json({
 			message: 'Talent assigned successfully',
-			project: populatedProject
+			project: withProjectAlias(populatedProject)
 		});
 	} catch (error) {
 		return res.status(500).json({ error: error.message });
@@ -428,9 +441,62 @@ exports.acceptProject = async (req, res) => {
 
 		return res.json({
 			message: 'Project accepted',
-			project: populatedProject
+			project: withProjectAlias(populatedProject)
 		});
 	} catch (error) {
 		return res.status(500).json({ error: error.message });
 	}
+};
+
+exports.updateProposalStatus = async (req, res) => {
+	try {
+		const { id, proposalId } = req.params;
+		const status = toTrimmedString(req.body.status);
+		if (!mongoose.Types.ObjectId.isValid(id) || !mongoose.Types.ObjectId.isValid(proposalId)) {
+			return res.status(400).json({ error: 'Invalid project id or proposal id' });
+		}
+
+		if (!['submitted', 'assigned', 'rejected'].includes(status)) {
+			return res.status(400).json({ error: 'Invalid status value' });
+		}
+
+		const project = await Project.findById(id);
+		if (!project) {
+			return res.status(404).json({ error: 'Project not found' });
+		}
+
+		const isOwner = String(project.clientId) === String(req.user._id);
+		if (!isOwner && req.user.role !== 'admin') {
+			return res.status(403).json({ error: 'Only project owners or admin can update proposal status' });
+		}
+
+		const proposal = await Proposal.findOne({ _id: proposalId, projectId: id });
+		if (!proposal) {
+			return res.status(404).json({ error: 'Proposal not found' });
+		}
+
+		proposal.status = status;
+		await proposal.save();
+
+		if (status === 'assigned') {
+			project.assignedTalentId = proposal.talentId;
+			project.status = 'assigned';
+			await project.save();
+		}
+
+		return res.json({
+			message: 'Proposal status updated',
+			proposal: withProposalAlias(proposal.toObject())
+		});
+	} catch (error) {
+		return res.status(500).json({ error: error.message });
+	}
+};
+
+exports.assignTalentOverride = async (req, res) => {
+	if (req.user.role !== 'admin') {
+		return res.status(403).json({ error: 'Only admin can override assignment' });
+	}
+
+	return exports.assignTalent(req, res);
 };

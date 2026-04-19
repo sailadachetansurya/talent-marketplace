@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import ProfilePortfolio from '../components/ProfilePortfolio';
 import VerifiedBadge from '../components/VerifiedBadge';
@@ -9,6 +9,48 @@ function Portfolio() {
   const { user, updateUser } = useAuth();
   const [message, setMessage] = useState('');
   const [error, setError] = useState('');
+  const [loadingProfile, setLoadingProfile] = useState(false);
+
+  useEffect(() => {
+    let cancelled = false;
+
+    const loadProfile = async () => {
+      setLoadingProfile(true);
+      try {
+        const response = await usersAPI.me();
+        if (!cancelled && response.data?.user) {
+          updateUser(response.data.user);
+        }
+      } catch (loadError) {
+        if (!cancelled) {
+          setError(loadError.response?.data?.error || 'Failed to load profile data');
+        }
+      } finally {
+        if (!cancelled) {
+          setLoadingProfile(false);
+        }
+      }
+    };
+
+    loadProfile();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [updateUser]);
+
+  const handleProfileSave = async (formData) => {
+    setMessage('');
+    setError('');
+
+    try {
+      const response = await usersAPI.updateProfile(formData);
+      updateUser(response.data.user || user);
+      setMessage('Profile updated successfully');
+    } catch (saveError) {
+      setError(saveError.response?.data?.error || 'Profile save failed');
+    }
+  };
 
   const handlePortfolioUpload = async (formData) => {
     setMessage('');
@@ -16,7 +58,7 @@ function Portfolio() {
 
     try {
       const response = await usersAPI.uploadPortfolio(formData);
-      updateUser({
+      updateUser(response.data.user || {
         ...user,
         portfolio: response.data.portfolio || []
       });
@@ -44,7 +86,13 @@ function Portfolio() {
       </header>
 
       <section className="panel">
-        <ProfilePortfolio portfolio={user?.portfolio || []} onUpload={handlePortfolioUpload} />
+        <ProfilePortfolio
+          portfolio={user?.portfolio || []}
+          userProfile={user}
+          onProfileSave={handleProfileSave}
+          onUpload={handlePortfolioUpload}
+        />
+        {loadingProfile ? <p className="helper-text">Syncing profile data...</p> : null}
         {message ? <p className="success-text">{message}</p> : null}
         {error ? <p className="error-text">{error}</p> : null}
       </section>

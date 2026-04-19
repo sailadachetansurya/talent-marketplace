@@ -2,12 +2,23 @@ const User = require('../models/User');
 const jwt = require('jsonwebtoken');
 const { parseCoordinates } = require('../utils/geoHelpers');
 const { normalizeEmail } = require('../utils/sanitize');
+const { buildUserProfilePayload, toTrimmedString, normalizeLocation } = require('../utils/userProfile');
 
 const getToken = (userId) => jwt.sign({ userId }, process.env.JWT_SECRET, { expiresIn: '7d' });
 
 exports.register = async (req, res) => {
   try {
-    const { name, email, password, location, role } = req.body;
+    const {
+      name,
+      email,
+      password,
+      location,
+      role,
+      companyName,
+      adminLevel,
+      experienceLevel,
+      rating
+    } = req.body;
     const normalizedEmail = normalizeEmail(email);
 
     if (!name || !normalizedEmail || !password) {
@@ -20,23 +31,22 @@ exports.register = async (req, res) => {
     }
 
     // Prepare location data
-    let locationData = { type: 'Point', coordinates: [0, 0] };
+    let locationData = normalizeLocation({});
     
     if (location) {
       // Check if it's the new format (country, state, city)
       if (location.country || location.state || location.city) {
-        locationData = {
-          country: location.country || '',
-          state: location.state || '',
-          city: location.city || '',
-          type: 'Point',
-          coordinates: [0, 0]
-        };
+        locationData = normalizeLocation(location);
       } else {
         // Legacy format with lat/lng coordinates
         const coordinates = parseCoordinates(location);
         if (coordinates) {
-          locationData = { type: 'Point', coordinates };
+          locationData = normalizeLocation({
+            ...location,
+            longitude: coordinates[0],
+            latitude: coordinates[1],
+            coordinates
+          });
         }
       }
     }
@@ -46,7 +56,13 @@ exports.register = async (req, res) => {
       email: normalizedEmail,
       password,
       role: ['client', 'talent'].includes(role) ? role : 'client',
-      location: locationData
+      location: locationData,
+      roleProfile: {
+        adminLevel: Number(adminLevel || 1),
+        companyName: toTrimmedString(companyName),
+        experienceLevel: toTrimmedString(experienceLevel),
+        rating: Number(rating || 0)
+      }
     });
 
     await user.save();
@@ -54,14 +70,7 @@ exports.register = async (req, res) => {
     const token = getToken(user._id);
     return res.status(201).json({
       token,
-      user: {
-        id: user._id,
-        name: user.name,
-        role: user.role,
-        location: user.location,
-        verified: user.verified,
-        portfolio: user.portfolio || []
-      }
+      user: buildUserProfilePayload(user)
     });
   } catch (error) {
     return res.status(400).json({ error: error.message });
@@ -84,14 +93,7 @@ exports.login = async (req, res) => {
     const token = getToken(user._id);
     return res.json({
       token,
-      user: {
-        id: user._id,
-        name: user.name,
-        role: user.role,
-        location: user.location,
-        verified: user.verified,
-        portfolio: user.portfolio || []
-      }
+      user: buildUserProfilePayload(user)
     });
   } catch (error) {
     return res.status(400).json({ error: error.message });

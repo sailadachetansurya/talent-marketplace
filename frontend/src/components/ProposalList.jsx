@@ -11,6 +11,7 @@ function ProposalList({ proposals, assignedTalentId, onHire }) {
     <div className="projects-grid">
       {proposals.map((proposal) => {
         const isAssigned = proposal.status === 'assigned' || String(assignedTalentId || '') === String(proposal.talentId?._id || '');
+        const talentCity = proposal.talentId?.location?.city || '';
         return (
           <article key={proposal._id} className="project-card">
             <h3>
@@ -20,7 +21,7 @@ function ProposalList({ proposals, assignedTalentId, onHire }) {
             <p><strong>Rate:</strong> ${proposal.rate}</p>
             <p><strong>Status:</strong> <span className={`badge ${isAssigned ? 'success' : 'warn'}`}>{proposal.status}</span></p>
             {proposal.distanceKm !== null && proposal.distanceKm !== undefined ? (
-              <p><strong>Distance:</strong> {proposal.distanceKm} km</p>
+              <p><strong>Distance:</strong> {proposal.distanceKm} km{talentCity ? ` • ${talentCity}` : ''}</p>
             ) : null}
             <p>{proposal.pitch}</p>
 
@@ -60,7 +61,10 @@ ProposalList.propTypes = {
     talentId: PropTypes.shape({
       _id: PropTypes.string,
       name: PropTypes.string,
-      verified: PropTypes.bool
+      verified: PropTypes.bool,
+      location: PropTypes.shape({
+        city: PropTypes.string
+      })
     })
   })).isRequired,
   assignedTalentId: PropTypes.string,

@@ -19,4 +19,8 @@ const projectSchema = new mongoose.Schema({
 projectSchema.index({ location: '2dsphere' });
 projectSchema.index({ skills: 1 });
 
+projectSchema.virtual('projectId').get(function getProjectId() {
+  return this._id.toString();
+});
+
 module.exports = mongoose.model('Project', projectSchema);

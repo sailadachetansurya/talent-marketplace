@@ -1,8 +1,9 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useCallback } from 'react';
 import { projectsAPI } from '../services/api';
 import NearbyProjectsList from '../components/NearbyProjectsList';
 import { useAuth } from '../hooks/useAuth';
 import { MapPin, Search, RefreshCw, Crosshair } from 'lucide-react';
+import { debounce } from 'lodash';
 
 const defaultCoordinates = { lat: 12.9716, lng: 77.5946 };
 
@@ -15,6 +16,32 @@ function BrowseProjects() {
 	const [error, setError] = useState('');
 	const [showLocationPrompt, setShowLocationPrompt] = useState(false);
 	const [manualLocation, setManualLocation] = useState({ lat: '', lng: '' });
+
+	const runSearch = async (searchQuery) => {
+		setError('');
+		try {
+			const response = await projectsAPI.search({
+				q: searchQuery,
+				location: locationMode,
+				lat: coordinates.lat,
+				lng: coordinates.lng
+			});
+			setProjects(response.data.projects || []);
+		} catch (searchError) {
+			setError(searchError.response?.data?.error || 'Search failed');
+		}
+	};
+
+	const debouncedSearch = useCallback(debounce(runSearch, 500), [coordinates, locationMode]);
+
+	useEffect(() => {
+		if (query) {
+			debouncedSearch(query);
+		}
+		return () => {
+			debouncedSearch.cancel();
+		};
+	}, [query, debouncedSearch]);
 
 	useEffect(() => {
 		if (!isAuthenticated) {
@@ -42,23 +69,10 @@ function BrowseProjects() {
 	};
 
 	useEffect(() => {
-		loadNearby(coordinates);
-	}, [coordinates.lat, coordinates.lng]);
-
-	const runSearch = async () => {
-		setError('');
-		try {
-			const response = await projectsAPI.search({
-				q: query,
-				location: locationMode,
-				lat: coordinates.lat,
-				lng: coordinates.lng
-			});
-			setProjects(response.data.projects || []);
-		} catch (searchError) {
-			setError(searchError.response?.data?.error || 'Search failed');
+		if (!query) {
+			loadNearby(coordinates);
 		}
-	};
+	}, [coordinates.lat, coordinates.lng, query]);
 
 	const handleUseCurrentLocation = () => {
 		if (navigator.geolocation) {

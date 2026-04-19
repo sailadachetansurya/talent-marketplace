@@ -30,6 +30,9 @@ function Navbar() {
               <Link to="/my-projects" className={`nav-link ${location.pathname === '/my-projects' ? 'active' : ''}`}>
                 <FolderKanban size={18} /> My Projects
               </Link>
+              <Link to="/portfolio" className="nav-link">
+                <UserCircle size={18} /> Profile
+              </Link>
               <button onClick={logout} className="btn-text nav-link" style={{ color: 'var(--error)' }}>
                 <LogOut size={18} /> Logout
               </button>
