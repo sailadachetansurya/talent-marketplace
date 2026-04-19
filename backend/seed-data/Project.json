@@ -1,100 +1,2602 @@
-[{"id":1,"title":"error: undefined method `first' for nil:NilClass","description":"Nullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.\n\nIn quis justo. Maecenas rhoncus aliquam lacus. Morbi quis tortor id nulla ultrices aliquet.\n\nMaecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.","skills":[{},{},{},{}],"budget":16186,"deadline":"6/8/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Zhanbei","latitude":41.149869,"longitude":114.722326},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":2,"title":"error: undefined method `first' for nil:NilClass","description":"Fusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.\n\nSed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.","skills":[{},{},{},{}],"budget":2232,"deadline":"9/11/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Bandong","latitude":26.108775,"longitude":118.776895},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":3,"title":"error: undefined method `first' for nil:NilClass","description":"Integer tincidunt ante vel ipsum. Praesent blandit lacinia erat. Vestibulum sed magna at nunc commodo placerat.","skills":[{},{}],"budget":16260,"deadline":"10/27/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Putrajawa","latitude":-7.003074,"longitude":108.0035567},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":4,"title":"error: undefined method `first' for nil:NilClass","description":"Curabitur in libero ut massa volutpat convallis. Morbi odio odio, elementum eu, interdum eu, tincidunt in, leo. Maecenas pulvinar lobortis est.\n\nPhasellus sit amet erat. Nulla tempus. Vivamus in felis eu sapien cursus vestibulum.","skills":[{},{},{},{},{},{}],"budget":3991,"deadline":"1/5/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Sumisip","latitude":6.4361438,"longitude":122.0324423},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":5,"title":"error: undefined method `first' for nil:NilClass","description":"Nulla ut erat id mauris vulputate elementum. Nullam varius. Nulla facilisi.\n\nCras non velit nec nisi vulputate nonummy. Maecenas tincidunt lacus at velit. Vivamus vel nulla eget eros elementum pellentesque.\n\nQuisque porta volutpat erat. Quisque erat eros, viverra eget, congue eget, semper rutrum, nulla. Nunc purus.","skills":[{},{},{},{},{},{}],"budget":14815,"deadline":"12/4/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Houyu","latitude":25.864049,"longitude":119.540362},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":6,"title":"error: undefined method `first' for nil:NilClass","description":"Proin interdum mauris non ligula pellentesque ultrices. Phasellus id sapien in sapien iaculis congue. Vivamus metus arcu, adipiscing molestie, hendrerit at, vulputate vitae, nisl.\n\nAenean lectus. Pellentesque eget nunc. Donec quis orci eget orci vehicula condimentum.","skills":[{},{},{}],"budget":1223,"deadline":"12/20/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Fucheng","latitude":37.868872,"longitude":116.144417},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":7,"title":"error: undefined method `first' for nil:NilClass","description":"Sed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.\n\nPellentesque at nulla. Suspendisse potenti. Cras in purus eu magna vulputate luctus.\n\nCum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vivamus vestibulum sagittis sapien. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.","skills":[{},{},{}],"budget":6933,"deadline":"7/4/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Świnice Warckie","latitude":52.0408964,"longitude":18.9179279},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":8,"title":"error: undefined method `first' for nil:NilClass","description":"Phasellus sit amet erat. Nulla tempus. Vivamus in felis eu sapien cursus vestibulum.","skills":[{},{}],"budget":10066,"deadline":"4/5/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Aguilar","latitude":14.2352143,"longitude":120.9428391},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":9,"title":"error: undefined method `first' for nil:NilClass","description":"In quis justo. Maecenas rhoncus aliquam lacus. Morbi quis tortor id nulla ultrices aliquet.\n\nMaecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.","skills":[{},{},{},{}],"budget":18344,"deadline":"1/16/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Harhorin","latitude":47.1900322,"longitude":102.8340449},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":10,"title":"error: undefined method `first' for nil:NilClass","description":"Praesent id massa id nisl venenatis lacinia. Aenean sit amet justo. Morbi ut odio.","skills":[{},{},{}],"budget":10026,"deadline":"1/13/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Mrkonjić Grad","latitude":44.4186959,"longitude":17.0868199},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":11,"title":"error: undefined method `first' for nil:NilClass","description":"Mauris enim leo, rhoncus sed, vestibulum sit amet, cursus id, turpis. Integer aliquet, massa id lobortis convallis, tortor risus dapibus augue, vel accumsan tellus nisi eu orci. Mauris lacinia sapien quis libero.\n\nNullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.","skills":[{},{}],"budget":1301,"deadline":"1/23/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Amieira","latitude":41.1848533,"longitude":-8.6239676},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":12,"title":"error: undefined method `first' for nil:NilClass","description":"Vestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.\n\nDuis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.","skills":[{},{}],"budget":18563,"deadline":"8/9/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Maracaibo","latitude":10.6544509,"longitude":-71.7147951},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":13,"title":"error: undefined method `first' for nil:NilClass","description":"Aenean lectus. Pellentesque eget nunc. Donec quis orci eget orci vehicula condimentum.","skills":[{},{},{},{},{},{}],"budget":7935,"deadline":"12/17/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Liangnong","latitude":29.919421,"longitude":121.085794},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":14,"title":"error: undefined method `first' for nil:NilClass","description":"In quis justo. Maecenas rhoncus aliquam lacus. Morbi quis tortor id nulla ultrices aliquet.\n\nMaecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.\n\nMaecenas tristique, est et tempus semper, est quam pharetra magna, ac consequat metus sapien ut nunc. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Mauris viverra diam vitae quam. Suspendisse potenti.","skills":[{},{}],"budget":4531,"deadline":"6/23/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Obrera","latitude":19.4146406,"longitude":-99.1395519},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":15,"title":"error: undefined method `first' for nil:NilClass","description":"Duis bibendum. Morbi non quam nec dui luctus rutrum. Nulla tellus.","skills":[{},{},{},{},{}],"budget":17792,"deadline":"2/28/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Suqu","latitude":32.391736,"longitude":119.435046},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":16,"title":"error: undefined method `first' for nil:NilClass","description":"Fusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.","skills":[{},{},{},{}],"budget":14350,"deadline":"6/30/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Stari Bohorodchany","latitude":48.8334498,"longitude":24.5221952},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":17,"title":"error: undefined method `first' for nil:NilClass","description":"Duis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.\n\nMauris enim leo, rhoncus sed, vestibulum sit amet, cursus id, turpis. Integer aliquet, massa id lobortis convallis, tortor risus dapibus augue, vel accumsan tellus nisi eu orci. Mauris lacinia sapien quis libero.\n\nNullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.","skills":[{},{},{},{},{},{}],"budget":3562,"deadline":"9/4/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Huangbu","latitude":23.124134,"longitude":115.138892},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":18,"title":"error: undefined method `first' for nil:NilClass","description":"Suspendisse potenti. In eleifend quam a odio. In hac habitasse platea dictumst.","skills":[{},{},{},{},{}],"budget":12104,"deadline":"2/21/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Shuangshipu","latitude":29.830962,"longitude":104.848829},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":19,"title":"error: undefined method `first' for nil:NilClass","description":"Integer ac leo. Pellentesque ultrices mattis odio. Donec vitae nisi.\n\nNam ultrices, libero non mattis pulvinar, nulla pede ullamcorper augue, a suscipit nulla elit ac nulla. Sed vel enim sit amet nunc viverra dapibus. Nulla suscipit ligula in lacus.","skills":[{},{},{},{}],"budget":7594,"deadline":"4/21/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Ligang","latitude":31.919897,"longitude":120.085146},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":20,"title":"error: undefined method `first' for nil:NilClass","description":"Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin risus. Praesent lectus.\n\nVestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.","skills":[{},{},{},{},{}],"budget":7873,"deadline":"7/12/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Sandaogou","latitude":41.468342,"longitude":115.437602},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":21,"title":"error: undefined method `first' for nil:NilClass","description":"Morbi non lectus. Aliquam sit amet diam in magna bibendum imperdiet. Nullam orci pede, venenatis non, sodales sed, tincidunt eu, felis.\n\nFusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.\n\nSed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.","skills":[{},{},{}],"budget":11719,"deadline":"2/13/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Québec","latitude":46.7530428,"longitude":-71.2196569},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":22,"title":"error: undefined method `first' for nil:NilClass","description":"Fusce consequat. Nulla nisl. Nunc nisl.\n\nDuis bibendum, felis sed interdum venenatis, turpis enim blandit mi, in porttitor pede justo eu massa. Donec dapibus. Duis at velit eu est congue elementum.\n\nIn hac habitasse platea dictumst. Morbi vestibulum, velit id pretium iaculis, diam erat fermentum justo, nec condimentum neque sapien placerat ante. Nulla justo.","skills":[{},{},{}],"budget":11550,"deadline":"2/2/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Bamusso","latitude":4.4308445,"longitude":8.941094},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":23,"title":"error: undefined method `first' for nil:NilClass","description":"Donec diam neque, vestibulum eget, vulputate ut, ultrices vel, augue. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec pharetra, magna vestibulum aliquet ultrices, erat tortor sollicitudin mi, sit amet lobortis sapien sapien non mi. Integer ac neque.\n\nDuis bibendum. Morbi non quam nec dui luctus rutrum. Nulla tellus.","skills":[{},{},{}],"budget":9200,"deadline":"8/31/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Wenwuba","latitude":25.600871,"longitude":115.804049},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":24,"title":"error: undefined method `first' for nil:NilClass","description":"Vestibulum ac est lacinia nisi venenatis tristique. Fusce congue, diam id ornare imperdiet, sapien urna pretium nisl, ut volutpat sapien arcu sed augue. Aliquam erat volutpat.\n\nIn congue. Etiam justo. Etiam pretium iaculis justo.\n\nIn hac habitasse platea dictumst. Etiam faucibus cursus urna. Ut tellus.","skills":[{},{}],"budget":17754,"deadline":"11/18/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Agía Varvára","latitude":37.9904219,"longitude":23.6583002},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":25,"title":"error: undefined method `first' for nil:NilClass","description":"Suspendisse potenti. In eleifend quam a odio. In hac habitasse platea dictumst.","skills":[{},{},{},{}],"budget":12534,"deadline":"11/3/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Thị Trấn Cẩm Thủy","latitude":20.2109764,"longitude":105.4683193},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":26,"title":"error: undefined method `first' for nil:NilClass","description":"Vestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.\n\nDuis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.\n\nMauris enim leo, rhoncus sed, vestibulum sit amet, cursus id, turpis. Integer aliquet, massa id lobortis convallis, tortor risus dapibus augue, vel accumsan tellus nisi eu orci. Mauris lacinia sapien quis libero.","skills":[{},{},{}],"budget":10428,"deadline":"12/10/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Köln","latitude":50.9093945,"longitude":7.0486698},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":27,"title":"error: undefined method `first' for nil:NilClass","description":"In hac habitasse platea dictumst. Etiam faucibus cursus urna. Ut tellus.\n\nNulla ut erat id mauris vulputate elementum. Nullam varius. Nulla facilisi.","skills":[{},{},{},{},{}],"budget":16868,"deadline":"8/2/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Łęki Szlacheckie","latitude":51.2109898,"longitude":19.7526658},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":28,"title":"error: undefined method `first' for nil:NilClass","description":"Integer tincidunt ante vel ipsum. Praesent blandit lacinia erat. Vestibulum sed magna at nunc commodo placerat.\n\nPraesent blandit. Nam nulla. Integer pede justo, lacinia eget, tincidunt eget, tempus vel, pede.","skills":[{},{},{}],"budget":8404,"deadline":"9/8/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Galesong","latitude":-5.3383734,"longitude":119.3831026},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":29,"title":"error: undefined method `first' for nil:NilClass","description":"Fusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.\n\nSed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.","skills":[{},{},{},{},{}],"budget":5516,"deadline":"5/31/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Lijiaping","latitude":26.855047,"longitude":100.22775},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":30,"title":"error: undefined method `first' for nil:NilClass","description":"Proin interdum mauris non ligula pellentesque ultrices. Phasellus id sapien in sapien iaculis congue. Vivamus metus arcu, adipiscing molestie, hendrerit at, vulputate vitae, nisl.\n\nAenean lectus. Pellentesque eget nunc. Donec quis orci eget orci vehicula condimentum.\n\nCurabitur in libero ut massa volutpat convallis. Morbi odio odio, elementum eu, interdum eu, tincidunt in, leo. Maecenas pulvinar lobortis est.","skills":[{},{},{},{},{}],"budget":6604,"deadline":"12/17/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Dingzigu","latitude":39.174484,"longitude":117.164388},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":31,"title":"error: undefined method `first' for nil:NilClass","description":"Integer ac leo. Pellentesque ultrices mattis odio. Donec vitae nisi.","skills":[{},{}],"budget":15898,"deadline":"4/14/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Dushk","latitude":41.0004802,"longitude":19.6847625},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":32,"title":"error: undefined method `first' for nil:NilClass","description":"Maecenas tristique, est et tempus semper, est quam pharetra magna, ac consequat metus sapien ut nunc. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Mauris viverra diam vitae quam. Suspendisse potenti.\n\nNullam porttitor lacus at turpis. Donec posuere metus vitae ipsum. Aliquam non mauris.","skills":[{},{},{}],"budget":7627,"deadline":"11/11/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Santa Eulalia","latitude":-11.9019296,"longitude":-76.6658165},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":33,"title":"error: undefined method `first' for nil:NilClass","description":"Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin risus. Praesent lectus.\n\nVestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.\n\nDuis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.","skills":[{},{}],"budget":9670,"deadline":"2/5/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Tianyi","latitude":22.278214,"longitude":114.182575},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":34,"title":"error: undefined method `first' for nil:NilClass","description":"Morbi porttitor lorem id ligula. Suspendisse ornare consequat lectus. In est risus, auctor sed, tristique in, tempus sit amet, sem.\n\nFusce consequat. Nulla nisl. Nunc nisl.","skills":[{},{},{}],"budget":9488,"deadline":"12/1/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Opi","latitude":6.7702718,"longitude":7.4300234},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":35,"title":"error: undefined method `first' for nil:NilClass","description":"Phasellus in felis. Donec semper sapien a libero. Nam dui.\n\nProin leo odio, porttitor id, consequat in, consequat ut, nulla. Sed accumsan felis. Ut at dolor quis odio consequat varius.","skills":[{},{},{},{}],"budget":19814,"deadline":"10/29/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Scottsdale","latitude":33.6160293,"longitude":-111.8926303},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":36,"title":"error: undefined method `first' for nil:NilClass","description":"Mauris enim leo, rhoncus sed, vestibulum sit amet, cursus id, turpis. Integer aliquet, massa id lobortis convallis, tortor risus dapibus augue, vel accumsan tellus nisi eu orci. Mauris lacinia sapien quis libero.","skills":[{},{},{},{}],"budget":5266,"deadline":"8/1/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Klakeh","latitude":-6.9932513,"longitude":111.6720346},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":37,"title":"error: undefined method `first' for nil:NilClass","description":"Aenean fermentum. Donec ut mauris eget massa tempor convallis. Nulla neque libero, convallis eget, eleifend luctus, ultricies eu, nibh.\n\nQuisque id justo sit amet sapien dignissim vestibulum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Nulla dapibus dolor vel est. Donec odio justo, sollicitudin ut, suscipit a, feugiat et, eros.","skills":[{},{},{},{},{},{}],"budget":2828,"deadline":"1/31/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"San Antonio","latitude":19.3851705,"longitude":-99.1837453},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":38,"title":"error: undefined method `first' for nil:NilClass","description":"In quis justo. Maecenas rhoncus aliquam lacus. Morbi quis tortor id nulla ultrices aliquet.\n\nMaecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.","skills":[{},{},{}],"budget":18630,"deadline":"7/1/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Chadan","latitude":18.9494246,"longitude":72.8305922},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":39,"title":"error: undefined method `first' for nil:NilClass","description":"Nullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.\n\nIn quis justo. Maecenas rhoncus aliquam lacus. Morbi quis tortor id nulla ultrices aliquet.\n\nMaecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.","skills":[{},{},{},{}],"budget":1867,"deadline":"7/28/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Xinxu","latitude":22.863502,"longitude":114.333767},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":40,"title":"error: undefined method `first' for nil:NilClass","description":"Proin leo odio, porttitor id, consequat in, consequat ut, nulla. Sed accumsan felis. Ut at dolor quis odio consequat varius.\n\nInteger ac leo. Pellentesque ultrices mattis odio. Donec vitae nisi.\n\nNam ultrices, libero non mattis pulvinar, nulla pede ullamcorper augue, a suscipit nulla elit ac nulla. Sed vel enim sit amet nunc viverra dapibus. Nulla suscipit ligula in lacus.","skills":[{},{},{},{},{}],"budget":980,"deadline":"12/22/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Rongxing","latitude":40.784068,"longitude":122.1039229},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":41,"title":"error: undefined method `first' for nil:NilClass","description":"Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin risus. Praesent lectus.","skills":[{},{},{},{},{}],"budget":6678,"deadline":"1/12/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Palma De Mallorca","latitude":39.5558392,"longitude":2.5941239},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":42,"title":"error: undefined method `first' for nil:NilClass","description":"Vestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.","skills":[{},{}],"budget":14969,"deadline":"7/24/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Horodyshche","latitude":49.2917766,"longitude":31.4465327},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":43,"title":"error: undefined method `first' for nil:NilClass","description":"Fusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.\n\nSed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.\n\nPellentesque at nulla. Suspendisse potenti. Cras in purus eu magna vulputate luctus.","skills":[{},{},{},{}],"budget":8884,"deadline":"9/23/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Talas","latitude":42.5317628,"longitude":72.2304571},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":44,"title":"error: undefined method `first' for nil:NilClass","description":"Vestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.\n\nDuis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.\n\nMauris enim leo, rhoncus sed, vestibulum sit amet, cursus id, turpis. Integer aliquet, massa id lobortis convallis, tortor risus dapibus augue, vel accumsan tellus nisi eu orci. Mauris lacinia sapien quis libero.","skills":[{},{},{},{}],"budget":11633,"deadline":"10/20/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Cungking","latitude":-8.2138062,"longitude":114.3521951},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":45,"title":"error: undefined method `first' for nil:NilClass","description":"Aenean lectus. Pellentesque eget nunc. Donec quis orci eget orci vehicula condimentum.\n\nCurabitur in libero ut massa volutpat convallis. Morbi odio odio, elementum eu, interdum eu, tincidunt in, leo. Maecenas pulvinar lobortis est.\n\nPhasellus sit amet erat. Nulla tempus. Vivamus in felis eu sapien cursus vestibulum.","skills":[{},{},{}],"budget":15870,"deadline":"7/4/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Athens","latitude":37.9838096,"longitude":23.7275388},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":46,"title":"error: undefined method `first' for nil:NilClass","description":"Aliquam quis turpis eget elit sodales scelerisque. Mauris sit amet eros. Suspendisse accumsan tortor quis turpis.\n\nSed ante. Vivamus tortor. Duis mattis egestas metus.\n\nAenean fermentum. Donec ut mauris eget massa tempor convallis. Nulla neque libero, convallis eget, eleifend luctus, ultricies eu, nibh.","skills":[{},{},{},{}],"budget":18332,"deadline":"7/9/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Waterloo","latitude":45.35008,"longitude":-72.51582},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":47,"title":"error: undefined method `first' for nil:NilClass","description":"Donec diam neque, vestibulum eget, vulputate ut, ultrices vel, augue. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec pharetra, magna vestibulum aliquet ultrices, erat tortor sollicitudin mi, sit amet lobortis sapien sapien non mi. Integer ac neque.\n\nDuis bibendum. Morbi non quam nec dui luctus rutrum. Nulla tellus.","skills":[{},{},{},{}],"budget":12027,"deadline":"2/20/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Seaforth","latitude":17.9453521,"longitude":-76.4534165},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":48,"title":"error: undefined method `first' for nil:NilClass","description":"In hac habitasse platea dictumst. Etiam faucibus cursus urna. Ut tellus.\n\nNulla ut erat id mauris vulputate elementum. Nullam varius. Nulla facilisi.","skills":[{},{},{},{}],"budget":16533,"deadline":"3/7/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Moutsamoudou","latitude":-12.1695811,"longitude":44.40047},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":49,"title":"error: undefined method `first' for nil:NilClass","description":"Maecenas ut massa quis augue luctus tincidunt. Nulla mollis molestie lorem. Quisque ut erat.\n\nCurabitur gravida nisi at nibh. In hac habitasse platea dictumst. Aliquam augue quam, sollicitudin vitae, consectetuer eget, rutrum at, lorem.","skills":[{},{},{},{},{}],"budget":8920,"deadline":"10/16/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Magitang","latitude":35.950284,"longitude":101.968352},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":50,"title":"error: undefined method `first' for nil:NilClass","description":"In hac habitasse platea dictumst. Morbi vestibulum, velit id pretium iaculis, diam erat fermentum justo, nec condimentum neque sapien placerat ante. Nulla justo.\n\nAliquam quis turpis eget elit sodales scelerisque. Mauris sit amet eros. Suspendisse accumsan tortor quis turpis.\n\nSed ante. Vivamus tortor. Duis mattis egestas metus.","skills":[{},{},{}],"budget":13561,"deadline":"11/28/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"San Antonio","latitude":14.5508865,"longitude":121.0075554},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":51,"title":"error: undefined method `first' for nil:NilClass","description":"Praesent blandit. Nam nulla. Integer pede justo, lacinia eget, tincidunt eget, tempus vel, pede.\n\nMorbi porttitor lorem id ligula. Suspendisse ornare consequat lectus. In est risus, auctor sed, tristique in, tempus sit amet, sem.\n\nFusce consequat. Nulla nisl. Nunc nisl.","skills":[{},{}],"budget":3833,"deadline":"7/31/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Lào Cai","latitude":22.3380865,"longitude":104.1487055},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":52,"title":"error: undefined method `first' for nil:NilClass","description":"Curabitur at ipsum ac tellus semper interdum. Mauris ullamcorper purus sit amet nulla. Quisque arcu libero, rutrum ac, lobortis vel, dapibus at, diam.","skills":[{},{},{},{}],"budget":10030,"deadline":"11/18/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Potosí","latitude":0.6793997,"longitude":-77.355413},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":53,"title":"error: undefined method `first' for nil:NilClass","description":"Fusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.","skills":[{},{},{}],"budget":15129,"deadline":"3/14/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Cognac","latitude":46.6328109,"longitude":-1.811786},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":54,"title":"error: undefined method `first' for nil:NilClass","description":"Maecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.","skills":[{},{}],"budget":13698,"deadline":"1/4/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Králův Dvůr","latitude":49.9498112,"longitude":14.034461},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":55,"title":"error: undefined method `first' for nil:NilClass","description":"Nullam porttitor lacus at turpis. Donec posuere metus vitae ipsum. Aliquam non mauris.\n\nMorbi non lectus. Aliquam sit amet diam in magna bibendum imperdiet. Nullam orci pede, venenatis non, sodales sed, tincidunt eu, felis.","skills":[{},{}],"budget":19984,"deadline":"10/5/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Pingyao","latitude":37.189822,"longitude":112.176206},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":56,"title":"error: undefined method `first' for nil:NilClass","description":"Phasellus in felis. Donec semper sapien a libero. Nam dui.\n\nProin leo odio, porttitor id, consequat in, consequat ut, nulla. Sed accumsan felis. Ut at dolor quis odio consequat varius.","skills":[{},{},{},{},{},{}],"budget":16938,"deadline":"6/14/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Kuybyshev","latitude":55.4109698,"longitude":78.2605492},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":57,"title":"error: undefined method `first' for nil:NilClass","description":"Pellentesque at nulla. Suspendisse potenti. Cras in purus eu magna vulputate luctus.\n\nCum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vivamus vestibulum sagittis sapien. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.","skills":[{},{}],"budget":2149,"deadline":"6/5/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Huangshi","latitude":30.20003,"longitude":115.038835},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":58,"title":"error: undefined method `first' for nil:NilClass","description":"In congue. Etiam justo. Etiam pretium iaculis justo.","skills":[{},{},{},{}],"budget":15941,"deadline":"2/11/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Merke","latitude":42.8718884,"longitude":73.1963111},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":59,"title":"error: undefined method `first' for nil:NilClass","description":"Proin eu mi. Nulla ac enim. In tempor, turpis nec euismod scelerisque, quam turpis adipiscing lorem, vitae mattis nibh ligula nec sem.\n\nDuis aliquam convallis nunc. Proin at turpis a pede posuere nonummy. Integer non velit.\n\nDonec diam neque, vestibulum eget, vulputate ut, ultrices vel, augue. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec pharetra, magna vestibulum aliquet ultrices, erat tortor sollicitudin mi, sit amet lobortis sapien sapien non mi. Integer ac neque.","skills":[{},{},{},{}],"budget":10277,"deadline":"10/18/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Tash-Kumyr","latitude":41.3373738,"longitude":72.2186128},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":60,"title":"error: undefined method `first' for nil:NilClass","description":"In quis justo. Maecenas rhoncus aliquam lacus. Morbi quis tortor id nulla ultrices aliquet.\n\nMaecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.","skills":[{},{},{},{},{}],"budget":17175,"deadline":"3/11/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Washington","latitude":38.8993417,"longitude":-77.0091334},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":61,"title":"error: undefined method `first' for nil:NilClass","description":"Nulla ut erat id mauris vulputate elementum. Nullam varius. Nulla facilisi.\n\nCras non velit nec nisi vulputate nonummy. Maecenas tincidunt lacus at velit. Vivamus vel nulla eget eros elementum pellentesque.","skills":[{},{},{},{}],"budget":19219,"deadline":"2/10/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Karmah an Nuzul","latitude":19.63333,"longitude":30.41667},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":62,"title":"error: undefined method `first' for nil:NilClass","description":"In congue. Etiam justo. Etiam pretium iaculis justo.\n\nIn hac habitasse platea dictumst. Etiam faucibus cursus urna. Ut tellus.\n\nNulla ut erat id mauris vulputate elementum. Nullam varius. Nulla facilisi.","skills":[{},{},{}],"budget":12899,"deadline":"1/10/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Omoa","latitude":15.7790394,"longitude":-88.0265257},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":63,"title":"error: undefined method `first' for nil:NilClass","description":"Praesent blandit. Nam nulla. Integer pede justo, lacinia eget, tincidunt eget, tempus vel, pede.\n\nMorbi porttitor lorem id ligula. Suspendisse ornare consequat lectus. In est risus, auctor sed, tristique in, tempus sit amet, sem.\n\nFusce consequat. Nulla nisl. Nunc nisl.","skills":[{},{}],"budget":9050,"deadline":"6/4/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Paokmotong Utara","latitude":-8.6282191,"longitude":116.4636472},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":64,"title":"error: undefined method `first' for nil:NilClass","description":"Sed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.\n\nPellentesque at nulla. Suspendisse potenti. Cras in purus eu magna vulputate luctus.\n\nCum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vivamus vestibulum sagittis sapien. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.","skills":[{},{},{},{}],"budget":3164,"deadline":"6/10/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Rio de Mouro","latitude":38.7831729,"longitude":-9.3242937},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":65,"title":"error: undefined method `first' for nil:NilClass","description":"Maecenas tristique, est et tempus semper, est quam pharetra magna, ac consequat metus sapien ut nunc. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Mauris viverra diam vitae quam. Suspendisse potenti.\n\nNullam porttitor lacus at turpis. Donec posuere metus vitae ipsum. Aliquam non mauris.","skills":[{},{},{},{}],"budget":591,"deadline":"6/29/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Luzhou","latitude":28.871569,"longitude":105.44174},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":66,"title":"error: undefined method `first' for nil:NilClass","description":"Fusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.\n\nSed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.","skills":[{},{},{},{},{}],"budget":7354,"deadline":"9/9/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Yongxing Chengguanzhen","latitude":26.117104,"longitude":113.114914},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":67,"title":"error: undefined method `first' for nil:NilClass","description":"Proin leo odio, porttitor id, consequat in, consequat ut, nulla. Sed accumsan felis. Ut at dolor quis odio consequat varius.","skills":[{},{}],"budget":15758,"deadline":"3/25/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Bagnères-de-Bigorre","latitude":43.067122,"longitude":0.151424},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":68,"title":"error: undefined method `first' for nil:NilClass","description":"Maecenas ut massa quis augue luctus tincidunt. Nulla mollis molestie lorem. Quisque ut erat.","skills":[{},{},{},{},{}],"budget":10406,"deadline":"1/18/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Siyabuswa","latitude":-26.5325948,"longitude":29.0706468},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":69,"title":"error: undefined method `first' for nil:NilClass","description":"Phasellus sit amet erat. Nulla tempus. Vivamus in felis eu sapien cursus vestibulum.\n\nProin eu mi. Nulla ac enim. In tempor, turpis nec euismod scelerisque, quam turpis adipiscing lorem, vitae mattis nibh ligula nec sem.\n\nDuis aliquam convallis nunc. Proin at turpis a pede posuere nonummy. Integer non velit.","skills":[{},{},{},{}],"budget":12615,"deadline":"11/6/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Mayenne","latitude":47.854132,"longitude":-0.607106},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":70,"title":"error: undefined method `first' for nil:NilClass","description":"Curabitur in libero ut massa volutpat convallis. Morbi odio odio, elementum eu, interdum eu, tincidunt in, leo. Maecenas pulvinar lobortis est.\n\nPhasellus sit amet erat. Nulla tempus. Vivamus in felis eu sapien cursus vestibulum.\n\nProin eu mi. Nulla ac enim. In tempor, turpis nec euismod scelerisque, quam turpis adipiscing lorem, vitae mattis nibh ligula nec sem.","skills":[{},{},{},{},{}],"budget":604,"deadline":"10/12/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Pisang","latitude":-2.269994,"longitude":110.724701},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":71,"title":"error: undefined method `first' for nil:NilClass","description":"Praesent id massa id nisl venenatis lacinia. Aenean sit amet justo. Morbi ut odio.\n\nCras mi pede, malesuada in, imperdiet et, commodo vulputate, justo. In blandit ultrices enim. Lorem ipsum dolor sit amet, consectetuer adipiscing elit.","skills":[{},{},{}],"budget":4269,"deadline":"2/10/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Sāh","latitude":15.479529,"longitude":44.2166214},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":72,"title":"error: undefined method `first' for nil:NilClass","description":"Proin leo odio, porttitor id, consequat in, consequat ut, nulla. Sed accumsan felis. Ut at dolor quis odio consequat varius.\n\nInteger ac leo. Pellentesque ultrices mattis odio. Donec vitae nisi.","skills":[{},{},{},{},{}],"budget":10413,"deadline":"7/26/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Caridade","latitude":38.4475572,"longitude":-7.5669496},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":73,"title":"error: undefined method `first' for nil:NilClass","description":"Nullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.","skills":[{},{}],"budget":17214,"deadline":"3/27/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Nueva Arica","latitude":-6.8726113,"longitude":-79.3423312},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":74,"title":"error: undefined method `first' for nil:NilClass","description":"Phasellus sit amet erat. Nulla tempus. Vivamus in felis eu sapien cursus vestibulum.\n\nProin eu mi. Nulla ac enim. In tempor, turpis nec euismod scelerisque, quam turpis adipiscing lorem, vitae mattis nibh ligula nec sem.","skills":[{},{},{},{},{},{}],"budget":12855,"deadline":"9/21/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Turt","latitude":51.506437,"longitude":100.6714581},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":75,"title":"error: undefined method `first' for nil:NilClass","description":"Proin leo odio, porttitor id, consequat in, consequat ut, nulla. Sed accumsan felis. Ut at dolor quis odio consequat varius.\n\nInteger ac leo. Pellentesque ultrices mattis odio. Donec vitae nisi.\n\nNam ultrices, libero non mattis pulvinar, nulla pede ullamcorper augue, a suscipit nulla elit ac nulla. Sed vel enim sit amet nunc viverra dapibus. Nulla suscipit ligula in lacus.","skills":[{},{},{}],"budget":12418,"deadline":"1/22/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Priozërsk","latitude":61.0390194,"longitude":30.1341099},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":76,"title":"error: undefined method `first' for nil:NilClass","description":"Duis aliquam convallis nunc. Proin at turpis a pede posuere nonummy. Integer non velit.\n\nDonec diam neque, vestibulum eget, vulputate ut, ultrices vel, augue. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec pharetra, magna vestibulum aliquet ultrices, erat tortor sollicitudin mi, sit amet lobortis sapien sapien non mi. Integer ac neque.","skills":[{},{}],"budget":5952,"deadline":"4/14/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Pau","latitude":43.2916776,"longitude":-0.3696612},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":77,"title":"error: undefined method `first' for nil:NilClass","description":"Etiam vel augue. Vestibulum rutrum rutrum neque. Aenean auctor gravida sem.","skills":[{},{},{},{}],"budget":1290,"deadline":"10/20/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Mikhaylovka","latitude":55.9835962,"longitude":37.1465904},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":78,"title":"error: undefined method `first' for nil:NilClass","description":"Maecenas tristique, est et tempus semper, est quam pharetra magna, ac consequat metus sapien ut nunc. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Mauris viverra diam vitae quam. Suspendisse potenti.","skills":[{},{},{},{},{}],"budget":5518,"deadline":"5/30/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Lumil","latitude":14.183396,"longitude":121.012257},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":79,"title":"error: undefined method `first' for nil:NilClass","description":"In quis justo. Maecenas rhoncus aliquam lacus. Morbi quis tortor id nulla ultrices aliquet.\n\nMaecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.\n\nMaecenas tristique, est et tempus semper, est quam pharetra magna, ac consequat metus sapien ut nunc. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Mauris viverra diam vitae quam. Suspendisse potenti.","skills":[{},{},{},{},{}],"budget":8626,"deadline":"6/2/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Lodwar","latitude":3.1155165,"longitude":35.6040785},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":80,"title":"error: undefined method `first' for nil:NilClass","description":"Duis bibendum, felis sed interdum venenatis, turpis enim blandit mi, in porttitor pede justo eu massa. Donec dapibus. Duis at velit eu est congue elementum.","skills":[{},{},{}],"budget":5115,"deadline":"5/1/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Qaşr Hallāl","latitude":35.64773,"longitude":10.89046},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":81,"title":"error: undefined method `first' for nil:NilClass","description":"Aenean lectus. Pellentesque eget nunc. Donec quis orci eget orci vehicula condimentum.\n\nCurabitur in libero ut massa volutpat convallis. Morbi odio odio, elementum eu, interdum eu, tincidunt in, leo. Maecenas pulvinar lobortis est.","skills":[{},{},{},{},{},{}],"budget":5879,"deadline":"3/7/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Miętne","latitude":51.9255718,"longitude":21.5909124},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":82,"title":"error: undefined method `first' for nil:NilClass","description":"Praesent blandit. Nam nulla. Integer pede justo, lacinia eget, tincidunt eget, tempus vel, pede.","skills":[{},{},{},{},{},{}],"budget":14642,"deadline":"4/1/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Jinchuan","latitude":38.521085,"longitude":102.194089},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":83,"title":"error: undefined method `first' for nil:NilClass","description":"Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin risus. Praesent lectus.\n\nVestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.\n\nDuis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.","skills":[{},{},{},{}],"budget":8335,"deadline":"8/3/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Rutul","latitude":41.5335463,"longitude":47.4238117},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":84,"title":"error: undefined method `first' for nil:NilClass","description":"Morbi non lectus. Aliquam sit amet diam in magna bibendum imperdiet. Nullam orci pede, venenatis non, sodales sed, tincidunt eu, felis.","skills":[{},{}],"budget":7508,"deadline":"5/11/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Plagiári","latitude":40.4749958,"longitude":22.9587865},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":85,"title":"error: undefined method `first' for nil:NilClass","description":"Donec diam neque, vestibulum eget, vulputate ut, ultrices vel, augue. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec pharetra, magna vestibulum aliquet ultrices, erat tortor sollicitudin mi, sit amet lobortis sapien sapien non mi. Integer ac neque.","skills":[{},{},{}],"budget":18524,"deadline":"6/22/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Selnica","latitude":46.0261155,"longitude":16.0446553},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":86,"title":"error: undefined method `first' for nil:NilClass","description":"Nullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.","skills":[{},{},{},{},{}],"budget":3863,"deadline":"5/25/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Marcq-en-Barœul","latitude":50.667396,"longitude":3.0751792},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":87,"title":"error: undefined method `first' for nil:NilClass","description":"In sagittis dui vel nisl. Duis ac nibh. Fusce lacus purus, aliquet at, feugiat non, pretium quis, lectus.\n\nSuspendisse potenti. In eleifend quam a odio. In hac habitasse platea dictumst.","skills":[{},{}],"budget":16417,"deadline":"11/26/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Sarmīn","latitude":35.9032997,"longitude":36.733459},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":88,"title":"error: undefined method `first' for nil:NilClass","description":"In hac habitasse platea dictumst. Morbi vestibulum, velit id pretium iaculis, diam erat fermentum justo, nec condimentum neque sapien placerat ante. Nulla justo.\n\nAliquam quis turpis eget elit sodales scelerisque. Mauris sit amet eros. Suspendisse accumsan tortor quis turpis.","skills":[{},{},{}],"budget":7514,"deadline":"10/9/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Birmingham","latitude":33.3639393,"longitude":-86.8119917},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":89,"title":"error: undefined method `first' for nil:NilClass","description":"Duis bibendum. Morbi non quam nec dui luctus rutrum. Nulla tellus.\n\nIn sagittis dui vel nisl. Duis ac nibh. Fusce lacus purus, aliquet at, feugiat non, pretium quis, lectus.","skills":[{},{},{},{}],"budget":11755,"deadline":"1/2/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Fushan","latitude":23.021478,"longitude":113.121435},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":90,"title":"error: undefined method `first' for nil:NilClass","description":"Fusce consequat. Nulla nisl. Nunc nisl.\n\nDuis bibendum, felis sed interdum venenatis, turpis enim blandit mi, in porttitor pede justo eu massa. Donec dapibus. Duis at velit eu est congue elementum.","skills":[{},{},{},{},{},{}],"budget":11471,"deadline":"12/27/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Val-d'Or","latitude":48.1041936,"longitude":-77.7963772},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":91,"title":"error: undefined method `first' for nil:NilClass","description":"Proin eu mi. Nulla ac enim. In tempor, turpis nec euismod scelerisque, quam turpis adipiscing lorem, vitae mattis nibh ligula nec sem.\n\nDuis aliquam convallis nunc. Proin at turpis a pede posuere nonummy. Integer non velit.","skills":[{},{},{},{},{},{}],"budget":1229,"deadline":"3/6/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Gasi","latitude":31.092719,"longitude":93.812858},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":92,"title":"error: undefined method `first' for nil:NilClass","description":"Fusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.","skills":[{},{},{},{}],"budget":10864,"deadline":"4/23/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Taungoo","latitude":18.9398354,"longitude":96.4343621},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":93,"title":"error: undefined method `first' for nil:NilClass","description":"Nulla ut erat id mauris vulputate elementum. Nullam varius. Nulla facilisi.","skills":[{},{},{},{}],"budget":6116,"deadline":"1/12/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Huiyuan","latitude":43.994424,"longitude":80.91137},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":94,"title":"error: undefined method `first' for nil:NilClass","description":"Duis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.\n\nMauris enim leo, rhoncus sed, vestibulum sit amet, cursus id, turpis. Integer aliquet, massa id lobortis convallis, tortor risus dapibus augue, vel accumsan tellus nisi eu orci. Mauris lacinia sapien quis libero.\n\nNullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.","skills":[{},{},{},{}],"budget":11917,"deadline":"9/18/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Santa Cruz del Quiché","latitude":15.0270435,"longitude":-91.148259},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":95,"title":"error: undefined method `first' for nil:NilClass","description":"Duis bibendum, felis sed interdum venenatis, turpis enim blandit mi, in porttitor pede justo eu massa. Donec dapibus. Duis at velit eu est congue elementum.","skills":[{},{},{},{}],"budget":1080,"deadline":"4/24/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Buga","latitude":3.8785364,"longitude":-76.2981163},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":96,"title":"error: undefined method `first' for nil:NilClass","description":"Donec diam neque, vestibulum eget, vulputate ut, ultrices vel, augue. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec pharetra, magna vestibulum aliquet ultrices, erat tortor sollicitudin mi, sit amet lobortis sapien sapien non mi. Integer ac neque.\n\nDuis bibendum. Morbi non quam nec dui luctus rutrum. Nulla tellus.","skills":[{},{},{},{}],"budget":3433,"deadline":"10/7/2028","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Oras","latitude":12.14428,"longitude":125.450296},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":97,"title":"error: undefined method `first' for nil:NilClass","description":"Nullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.","skills":[{},{}],"budget":11225,"deadline":"7/16/2025","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Mranggen","latitude":-7.0425557,"longitude":110.5096283},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":98,"title":"error: undefined method `first' for nil:NilClass","description":"Maecenas tristique, est et tempus semper, est quam pharetra magna, ac consequat metus sapien ut nunc. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Mauris viverra diam vitae quam. Suspendisse potenti.\n\nNullam porttitor lacus at turpis. Donec posuere metus vitae ipsum. Aliquam non mauris.","skills":[{},{}],"budget":16334,"deadline":"12/2/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Golcowa","latitude":49.7708764,"longitude":22.0252771},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":99,"title":"error: undefined method `first' for nil:NilClass","description":"Morbi porttitor lorem id ligula. Suspendisse ornare consequat lectus. In est risus, auctor sed, tristique in, tempus sit amet, sem.\n\nFusce consequat. Nulla nisl. Nunc nisl.","skills":[{},{},{}],"budget":11119,"deadline":"5/31/2027","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Gorbunki","latitude":59.8095749,"longitude":29.9755395},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"},
-{"id":100,"title":"error: undefined method `first' for nil:NilClass","description":"Curabitur gravida nisi at nibh. In hac habitasse platea dictumst. Aliquam augue quam, sollicitudin vitae, consectetuer eget, rutrum at, lorem.\n\nInteger tincidunt ante vel ipsum. Praesent blandit lacinia erat. Vestibulum sed magna at nunc commodo placerat.\n\nPraesent blandit. Nam nulla. Integer pede justo, lacinia eget, tincidunt eget, tempus vel, pede.","skills":[{},{},{},{},{},{}],"budget":19966,"deadline":"1/27/2026","status":"error: undefined method `first' for nil:NilClass","location":{"city":"Sadabe","latitude":-18.617781,"longitude":47.709942},"deadline_date_only":"error: no implicit conversion of FormattedValue into String"}]
+[
+  {
+    "id": 1,
+    "title": "Lorem Ipsum Project 1",
+    "description": "Nullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.\n\nIn quis justo. Maecenas rhoncus aliquam lacus. Morbi quis tortor id nulla ultrices aliquet.\n\nMaecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.",
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "budget": 16186,
+    "deadline": "2027-06-07T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Zhanbei",
+      "latitude": 41.149869,
+      "longitude": 114.722326,
+      "type": "Point",
+      "coordinates": [
+        114.722326,
+        41.149869
+      ]
+    },
+    "clientSeedId": 61,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 2,
+    "title": "Lorem Ipsum Project 2",
+    "description": "Fusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.\n\nSed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.",
+    "skills": [
+      "Node.js",
+      "MongoDB",
+      "Express"
+    ],
+    "budget": 2232,
+    "deadline": "2027-09-10T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Bandong",
+      "latitude": 26.108775,
+      "longitude": 118.776895,
+      "type": "Point",
+      "coordinates": [
+        118.776895,
+        26.108775
+      ]
+    },
+    "clientSeedId": 62,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 3,
+    "title": "Lorem Ipsum Project 3",
+    "description": "Integer tincidunt ante vel ipsum. Praesent blandit lacinia erat. Vestibulum sed magna at nunc commodo placerat.",
+    "skills": [
+      "MongoDB",
+      "Express",
+      "TypeScript"
+    ],
+    "budget": 16260,
+    "deadline": "2027-10-26T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Putrajawa",
+      "latitude": -7.003074,
+      "longitude": 108.0035567,
+      "type": "Point",
+      "coordinates": [
+        108.0035567,
+        -7.003074
+      ]
+    },
+    "clientSeedId": 63,
+    "assignedTalentSeedId": 3,
+    "proposals": []
+  },
+  {
+    "id": 4,
+    "title": "Lorem Ipsum Project 4",
+    "description": "Curabitur in libero ut massa volutpat convallis. Morbi odio odio, elementum eu, interdum eu, tincidunt in, leo. Maecenas pulvinar lobortis est.\n\nPhasellus sit amet erat. Nulla tempus. Vivamus in felis eu sapien cursus vestibulum.",
+    "skills": [
+      "Express",
+      "TypeScript",
+      "Python"
+    ],
+    "budget": 3991,
+    "deadline": "2028-01-04T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Sumisip",
+      "latitude": 6.4361438,
+      "longitude": 122.0324423,
+      "type": "Point",
+      "coordinates": [
+        122.0324423,
+        6.4361438
+      ]
+    },
+    "clientSeedId": 64,
+    "assignedTalentSeedId": 4,
+    "proposals": []
+  },
+  {
+    "id": 5,
+    "title": "Lorem Ipsum Project 5",
+    "description": "Nulla ut erat id mauris vulputate elementum. Nullam varius. Nulla facilisi.\n\nCras non velit nec nisi vulputate nonummy. Maecenas tincidunt lacus at velit. Vivamus vel nulla eget eros elementum pellentesque.\n\nQuisque porta volutpat erat. Quisque erat eros, viverra eget, congue eget, semper rutrum, nulla. Nunc purus.",
+    "skills": [
+      "TypeScript",
+      "Python",
+      "AWS"
+    ],
+    "budget": 14815,
+    "deadline": "2025-12-03T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Houyu",
+      "latitude": 25.864049,
+      "longitude": 119.540362,
+      "type": "Point",
+      "coordinates": [
+        119.540362,
+        25.864049
+      ]
+    },
+    "clientSeedId": 65,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 6,
+    "title": "Lorem Ipsum Project 6",
+    "description": "Proin interdum mauris non ligula pellentesque ultrices. Phasellus id sapien in sapien iaculis congue. Vivamus metus arcu, adipiscing molestie, hendrerit at, vulputate vitae, nisl.\n\nAenean lectus. Pellentesque eget nunc. Donec quis orci eget orci vehicula condimentum.",
+    "skills": [
+      "Python",
+      "AWS",
+      "Docker"
+    ],
+    "budget": 1223,
+    "deadline": "2027-12-19T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Fucheng",
+      "latitude": 37.868872,
+      "longitude": 116.144417,
+      "type": "Point",
+      "coordinates": [
+        116.144417,
+        37.868872
+      ]
+    },
+    "clientSeedId": 66,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 7,
+    "title": "Lorem Ipsum Project 7",
+    "description": "Sed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.\n\nPellentesque at nulla. Suspendisse potenti. Cras in purus eu magna vulputate luctus.\n\nCum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vivamus vestibulum sagittis sapien. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Figma"
+    ],
+    "budget": 6933,
+    "deadline": "2028-07-03T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Świnice Warckie",
+      "latitude": 52.0408964,
+      "longitude": 18.9179279,
+      "type": "Point",
+      "coordinates": [
+        18.9179279,
+        52.0408964
+      ]
+    },
+    "clientSeedId": 67,
+    "assignedTalentSeedId": 7,
+    "proposals": []
+  },
+  {
+    "id": 8,
+    "title": "Lorem Ipsum Project 8",
+    "description": "Phasellus sit amet erat. Nulla tempus. Vivamus in felis eu sapien cursus vestibulum.",
+    "skills": [
+      "Docker",
+      "Figma",
+      "UI/UX"
+    ],
+    "budget": 10066,
+    "deadline": "2026-04-04T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Aguilar",
+      "latitude": 14.2352143,
+      "longitude": 120.9428391,
+      "type": "Point",
+      "coordinates": [
+        120.9428391,
+        14.2352143
+      ]
+    },
+    "clientSeedId": 68,
+    "assignedTalentSeedId": 8,
+    "proposals": []
+  },
+  {
+    "id": 9,
+    "title": "Lorem Ipsum Project 9",
+    "description": "In quis justo. Maecenas rhoncus aliquam lacus. Morbi quis tortor id nulla ultrices aliquet.\n\nMaecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.",
+    "skills": [
+      "Figma",
+      "UI/UX",
+      "React"
+    ],
+    "budget": 18344,
+    "deadline": "2025-01-15T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Harhorin",
+      "latitude": 47.1900322,
+      "longitude": 102.8340449,
+      "type": "Point",
+      "coordinates": [
+        102.8340449,
+        47.1900322
+      ]
+    },
+    "clientSeedId": 69,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 10,
+    "title": "Lorem Ipsum Project 10",
+    "description": "Praesent id massa id nisl venenatis lacinia. Aenean sit amet justo. Morbi ut odio.",
+    "skills": [
+      "UI/UX",
+      "React",
+      "Node.js"
+    ],
+    "budget": 10026,
+    "deadline": "2025-01-12T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Mrkonjić Grad",
+      "latitude": 44.4186959,
+      "longitude": 17.0868199,
+      "type": "Point",
+      "coordinates": [
+        17.0868199,
+        44.4186959
+      ]
+    },
+    "clientSeedId": 70,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 11,
+    "title": "Lorem Ipsum Project 11",
+    "description": "Mauris enim leo, rhoncus sed, vestibulum sit amet, cursus id, turpis. Integer aliquet, massa id lobortis convallis, tortor risus dapibus augue, vel accumsan tellus nisi eu orci. Mauris lacinia sapien quis libero.\n\nNullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.",
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "budget": 1301,
+    "deadline": "2027-01-22T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Amieira",
+      "latitude": 41.1848533,
+      "longitude": -8.6239676,
+      "type": "Point",
+      "coordinates": [
+        -8.6239676,
+        41.1848533
+      ]
+    },
+    "clientSeedId": 71,
+    "assignedTalentSeedId": 11,
+    "proposals": []
+  },
+  {
+    "id": 12,
+    "title": "Lorem Ipsum Project 12",
+    "description": "Vestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.\n\nDuis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.",
+    "skills": [
+      "Node.js",
+      "MongoDB",
+      "Express"
+    ],
+    "budget": 18563,
+    "deadline": "2025-08-08T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Maracaibo",
+      "latitude": 10.6544509,
+      "longitude": -71.7147951,
+      "type": "Point",
+      "coordinates": [
+        -71.7147951,
+        10.6544509
+      ]
+    },
+    "clientSeedId": 72,
+    "assignedTalentSeedId": 12,
+    "proposals": []
+  },
+  {
+    "id": 13,
+    "title": "Lorem Ipsum Project 13",
+    "description": "Aenean lectus. Pellentesque eget nunc. Donec quis orci eget orci vehicula condimentum.",
+    "skills": [
+      "MongoDB",
+      "Express",
+      "TypeScript"
+    ],
+    "budget": 7935,
+    "deadline": "2027-12-16T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Liangnong",
+      "latitude": 29.919421,
+      "longitude": 121.085794,
+      "type": "Point",
+      "coordinates": [
+        121.085794,
+        29.919421
+      ]
+    },
+    "clientSeedId": 73,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 14,
+    "title": "Lorem Ipsum Project 14",
+    "description": "In quis justo. Maecenas rhoncus aliquam lacus. Morbi quis tortor id nulla ultrices aliquet.\n\nMaecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.\n\nMaecenas tristique, est et tempus semper, est quam pharetra magna, ac consequat metus sapien ut nunc. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Mauris viverra diam vitae quam. Suspendisse potenti.",
+    "skills": [
+      "Express",
+      "TypeScript",
+      "Python"
+    ],
+    "budget": 4531,
+    "deadline": "2028-06-22T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Obrera",
+      "latitude": 19.4146406,
+      "longitude": -99.1395519,
+      "type": "Point",
+      "coordinates": [
+        -99.1395519,
+        19.4146406
+      ]
+    },
+    "clientSeedId": 74,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 15,
+    "title": "Lorem Ipsum Project 15",
+    "description": "Duis bibendum. Morbi non quam nec dui luctus rutrum. Nulla tellus.",
+    "skills": [
+      "TypeScript",
+      "Python",
+      "AWS"
+    ],
+    "budget": 17792,
+    "deadline": "2028-02-27T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Suqu",
+      "latitude": 32.391736,
+      "longitude": 119.435046,
+      "type": "Point",
+      "coordinates": [
+        119.435046,
+        32.391736
+      ]
+    },
+    "clientSeedId": 75,
+    "assignedTalentSeedId": 15,
+    "proposals": []
+  },
+  {
+    "id": 16,
+    "title": "Lorem Ipsum Project 16",
+    "description": "Fusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.",
+    "skills": [
+      "Python",
+      "AWS",
+      "Docker"
+    ],
+    "budget": 14350,
+    "deadline": "2025-06-29T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Stari Bohorodchany",
+      "latitude": 48.8334498,
+      "longitude": 24.5221952,
+      "type": "Point",
+      "coordinates": [
+        24.5221952,
+        48.8334498
+      ]
+    },
+    "clientSeedId": 76,
+    "assignedTalentSeedId": 16,
+    "proposals": []
+  },
+  {
+    "id": 17,
+    "title": "Lorem Ipsum Project 17",
+    "description": "Duis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.\n\nMauris enim leo, rhoncus sed, vestibulum sit amet, cursus id, turpis. Integer aliquet, massa id lobortis convallis, tortor risus dapibus augue, vel accumsan tellus nisi eu orci. Mauris lacinia sapien quis libero.\n\nNullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Figma"
+    ],
+    "budget": 3562,
+    "deadline": "2028-09-03T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Huangbu",
+      "latitude": 23.124134,
+      "longitude": 115.138892,
+      "type": "Point",
+      "coordinates": [
+        115.138892,
+        23.124134
+      ]
+    },
+    "clientSeedId": 77,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 18,
+    "title": "Lorem Ipsum Project 18",
+    "description": "Suspendisse potenti. In eleifend quam a odio. In hac habitasse platea dictumst.",
+    "skills": [
+      "Docker",
+      "Figma",
+      "UI/UX"
+    ],
+    "budget": 12104,
+    "deadline": "2025-02-20T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Shuangshipu",
+      "latitude": 29.830962,
+      "longitude": 104.848829,
+      "type": "Point",
+      "coordinates": [
+        104.848829,
+        29.830962
+      ]
+    },
+    "clientSeedId": 78,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 19,
+    "title": "Lorem Ipsum Project 19",
+    "description": "Integer ac leo. Pellentesque ultrices mattis odio. Donec vitae nisi.\n\nNam ultrices, libero non mattis pulvinar, nulla pede ullamcorper augue, a suscipit nulla elit ac nulla. Sed vel enim sit amet nunc viverra dapibus. Nulla suscipit ligula in lacus.",
+    "skills": [
+      "Figma",
+      "UI/UX",
+      "React"
+    ],
+    "budget": 7594,
+    "deadline": "2025-04-20T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Ligang",
+      "latitude": 31.919897,
+      "longitude": 120.085146,
+      "type": "Point",
+      "coordinates": [
+        120.085146,
+        31.919897
+      ]
+    },
+    "clientSeedId": 79,
+    "assignedTalentSeedId": 19,
+    "proposals": []
+  },
+  {
+    "id": 20,
+    "title": "Lorem Ipsum Project 20",
+    "description": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin risus. Praesent lectus.\n\nVestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.",
+    "skills": [
+      "UI/UX",
+      "React",
+      "Node.js"
+    ],
+    "budget": 7873,
+    "deadline": "2028-07-11T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Sandaogou",
+      "latitude": 41.468342,
+      "longitude": 115.437602,
+      "type": "Point",
+      "coordinates": [
+        115.437602,
+        41.468342
+      ]
+    },
+    "clientSeedId": 80,
+    "assignedTalentSeedId": 20,
+    "proposals": []
+  },
+  {
+    "id": 21,
+    "title": "Lorem Ipsum Project 21",
+    "description": "Morbi non lectus. Aliquam sit amet diam in magna bibendum imperdiet. Nullam orci pede, venenatis non, sodales sed, tincidunt eu, felis.\n\nFusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.\n\nSed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.",
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "budget": 11719,
+    "deadline": "2025-02-12T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Québec",
+      "latitude": 46.7530428,
+      "longitude": -71.2196569,
+      "type": "Point",
+      "coordinates": [
+        -71.2196569,
+        46.7530428
+      ]
+    },
+    "clientSeedId": 81,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 22,
+    "title": "Lorem Ipsum Project 22",
+    "description": "Fusce consequat. Nulla nisl. Nunc nisl.\n\nDuis bibendum, felis sed interdum venenatis, turpis enim blandit mi, in porttitor pede justo eu massa. Donec dapibus. Duis at velit eu est congue elementum.\n\nIn hac habitasse platea dictumst. Morbi vestibulum, velit id pretium iaculis, diam erat fermentum justo, nec condimentum neque sapien placerat ante. Nulla justo.",
+    "skills": [
+      "Node.js",
+      "MongoDB",
+      "Express"
+    ],
+    "budget": 11550,
+    "deadline": "2027-02-01T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Bamusso",
+      "latitude": 4.4308445,
+      "longitude": 8.941094,
+      "type": "Point",
+      "coordinates": [
+        8.941094,
+        4.4308445
+      ]
+    },
+    "clientSeedId": 82,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 23,
+    "title": "Lorem Ipsum Project 23",
+    "description": "Donec diam neque, vestibulum eget, vulputate ut, ultrices vel, augue. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec pharetra, magna vestibulum aliquet ultrices, erat tortor sollicitudin mi, sit amet lobortis sapien sapien non mi. Integer ac neque.\n\nDuis bibendum. Morbi non quam nec dui luctus rutrum. Nulla tellus.",
+    "skills": [
+      "MongoDB",
+      "Express",
+      "TypeScript"
+    ],
+    "budget": 9200,
+    "deadline": "2026-08-30T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Wenwuba",
+      "latitude": 25.600871,
+      "longitude": 115.804049,
+      "type": "Point",
+      "coordinates": [
+        115.804049,
+        25.600871
+      ]
+    },
+    "clientSeedId": 83,
+    "assignedTalentSeedId": 23,
+    "proposals": []
+  },
+  {
+    "id": 24,
+    "title": "Lorem Ipsum Project 24",
+    "description": "Vestibulum ac est lacinia nisi venenatis tristique. Fusce congue, diam id ornare imperdiet, sapien urna pretium nisl, ut volutpat sapien arcu sed augue. Aliquam erat volutpat.\n\nIn congue. Etiam justo. Etiam pretium iaculis justo.\n\nIn hac habitasse platea dictumst. Etiam faucibus cursus urna. Ut tellus.",
+    "skills": [
+      "Express",
+      "TypeScript",
+      "Python"
+    ],
+    "budget": 17754,
+    "deadline": "2027-11-17T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Agía Varvára",
+      "latitude": 37.9904219,
+      "longitude": 23.6583002,
+      "type": "Point",
+      "coordinates": [
+        23.6583002,
+        37.9904219
+      ]
+    },
+    "clientSeedId": 84,
+    "assignedTalentSeedId": 24,
+    "proposals": []
+  },
+  {
+    "id": 25,
+    "title": "Lorem Ipsum Project 25",
+    "description": "Suspendisse potenti. In eleifend quam a odio. In hac habitasse platea dictumst.",
+    "skills": [
+      "TypeScript",
+      "Python",
+      "AWS"
+    ],
+    "budget": 12534,
+    "deadline": "2025-11-02T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Thị Trấn Cẩm Thủy",
+      "latitude": 20.2109764,
+      "longitude": 105.4683193,
+      "type": "Point",
+      "coordinates": [
+        105.4683193,
+        20.2109764
+      ]
+    },
+    "clientSeedId": 85,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 26,
+    "title": "Lorem Ipsum Project 26",
+    "description": "Vestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.\n\nDuis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.\n\nMauris enim leo, rhoncus sed, vestibulum sit amet, cursus id, turpis. Integer aliquet, massa id lobortis convallis, tortor risus dapibus augue, vel accumsan tellus nisi eu orci. Mauris lacinia sapien quis libero.",
+    "skills": [
+      "Python",
+      "AWS",
+      "Docker"
+    ],
+    "budget": 10428,
+    "deadline": "2026-12-09T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Köln",
+      "latitude": 50.9093945,
+      "longitude": 7.0486698,
+      "type": "Point",
+      "coordinates": [
+        7.0486698,
+        50.9093945
+      ]
+    },
+    "clientSeedId": 86,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 27,
+    "title": "Lorem Ipsum Project 27",
+    "description": "In hac habitasse platea dictumst. Etiam faucibus cursus urna. Ut tellus.\n\nNulla ut erat id mauris vulputate elementum. Nullam varius. Nulla facilisi.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Figma"
+    ],
+    "budget": 16868,
+    "deadline": "2027-08-01T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Łęki Szlacheckie",
+      "latitude": 51.2109898,
+      "longitude": 19.7526658,
+      "type": "Point",
+      "coordinates": [
+        19.7526658,
+        51.2109898
+      ]
+    },
+    "clientSeedId": 87,
+    "assignedTalentSeedId": 27,
+    "proposals": []
+  },
+  {
+    "id": 28,
+    "title": "Lorem Ipsum Project 28",
+    "description": "Integer tincidunt ante vel ipsum. Praesent blandit lacinia erat. Vestibulum sed magna at nunc commodo placerat.\n\nPraesent blandit. Nam nulla. Integer pede justo, lacinia eget, tincidunt eget, tempus vel, pede.",
+    "skills": [
+      "Docker",
+      "Figma",
+      "UI/UX"
+    ],
+    "budget": 8404,
+    "deadline": "2025-09-07T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Galesong",
+      "latitude": -5.3383734,
+      "longitude": 119.3831026,
+      "type": "Point",
+      "coordinates": [
+        119.3831026,
+        -5.3383734
+      ]
+    },
+    "clientSeedId": 88,
+    "assignedTalentSeedId": 28,
+    "proposals": []
+  },
+  {
+    "id": 29,
+    "title": "Lorem Ipsum Project 29",
+    "description": "Fusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.\n\nSed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.",
+    "skills": [
+      "Figma",
+      "UI/UX",
+      "React"
+    ],
+    "budget": 5516,
+    "deadline": "2026-05-30T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Lijiaping",
+      "latitude": 26.855047,
+      "longitude": 100.22775,
+      "type": "Point",
+      "coordinates": [
+        100.22775,
+        26.855047
+      ]
+    },
+    "clientSeedId": 89,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 30,
+    "title": "Lorem Ipsum Project 30",
+    "description": "Proin interdum mauris non ligula pellentesque ultrices. Phasellus id sapien in sapien iaculis congue. Vivamus metus arcu, adipiscing molestie, hendrerit at, vulputate vitae, nisl.\n\nAenean lectus. Pellentesque eget nunc. Donec quis orci eget orci vehicula condimentum.\n\nCurabitur in libero ut massa volutpat convallis. Morbi odio odio, elementum eu, interdum eu, tincidunt in, leo. Maecenas pulvinar lobortis est.",
+    "skills": [
+      "UI/UX",
+      "React",
+      "Node.js"
+    ],
+    "budget": 6604,
+    "deadline": "2027-12-16T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Dingzigu",
+      "latitude": 39.174484,
+      "longitude": 117.164388,
+      "type": "Point",
+      "coordinates": [
+        117.164388,
+        39.174484
+      ]
+    },
+    "clientSeedId": 90,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 31,
+    "title": "Lorem Ipsum Project 31",
+    "description": "Integer ac leo. Pellentesque ultrices mattis odio. Donec vitae nisi.",
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "budget": 15898,
+    "deadline": "2027-04-13T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Dushk",
+      "latitude": 41.0004802,
+      "longitude": 19.6847625,
+      "type": "Point",
+      "coordinates": [
+        19.6847625,
+        41.0004802
+      ]
+    },
+    "clientSeedId": 91,
+    "assignedTalentSeedId": 31,
+    "proposals": []
+  },
+  {
+    "id": 32,
+    "title": "Lorem Ipsum Project 32",
+    "description": "Maecenas tristique, est et tempus semper, est quam pharetra magna, ac consequat metus sapien ut nunc. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Mauris viverra diam vitae quam. Suspendisse potenti.\n\nNullam porttitor lacus at turpis. Donec posuere metus vitae ipsum. Aliquam non mauris.",
+    "skills": [
+      "Node.js",
+      "MongoDB",
+      "Express"
+    ],
+    "budget": 7627,
+    "deadline": "2027-11-10T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Santa Eulalia",
+      "latitude": -11.9019296,
+      "longitude": -76.6658165,
+      "type": "Point",
+      "coordinates": [
+        -76.6658165,
+        -11.9019296
+      ]
+    },
+    "clientSeedId": 92,
+    "assignedTalentSeedId": 32,
+    "proposals": []
+  },
+  {
+    "id": 33,
+    "title": "Lorem Ipsum Project 33",
+    "description": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin risus. Praesent lectus.\n\nVestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.\n\nDuis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.",
+    "skills": [
+      "MongoDB",
+      "Express",
+      "TypeScript"
+    ],
+    "budget": 9670,
+    "deadline": "2026-02-04T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Tianyi",
+      "latitude": 22.278214,
+      "longitude": 114.182575,
+      "type": "Point",
+      "coordinates": [
+        114.182575,
+        22.278214
+      ]
+    },
+    "clientSeedId": 93,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 34,
+    "title": "Lorem Ipsum Project 34",
+    "description": "Morbi porttitor lorem id ligula. Suspendisse ornare consequat lectus. In est risus, auctor sed, tristique in, tempus sit amet, sem.\n\nFusce consequat. Nulla nisl. Nunc nisl.",
+    "skills": [
+      "Express",
+      "TypeScript",
+      "Python"
+    ],
+    "budget": 9488,
+    "deadline": "2026-11-30T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Opi",
+      "latitude": 6.7702718,
+      "longitude": 7.4300234,
+      "type": "Point",
+      "coordinates": [
+        7.4300234,
+        6.7702718
+      ]
+    },
+    "clientSeedId": 94,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 35,
+    "title": "Lorem Ipsum Project 35",
+    "description": "Phasellus in felis. Donec semper sapien a libero. Nam dui.\n\nProin leo odio, porttitor id, consequat in, consequat ut, nulla. Sed accumsan felis. Ut at dolor quis odio consequat varius.",
+    "skills": [
+      "TypeScript",
+      "Python",
+      "AWS"
+    ],
+    "budget": 19814,
+    "deadline": "2026-10-28T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Scottsdale",
+      "latitude": 33.6160293,
+      "longitude": -111.8926303,
+      "type": "Point",
+      "coordinates": [
+        -111.8926303,
+        33.6160293
+      ]
+    },
+    "clientSeedId": 95,
+    "assignedTalentSeedId": 35,
+    "proposals": []
+  },
+  {
+    "id": 36,
+    "title": "Lorem Ipsum Project 36",
+    "description": "Mauris enim leo, rhoncus sed, vestibulum sit amet, cursus id, turpis. Integer aliquet, massa id lobortis convallis, tortor risus dapibus augue, vel accumsan tellus nisi eu orci. Mauris lacinia sapien quis libero.",
+    "skills": [
+      "Python",
+      "AWS",
+      "Docker"
+    ],
+    "budget": 5266,
+    "deadline": "2026-07-31T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Klakeh",
+      "latitude": -6.9932513,
+      "longitude": 111.6720346,
+      "type": "Point",
+      "coordinates": [
+        111.6720346,
+        -6.9932513
+      ]
+    },
+    "clientSeedId": 96,
+    "assignedTalentSeedId": 36,
+    "proposals": []
+  },
+  {
+    "id": 37,
+    "title": "Lorem Ipsum Project 37",
+    "description": "Aenean fermentum. Donec ut mauris eget massa tempor convallis. Nulla neque libero, convallis eget, eleifend luctus, ultricies eu, nibh.\n\nQuisque id justo sit amet sapien dignissim vestibulum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Nulla dapibus dolor vel est. Donec odio justo, sollicitudin ut, suscipit a, feugiat et, eros.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Figma"
+    ],
+    "budget": 2828,
+    "deadline": "2028-01-30T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "San Antonio",
+      "latitude": 19.3851705,
+      "longitude": -99.1837453,
+      "type": "Point",
+      "coordinates": [
+        -99.1837453,
+        19.3851705
+      ]
+    },
+    "clientSeedId": 97,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 38,
+    "title": "Lorem Ipsum Project 38",
+    "description": "In quis justo. Maecenas rhoncus aliquam lacus. Morbi quis tortor id nulla ultrices aliquet.\n\nMaecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.",
+    "skills": [
+      "Docker",
+      "Figma",
+      "UI/UX"
+    ],
+    "budget": 18630,
+    "deadline": "2026-06-30T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Chadan",
+      "latitude": 18.9494246,
+      "longitude": 72.8305922,
+      "type": "Point",
+      "coordinates": [
+        72.8305922,
+        18.9494246
+      ]
+    },
+    "clientSeedId": 98,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 39,
+    "title": "Lorem Ipsum Project 39",
+    "description": "Nullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.\n\nIn quis justo. Maecenas rhoncus aliquam lacus. Morbi quis tortor id nulla ultrices aliquet.\n\nMaecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.",
+    "skills": [
+      "Figma",
+      "UI/UX",
+      "React"
+    ],
+    "budget": 1867,
+    "deadline": "2025-07-27T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Xinxu",
+      "latitude": 22.863502,
+      "longitude": 114.333767,
+      "type": "Point",
+      "coordinates": [
+        114.333767,
+        22.863502
+      ]
+    },
+    "clientSeedId": 99,
+    "assignedTalentSeedId": 39,
+    "proposals": []
+  },
+  {
+    "id": 40,
+    "title": "Lorem Ipsum Project 40",
+    "description": "Proin leo odio, porttitor id, consequat in, consequat ut, nulla. Sed accumsan felis. Ut at dolor quis odio consequat varius.\n\nInteger ac leo. Pellentesque ultrices mattis odio. Donec vitae nisi.\n\nNam ultrices, libero non mattis pulvinar, nulla pede ullamcorper augue, a suscipit nulla elit ac nulla. Sed vel enim sit amet nunc viverra dapibus. Nulla suscipit ligula in lacus.",
+    "skills": [
+      "UI/UX",
+      "React",
+      "Node.js"
+    ],
+    "budget": 980,
+    "deadline": "2026-12-21T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Rongxing",
+      "latitude": 40.784068,
+      "longitude": 122.1039229,
+      "type": "Point",
+      "coordinates": [
+        122.1039229,
+        40.784068
+      ]
+    },
+    "clientSeedId": 100,
+    "assignedTalentSeedId": 40,
+    "proposals": []
+  },
+  {
+    "id": 41,
+    "title": "Lorem Ipsum Project 41",
+    "description": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin risus. Praesent lectus.",
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "budget": 6678,
+    "deadline": "2025-01-11T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Palma De Mallorca",
+      "latitude": 39.5558392,
+      "longitude": 2.5941239,
+      "type": "Point",
+      "coordinates": [
+        2.5941239,
+        39.5558392
+      ]
+    },
+    "clientSeedId": 61,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 42,
+    "title": "Lorem Ipsum Project 42",
+    "description": "Vestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.",
+    "skills": [
+      "Node.js",
+      "MongoDB",
+      "Express"
+    ],
+    "budget": 14969,
+    "deadline": "2028-07-23T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Horodyshche",
+      "latitude": 49.2917766,
+      "longitude": 31.4465327,
+      "type": "Point",
+      "coordinates": [
+        31.4465327,
+        49.2917766
+      ]
+    },
+    "clientSeedId": 62,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 43,
+    "title": "Lorem Ipsum Project 43",
+    "description": "Fusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.\n\nSed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.\n\nPellentesque at nulla. Suspendisse potenti. Cras in purus eu magna vulputate luctus.",
+    "skills": [
+      "MongoDB",
+      "Express",
+      "TypeScript"
+    ],
+    "budget": 8884,
+    "deadline": "2028-09-22T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Talas",
+      "latitude": 42.5317628,
+      "longitude": 72.2304571,
+      "type": "Point",
+      "coordinates": [
+        72.2304571,
+        42.5317628
+      ]
+    },
+    "clientSeedId": 63,
+    "assignedTalentSeedId": 43,
+    "proposals": []
+  },
+  {
+    "id": 44,
+    "title": "Lorem Ipsum Project 44",
+    "description": "Vestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.\n\nDuis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.\n\nMauris enim leo, rhoncus sed, vestibulum sit amet, cursus id, turpis. Integer aliquet, massa id lobortis convallis, tortor risus dapibus augue, vel accumsan tellus nisi eu orci. Mauris lacinia sapien quis libero.",
+    "skills": [
+      "Express",
+      "TypeScript",
+      "Python"
+    ],
+    "budget": 11633,
+    "deadline": "2028-10-19T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Cungking",
+      "latitude": -8.2138062,
+      "longitude": 114.3521951,
+      "type": "Point",
+      "coordinates": [
+        114.3521951,
+        -8.2138062
+      ]
+    },
+    "clientSeedId": 64,
+    "assignedTalentSeedId": 44,
+    "proposals": []
+  },
+  {
+    "id": 45,
+    "title": "Lorem Ipsum Project 45",
+    "description": "Aenean lectus. Pellentesque eget nunc. Donec quis orci eget orci vehicula condimentum.\n\nCurabitur in libero ut massa volutpat convallis. Morbi odio odio, elementum eu, interdum eu, tincidunt in, leo. Maecenas pulvinar lobortis est.\n\nPhasellus sit amet erat. Nulla tempus. Vivamus in felis eu sapien cursus vestibulum.",
+    "skills": [
+      "TypeScript",
+      "Python",
+      "AWS"
+    ],
+    "budget": 15870,
+    "deadline": "2028-07-03T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Athens",
+      "latitude": 37.9838096,
+      "longitude": 23.7275388,
+      "type": "Point",
+      "coordinates": [
+        23.7275388,
+        37.9838096
+      ]
+    },
+    "clientSeedId": 65,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 46,
+    "title": "Lorem Ipsum Project 46",
+    "description": "Aliquam quis turpis eget elit sodales scelerisque. Mauris sit amet eros. Suspendisse accumsan tortor quis turpis.\n\nSed ante. Vivamus tortor. Duis mattis egestas metus.\n\nAenean fermentum. Donec ut mauris eget massa tempor convallis. Nulla neque libero, convallis eget, eleifend luctus, ultricies eu, nibh.",
+    "skills": [
+      "Python",
+      "AWS",
+      "Docker"
+    ],
+    "budget": 18332,
+    "deadline": "2028-07-08T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Waterloo",
+      "latitude": 45.35008,
+      "longitude": -72.51582,
+      "type": "Point",
+      "coordinates": [
+        -72.51582,
+        45.35008
+      ]
+    },
+    "clientSeedId": 66,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 47,
+    "title": "Lorem Ipsum Project 47",
+    "description": "Donec diam neque, vestibulum eget, vulputate ut, ultrices vel, augue. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec pharetra, magna vestibulum aliquet ultrices, erat tortor sollicitudin mi, sit amet lobortis sapien sapien non mi. Integer ac neque.\n\nDuis bibendum. Morbi non quam nec dui luctus rutrum. Nulla tellus.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Figma"
+    ],
+    "budget": 12027,
+    "deadline": "2026-02-19T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Seaforth",
+      "latitude": 17.9453521,
+      "longitude": -76.4534165,
+      "type": "Point",
+      "coordinates": [
+        -76.4534165,
+        17.9453521
+      ]
+    },
+    "clientSeedId": 67,
+    "assignedTalentSeedId": 47,
+    "proposals": []
+  },
+  {
+    "id": 48,
+    "title": "Lorem Ipsum Project 48",
+    "description": "In hac habitasse platea dictumst. Etiam faucibus cursus urna. Ut tellus.\n\nNulla ut erat id mauris vulputate elementum. Nullam varius. Nulla facilisi.",
+    "skills": [
+      "Docker",
+      "Figma",
+      "UI/UX"
+    ],
+    "budget": 16533,
+    "deadline": "2028-03-06T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Moutsamoudou",
+      "latitude": -12.1695811,
+      "longitude": 44.40047,
+      "type": "Point",
+      "coordinates": [
+        44.40047,
+        -12.1695811
+      ]
+    },
+    "clientSeedId": 68,
+    "assignedTalentSeedId": 48,
+    "proposals": []
+  },
+  {
+    "id": 49,
+    "title": "Lorem Ipsum Project 49",
+    "description": "Maecenas ut massa quis augue luctus tincidunt. Nulla mollis molestie lorem. Quisque ut erat.\n\nCurabitur gravida nisi at nibh. In hac habitasse platea dictumst. Aliquam augue quam, sollicitudin vitae, consectetuer eget, rutrum at, lorem.",
+    "skills": [
+      "Figma",
+      "UI/UX",
+      "React"
+    ],
+    "budget": 8920,
+    "deadline": "2026-10-15T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Magitang",
+      "latitude": 35.950284,
+      "longitude": 101.968352,
+      "type": "Point",
+      "coordinates": [
+        101.968352,
+        35.950284
+      ]
+    },
+    "clientSeedId": 69,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 50,
+    "title": "Lorem Ipsum Project 50",
+    "description": "In hac habitasse platea dictumst. Morbi vestibulum, velit id pretium iaculis, diam erat fermentum justo, nec condimentum neque sapien placerat ante. Nulla justo.\n\nAliquam quis turpis eget elit sodales scelerisque. Mauris sit amet eros. Suspendisse accumsan tortor quis turpis.\n\nSed ante. Vivamus tortor. Duis mattis egestas metus.",
+    "skills": [
+      "UI/UX",
+      "React",
+      "Node.js"
+    ],
+    "budget": 13561,
+    "deadline": "2025-11-27T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "San Antonio",
+      "latitude": 14.5508865,
+      "longitude": 121.0075554,
+      "type": "Point",
+      "coordinates": [
+        121.0075554,
+        14.5508865
+      ]
+    },
+    "clientSeedId": 70,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 51,
+    "title": "Lorem Ipsum Project 51",
+    "description": "Praesent blandit. Nam nulla. Integer pede justo, lacinia eget, tincidunt eget, tempus vel, pede.\n\nMorbi porttitor lorem id ligula. Suspendisse ornare consequat lectus. In est risus, auctor sed, tristique in, tempus sit amet, sem.\n\nFusce consequat. Nulla nisl. Nunc nisl.",
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "budget": 3833,
+    "deadline": "2025-07-30T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Lào Cai",
+      "latitude": 22.3380865,
+      "longitude": 104.1487055,
+      "type": "Point",
+      "coordinates": [
+        104.1487055,
+        22.3380865
+      ]
+    },
+    "clientSeedId": 71,
+    "assignedTalentSeedId": 51,
+    "proposals": []
+  },
+  {
+    "id": 52,
+    "title": "Lorem Ipsum Project 52",
+    "description": "Curabitur at ipsum ac tellus semper interdum. Mauris ullamcorper purus sit amet nulla. Quisque arcu libero, rutrum ac, lobortis vel, dapibus at, diam.",
+    "skills": [
+      "Node.js",
+      "MongoDB",
+      "Express"
+    ],
+    "budget": 10030,
+    "deadline": "2028-11-17T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Potosí",
+      "latitude": 0.6793997,
+      "longitude": -77.355413,
+      "type": "Point",
+      "coordinates": [
+        -77.355413,
+        0.6793997
+      ]
+    },
+    "clientSeedId": 72,
+    "assignedTalentSeedId": 52,
+    "proposals": []
+  },
+  {
+    "id": 53,
+    "title": "Lorem Ipsum Project 53",
+    "description": "Fusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.",
+    "skills": [
+      "MongoDB",
+      "Express",
+      "TypeScript"
+    ],
+    "budget": 15129,
+    "deadline": "2025-03-13T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Cognac",
+      "latitude": 46.6328109,
+      "longitude": -1.811786,
+      "type": "Point",
+      "coordinates": [
+        -1.811786,
+        46.6328109
+      ]
+    },
+    "clientSeedId": 73,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 54,
+    "title": "Lorem Ipsum Project 54",
+    "description": "Maecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.",
+    "skills": [
+      "Express",
+      "TypeScript",
+      "Python"
+    ],
+    "budget": 13698,
+    "deadline": "2026-01-03T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Králův Dvůr",
+      "latitude": 49.9498112,
+      "longitude": 14.034461,
+      "type": "Point",
+      "coordinates": [
+        14.034461,
+        49.9498112
+      ]
+    },
+    "clientSeedId": 74,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 55,
+    "title": "Lorem Ipsum Project 55",
+    "description": "Nullam porttitor lacus at turpis. Donec posuere metus vitae ipsum. Aliquam non mauris.\n\nMorbi non lectus. Aliquam sit amet diam in magna bibendum imperdiet. Nullam orci pede, venenatis non, sodales sed, tincidunt eu, felis.",
+    "skills": [
+      "TypeScript",
+      "Python",
+      "AWS"
+    ],
+    "budget": 19984,
+    "deadline": "2027-10-04T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Pingyao",
+      "latitude": 37.189822,
+      "longitude": 112.176206,
+      "type": "Point",
+      "coordinates": [
+        112.176206,
+        37.189822
+      ]
+    },
+    "clientSeedId": 75,
+    "assignedTalentSeedId": 55,
+    "proposals": []
+  },
+  {
+    "id": 56,
+    "title": "Lorem Ipsum Project 56",
+    "description": "Phasellus in felis. Donec semper sapien a libero. Nam dui.\n\nProin leo odio, porttitor id, consequat in, consequat ut, nulla. Sed accumsan felis. Ut at dolor quis odio consequat varius.",
+    "skills": [
+      "Python",
+      "AWS",
+      "Docker"
+    ],
+    "budget": 16938,
+    "deadline": "2025-06-13T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Kuybyshev",
+      "latitude": 55.4109698,
+      "longitude": 78.2605492,
+      "type": "Point",
+      "coordinates": [
+        78.2605492,
+        55.4109698
+      ]
+    },
+    "clientSeedId": 76,
+    "assignedTalentSeedId": 56,
+    "proposals": []
+  },
+  {
+    "id": 57,
+    "title": "Lorem Ipsum Project 57",
+    "description": "Pellentesque at nulla. Suspendisse potenti. Cras in purus eu magna vulputate luctus.\n\nCum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vivamus vestibulum sagittis sapien. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Figma"
+    ],
+    "budget": 2149,
+    "deadline": "2026-06-04T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Huangshi",
+      "latitude": 30.20003,
+      "longitude": 115.038835,
+      "type": "Point",
+      "coordinates": [
+        115.038835,
+        30.20003
+      ]
+    },
+    "clientSeedId": 77,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 58,
+    "title": "Lorem Ipsum Project 58",
+    "description": "In congue. Etiam justo. Etiam pretium iaculis justo.",
+    "skills": [
+      "Docker",
+      "Figma",
+      "UI/UX"
+    ],
+    "budget": 15941,
+    "deadline": "2026-02-10T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Merke",
+      "latitude": 42.8718884,
+      "longitude": 73.1963111,
+      "type": "Point",
+      "coordinates": [
+        73.1963111,
+        42.8718884
+      ]
+    },
+    "clientSeedId": 78,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 59,
+    "title": "Lorem Ipsum Project 59",
+    "description": "Proin eu mi. Nulla ac enim. In tempor, turpis nec euismod scelerisque, quam turpis adipiscing lorem, vitae mattis nibh ligula nec sem.\n\nDuis aliquam convallis nunc. Proin at turpis a pede posuere nonummy. Integer non velit.\n\nDonec diam neque, vestibulum eget, vulputate ut, ultrices vel, augue. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec pharetra, magna vestibulum aliquet ultrices, erat tortor sollicitudin mi, sit amet lobortis sapien sapien non mi. Integer ac neque.",
+    "skills": [
+      "Figma",
+      "UI/UX",
+      "React"
+    ],
+    "budget": 10277,
+    "deadline": "2027-10-17T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Tash-Kumyr",
+      "latitude": 41.3373738,
+      "longitude": 72.2186128,
+      "type": "Point",
+      "coordinates": [
+        72.2186128,
+        41.3373738
+      ]
+    },
+    "clientSeedId": 79,
+    "assignedTalentSeedId": 59,
+    "proposals": []
+  },
+  {
+    "id": 60,
+    "title": "Lorem Ipsum Project 60",
+    "description": "In quis justo. Maecenas rhoncus aliquam lacus. Morbi quis tortor id nulla ultrices aliquet.\n\nMaecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.",
+    "skills": [
+      "UI/UX",
+      "React",
+      "Node.js"
+    ],
+    "budget": 17175,
+    "deadline": "2028-03-10T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Washington",
+      "latitude": 38.8993417,
+      "longitude": -77.0091334,
+      "type": "Point",
+      "coordinates": [
+        -77.0091334,
+        38.8993417
+      ]
+    },
+    "clientSeedId": 80,
+    "assignedTalentSeedId": 60,
+    "proposals": []
+  },
+  {
+    "id": 61,
+    "title": "Lorem Ipsum Project 61",
+    "description": "Nulla ut erat id mauris vulputate elementum. Nullam varius. Nulla facilisi.\n\nCras non velit nec nisi vulputate nonummy. Maecenas tincidunt lacus at velit. Vivamus vel nulla eget eros elementum pellentesque.",
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "budget": 19219,
+    "deadline": "2027-02-09T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Karmah an Nuzul",
+      "latitude": 19.63333,
+      "longitude": 30.41667,
+      "type": "Point",
+      "coordinates": [
+        30.41667,
+        19.63333
+      ]
+    },
+    "clientSeedId": 81,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 62,
+    "title": "Lorem Ipsum Project 62",
+    "description": "In congue. Etiam justo. Etiam pretium iaculis justo.\n\nIn hac habitasse platea dictumst. Etiam faucibus cursus urna. Ut tellus.\n\nNulla ut erat id mauris vulputate elementum. Nullam varius. Nulla facilisi.",
+    "skills": [
+      "Node.js",
+      "MongoDB",
+      "Express"
+    ],
+    "budget": 12899,
+    "deadline": "2027-01-09T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Omoa",
+      "latitude": 15.7790394,
+      "longitude": -88.0265257,
+      "type": "Point",
+      "coordinates": [
+        -88.0265257,
+        15.7790394
+      ]
+    },
+    "clientSeedId": 82,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 63,
+    "title": "Lorem Ipsum Project 63",
+    "description": "Praesent blandit. Nam nulla. Integer pede justo, lacinia eget, tincidunt eget, tempus vel, pede.\n\nMorbi porttitor lorem id ligula. Suspendisse ornare consequat lectus. In est risus, auctor sed, tristique in, tempus sit amet, sem.\n\nFusce consequat. Nulla nisl. Nunc nisl.",
+    "skills": [
+      "MongoDB",
+      "Express",
+      "TypeScript"
+    ],
+    "budget": 9050,
+    "deadline": "2025-06-03T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Paokmotong Utara",
+      "latitude": -8.6282191,
+      "longitude": 116.4636472,
+      "type": "Point",
+      "coordinates": [
+        116.4636472,
+        -8.6282191
+      ]
+    },
+    "clientSeedId": 83,
+    "assignedTalentSeedId": 3,
+    "proposals": []
+  },
+  {
+    "id": 64,
+    "title": "Lorem Ipsum Project 64",
+    "description": "Sed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.\n\nPellentesque at nulla. Suspendisse potenti. Cras in purus eu magna vulputate luctus.\n\nCum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vivamus vestibulum sagittis sapien. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.",
+    "skills": [
+      "Express",
+      "TypeScript",
+      "Python"
+    ],
+    "budget": 3164,
+    "deadline": "2027-06-09T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Rio de Mouro",
+      "latitude": 38.7831729,
+      "longitude": -9.3242937,
+      "type": "Point",
+      "coordinates": [
+        -9.3242937,
+        38.7831729
+      ]
+    },
+    "clientSeedId": 84,
+    "assignedTalentSeedId": 4,
+    "proposals": []
+  },
+  {
+    "id": 65,
+    "title": "Lorem Ipsum Project 65",
+    "description": "Maecenas tristique, est et tempus semper, est quam pharetra magna, ac consequat metus sapien ut nunc. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Mauris viverra diam vitae quam. Suspendisse potenti.\n\nNullam porttitor lacus at turpis. Donec posuere metus vitae ipsum. Aliquam non mauris.",
+    "skills": [
+      "TypeScript",
+      "Python",
+      "AWS"
+    ],
+    "budget": 591,
+    "deadline": "2027-06-28T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Luzhou",
+      "latitude": 28.871569,
+      "longitude": 105.44174,
+      "type": "Point",
+      "coordinates": [
+        105.44174,
+        28.871569
+      ]
+    },
+    "clientSeedId": 85,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 66,
+    "title": "Lorem Ipsum Project 66",
+    "description": "Fusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.\n\nSed sagittis. Nam congue, risus semper porta volutpat, quam pede lobortis ligula, sit amet eleifend pede libero quis orci. Nullam molestie nibh in lectus.",
+    "skills": [
+      "Python",
+      "AWS",
+      "Docker"
+    ],
+    "budget": 7354,
+    "deadline": "2026-09-08T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Yongxing Chengguanzhen",
+      "latitude": 26.117104,
+      "longitude": 113.114914,
+      "type": "Point",
+      "coordinates": [
+        113.114914,
+        26.117104
+      ]
+    },
+    "clientSeedId": 86,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 67,
+    "title": "Lorem Ipsum Project 67",
+    "description": "Proin leo odio, porttitor id, consequat in, consequat ut, nulla. Sed accumsan felis. Ut at dolor quis odio consequat varius.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Figma"
+    ],
+    "budget": 15758,
+    "deadline": "2028-03-24T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Bagnères-de-Bigorre",
+      "latitude": 43.067122,
+      "longitude": 0.151424,
+      "type": "Point",
+      "coordinates": [
+        0.151424,
+        43.067122
+      ]
+    },
+    "clientSeedId": 87,
+    "assignedTalentSeedId": 7,
+    "proposals": []
+  },
+  {
+    "id": 68,
+    "title": "Lorem Ipsum Project 68",
+    "description": "Maecenas ut massa quis augue luctus tincidunt. Nulla mollis molestie lorem. Quisque ut erat.",
+    "skills": [
+      "Docker",
+      "Figma",
+      "UI/UX"
+    ],
+    "budget": 10406,
+    "deadline": "2027-01-17T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Siyabuswa",
+      "latitude": -26.5325948,
+      "longitude": 29.0706468,
+      "type": "Point",
+      "coordinates": [
+        29.0706468,
+        -26.5325948
+      ]
+    },
+    "clientSeedId": 88,
+    "assignedTalentSeedId": 8,
+    "proposals": []
+  },
+  {
+    "id": 69,
+    "title": "Lorem Ipsum Project 69",
+    "description": "Phasellus sit amet erat. Nulla tempus. Vivamus in felis eu sapien cursus vestibulum.\n\nProin eu mi. Nulla ac enim. In tempor, turpis nec euismod scelerisque, quam turpis adipiscing lorem, vitae mattis nibh ligula nec sem.\n\nDuis aliquam convallis nunc. Proin at turpis a pede posuere nonummy. Integer non velit.",
+    "skills": [
+      "Figma",
+      "UI/UX",
+      "React"
+    ],
+    "budget": 12615,
+    "deadline": "2027-11-05T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Mayenne",
+      "latitude": 47.854132,
+      "longitude": -0.607106,
+      "type": "Point",
+      "coordinates": [
+        -0.607106,
+        47.854132
+      ]
+    },
+    "clientSeedId": 89,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 70,
+    "title": "Lorem Ipsum Project 70",
+    "description": "Curabitur in libero ut massa volutpat convallis. Morbi odio odio, elementum eu, interdum eu, tincidunt in, leo. Maecenas pulvinar lobortis est.\n\nPhasellus sit amet erat. Nulla tempus. Vivamus in felis eu sapien cursus vestibulum.\n\nProin eu mi. Nulla ac enim. In tempor, turpis nec euismod scelerisque, quam turpis adipiscing lorem, vitae mattis nibh ligula nec sem.",
+    "skills": [
+      "UI/UX",
+      "React",
+      "Node.js"
+    ],
+    "budget": 604,
+    "deadline": "2026-10-11T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Pisang",
+      "latitude": -2.269994,
+      "longitude": 110.724701,
+      "type": "Point",
+      "coordinates": [
+        110.724701,
+        -2.269994
+      ]
+    },
+    "clientSeedId": 90,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 71,
+    "title": "Lorem Ipsum Project 71",
+    "description": "Praesent id massa id nisl venenatis lacinia. Aenean sit amet justo. Morbi ut odio.\n\nCras mi pede, malesuada in, imperdiet et, commodo vulputate, justo. In blandit ultrices enim. Lorem ipsum dolor sit amet, consectetuer adipiscing elit.",
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "budget": 4269,
+    "deadline": "2026-02-09T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Sāh",
+      "latitude": 15.479529,
+      "longitude": 44.2166214,
+      "type": "Point",
+      "coordinates": [
+        44.2166214,
+        15.479529
+      ]
+    },
+    "clientSeedId": 91,
+    "assignedTalentSeedId": 11,
+    "proposals": []
+  },
+  {
+    "id": 72,
+    "title": "Lorem Ipsum Project 72",
+    "description": "Proin leo odio, porttitor id, consequat in, consequat ut, nulla. Sed accumsan felis. Ut at dolor quis odio consequat varius.\n\nInteger ac leo. Pellentesque ultrices mattis odio. Donec vitae nisi.",
+    "skills": [
+      "Node.js",
+      "MongoDB",
+      "Express"
+    ],
+    "budget": 10413,
+    "deadline": "2026-07-25T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Caridade",
+      "latitude": 38.4475572,
+      "longitude": -7.5669496,
+      "type": "Point",
+      "coordinates": [
+        -7.5669496,
+        38.4475572
+      ]
+    },
+    "clientSeedId": 92,
+    "assignedTalentSeedId": 12,
+    "proposals": []
+  },
+  {
+    "id": 73,
+    "title": "Lorem Ipsum Project 73",
+    "description": "Nullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.",
+    "skills": [
+      "MongoDB",
+      "Express",
+      "TypeScript"
+    ],
+    "budget": 17214,
+    "deadline": "2028-03-26T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Nueva Arica",
+      "latitude": -6.8726113,
+      "longitude": -79.3423312,
+      "type": "Point",
+      "coordinates": [
+        -79.3423312,
+        -6.8726113
+      ]
+    },
+    "clientSeedId": 93,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 74,
+    "title": "Lorem Ipsum Project 74",
+    "description": "Phasellus sit amet erat. Nulla tempus. Vivamus in felis eu sapien cursus vestibulum.\n\nProin eu mi. Nulla ac enim. In tempor, turpis nec euismod scelerisque, quam turpis adipiscing lorem, vitae mattis nibh ligula nec sem.",
+    "skills": [
+      "Express",
+      "TypeScript",
+      "Python"
+    ],
+    "budget": 12855,
+    "deadline": "2027-09-20T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Turt",
+      "latitude": 51.506437,
+      "longitude": 100.6714581,
+      "type": "Point",
+      "coordinates": [
+        100.6714581,
+        51.506437
+      ]
+    },
+    "clientSeedId": 94,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 75,
+    "title": "Lorem Ipsum Project 75",
+    "description": "Proin leo odio, porttitor id, consequat in, consequat ut, nulla. Sed accumsan felis. Ut at dolor quis odio consequat varius.\n\nInteger ac leo. Pellentesque ultrices mattis odio. Donec vitae nisi.\n\nNam ultrices, libero non mattis pulvinar, nulla pede ullamcorper augue, a suscipit nulla elit ac nulla. Sed vel enim sit amet nunc viverra dapibus. Nulla suscipit ligula in lacus.",
+    "skills": [
+      "TypeScript",
+      "Python",
+      "AWS"
+    ],
+    "budget": 12418,
+    "deadline": "2027-01-21T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Priozërsk",
+      "latitude": 61.0390194,
+      "longitude": 30.1341099,
+      "type": "Point",
+      "coordinates": [
+        30.1341099,
+        61.0390194
+      ]
+    },
+    "clientSeedId": 95,
+    "assignedTalentSeedId": 15,
+    "proposals": []
+  },
+  {
+    "id": 76,
+    "title": "Lorem Ipsum Project 76",
+    "description": "Duis aliquam convallis nunc. Proin at turpis a pede posuere nonummy. Integer non velit.\n\nDonec diam neque, vestibulum eget, vulputate ut, ultrices vel, augue. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec pharetra, magna vestibulum aliquet ultrices, erat tortor sollicitudin mi, sit amet lobortis sapien sapien non mi. Integer ac neque.",
+    "skills": [
+      "Python",
+      "AWS",
+      "Docker"
+    ],
+    "budget": 5952,
+    "deadline": "2026-04-13T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Pau",
+      "latitude": 43.2916776,
+      "longitude": -0.3696612,
+      "type": "Point",
+      "coordinates": [
+        -0.3696612,
+        43.2916776
+      ]
+    },
+    "clientSeedId": 96,
+    "assignedTalentSeedId": 16,
+    "proposals": []
+  },
+  {
+    "id": 77,
+    "title": "Lorem Ipsum Project 77",
+    "description": "Etiam vel augue. Vestibulum rutrum rutrum neque. Aenean auctor gravida sem.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Figma"
+    ],
+    "budget": 1290,
+    "deadline": "2027-10-19T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Mikhaylovka",
+      "latitude": 55.9835962,
+      "longitude": 37.1465904,
+      "type": "Point",
+      "coordinates": [
+        37.1465904,
+        55.9835962
+      ]
+    },
+    "clientSeedId": 97,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 78,
+    "title": "Lorem Ipsum Project 78",
+    "description": "Maecenas tristique, est et tempus semper, est quam pharetra magna, ac consequat metus sapien ut nunc. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Mauris viverra diam vitae quam. Suspendisse potenti.",
+    "skills": [
+      "Docker",
+      "Figma",
+      "UI/UX"
+    ],
+    "budget": 5518,
+    "deadline": "2028-05-29T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Lumil",
+      "latitude": 14.183396,
+      "longitude": 121.012257,
+      "type": "Point",
+      "coordinates": [
+        121.012257,
+        14.183396
+      ]
+    },
+    "clientSeedId": 98,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 79,
+    "title": "Lorem Ipsum Project 79",
+    "description": "In quis justo. Maecenas rhoncus aliquam lacus. Morbi quis tortor id nulla ultrices aliquet.\n\nMaecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam. Cras pellentesque volutpat dui.\n\nMaecenas tristique, est et tempus semper, est quam pharetra magna, ac consequat metus sapien ut nunc. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Mauris viverra diam vitae quam. Suspendisse potenti.",
+    "skills": [
+      "Figma",
+      "UI/UX",
+      "React"
+    ],
+    "budget": 8626,
+    "deadline": "2028-06-01T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Lodwar",
+      "latitude": 3.1155165,
+      "longitude": 35.6040785,
+      "type": "Point",
+      "coordinates": [
+        35.6040785,
+        3.1155165
+      ]
+    },
+    "clientSeedId": 99,
+    "assignedTalentSeedId": 19,
+    "proposals": []
+  },
+  {
+    "id": 80,
+    "title": "Lorem Ipsum Project 80",
+    "description": "Duis bibendum, felis sed interdum venenatis, turpis enim blandit mi, in porttitor pede justo eu massa. Donec dapibus. Duis at velit eu est congue elementum.",
+    "skills": [
+      "UI/UX",
+      "React",
+      "Node.js"
+    ],
+    "budget": 5115,
+    "deadline": "2026-04-30T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Qaşr Hallāl",
+      "latitude": 35.64773,
+      "longitude": 10.89046,
+      "type": "Point",
+      "coordinates": [
+        10.89046,
+        35.64773
+      ]
+    },
+    "clientSeedId": 100,
+    "assignedTalentSeedId": 20,
+    "proposals": []
+  },
+  {
+    "id": 81,
+    "title": "Lorem Ipsum Project 81",
+    "description": "Aenean lectus. Pellentesque eget nunc. Donec quis orci eget orci vehicula condimentum.\n\nCurabitur in libero ut massa volutpat convallis. Morbi odio odio, elementum eu, interdum eu, tincidunt in, leo. Maecenas pulvinar lobortis est.",
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "budget": 5879,
+    "deadline": "2026-03-06T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Miętne",
+      "latitude": 51.9255718,
+      "longitude": 21.5909124,
+      "type": "Point",
+      "coordinates": [
+        21.5909124,
+        51.9255718
+      ]
+    },
+    "clientSeedId": 61,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 82,
+    "title": "Lorem Ipsum Project 82",
+    "description": "Praesent blandit. Nam nulla. Integer pede justo, lacinia eget, tincidunt eget, tempus vel, pede.",
+    "skills": [
+      "Node.js",
+      "MongoDB",
+      "Express"
+    ],
+    "budget": 14642,
+    "deadline": "2028-03-31T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Jinchuan",
+      "latitude": 38.521085,
+      "longitude": 102.194089,
+      "type": "Point",
+      "coordinates": [
+        102.194089,
+        38.521085
+      ]
+    },
+    "clientSeedId": 62,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 83,
+    "title": "Lorem Ipsum Project 83",
+    "description": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin risus. Praesent lectus.\n\nVestibulum quam sapien, varius ut, blandit non, interdum in, ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio. Curabitur convallis.\n\nDuis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.",
+    "skills": [
+      "MongoDB",
+      "Express",
+      "TypeScript"
+    ],
+    "budget": 8335,
+    "deadline": "2027-08-02T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Rutul",
+      "latitude": 41.5335463,
+      "longitude": 47.4238117,
+      "type": "Point",
+      "coordinates": [
+        47.4238117,
+        41.5335463
+      ]
+    },
+    "clientSeedId": 63,
+    "assignedTalentSeedId": 23,
+    "proposals": []
+  },
+  {
+    "id": 84,
+    "title": "Lorem Ipsum Project 84",
+    "description": "Morbi non lectus. Aliquam sit amet diam in magna bibendum imperdiet. Nullam orci pede, venenatis non, sodales sed, tincidunt eu, felis.",
+    "skills": [
+      "Express",
+      "TypeScript",
+      "Python"
+    ],
+    "budget": 7508,
+    "deadline": "2026-05-10T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Plagiári",
+      "latitude": 40.4749958,
+      "longitude": 22.9587865,
+      "type": "Point",
+      "coordinates": [
+        22.9587865,
+        40.4749958
+      ]
+    },
+    "clientSeedId": 64,
+    "assignedTalentSeedId": 24,
+    "proposals": []
+  },
+  {
+    "id": 85,
+    "title": "Lorem Ipsum Project 85",
+    "description": "Donec diam neque, vestibulum eget, vulputate ut, ultrices vel, augue. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec pharetra, magna vestibulum aliquet ultrices, erat tortor sollicitudin mi, sit amet lobortis sapien sapien non mi. Integer ac neque.",
+    "skills": [
+      "TypeScript",
+      "Python",
+      "AWS"
+    ],
+    "budget": 18524,
+    "deadline": "2025-06-21T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Selnica",
+      "latitude": 46.0261155,
+      "longitude": 16.0446553,
+      "type": "Point",
+      "coordinates": [
+        16.0446553,
+        46.0261155
+      ]
+    },
+    "clientSeedId": 65,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 86,
+    "title": "Lorem Ipsum Project 86",
+    "description": "Nullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.",
+    "skills": [
+      "Python",
+      "AWS",
+      "Docker"
+    ],
+    "budget": 3863,
+    "deadline": "2027-05-24T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Marcq-en-Barœul",
+      "latitude": 50.667396,
+      "longitude": 3.0751792,
+      "type": "Point",
+      "coordinates": [
+        3.0751792,
+        50.667396
+      ]
+    },
+    "clientSeedId": 66,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 87,
+    "title": "Lorem Ipsum Project 87",
+    "description": "In sagittis dui vel nisl. Duis ac nibh. Fusce lacus purus, aliquet at, feugiat non, pretium quis, lectus.\n\nSuspendisse potenti. In eleifend quam a odio. In hac habitasse platea dictumst.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Figma"
+    ],
+    "budget": 16417,
+    "deadline": "2026-11-25T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Sarmīn",
+      "latitude": 35.9032997,
+      "longitude": 36.733459,
+      "type": "Point",
+      "coordinates": [
+        36.733459,
+        35.9032997
+      ]
+    },
+    "clientSeedId": 67,
+    "assignedTalentSeedId": 27,
+    "proposals": []
+  },
+  {
+    "id": 88,
+    "title": "Lorem Ipsum Project 88",
+    "description": "In hac habitasse platea dictumst. Morbi vestibulum, velit id pretium iaculis, diam erat fermentum justo, nec condimentum neque sapien placerat ante. Nulla justo.\n\nAliquam quis turpis eget elit sodales scelerisque. Mauris sit amet eros. Suspendisse accumsan tortor quis turpis.",
+    "skills": [
+      "Docker",
+      "Figma",
+      "UI/UX"
+    ],
+    "budget": 7514,
+    "deadline": "2026-10-08T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Birmingham",
+      "latitude": 33.3639393,
+      "longitude": -86.8119917,
+      "type": "Point",
+      "coordinates": [
+        -86.8119917,
+        33.3639393
+      ]
+    },
+    "clientSeedId": 68,
+    "assignedTalentSeedId": 28,
+    "proposals": []
+  },
+  {
+    "id": 89,
+    "title": "Lorem Ipsum Project 89",
+    "description": "Duis bibendum. Morbi non quam nec dui luctus rutrum. Nulla tellus.\n\nIn sagittis dui vel nisl. Duis ac nibh. Fusce lacus purus, aliquet at, feugiat non, pretium quis, lectus.",
+    "skills": [
+      "Figma",
+      "UI/UX",
+      "React"
+    ],
+    "budget": 11755,
+    "deadline": "2027-01-01T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Fushan",
+      "latitude": 23.021478,
+      "longitude": 113.121435,
+      "type": "Point",
+      "coordinates": [
+        113.121435,
+        23.021478
+      ]
+    },
+    "clientSeedId": 69,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 90,
+    "title": "Lorem Ipsum Project 90",
+    "description": "Fusce consequat. Nulla nisl. Nunc nisl.\n\nDuis bibendum, felis sed interdum venenatis, turpis enim blandit mi, in porttitor pede justo eu massa. Donec dapibus. Duis at velit eu est congue elementum.",
+    "skills": [
+      "UI/UX",
+      "React",
+      "Node.js"
+    ],
+    "budget": 11471,
+    "deadline": "2028-12-26T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Val-d'Or",
+      "latitude": 48.1041936,
+      "longitude": -77.7963772,
+      "type": "Point",
+      "coordinates": [
+        -77.7963772,
+        48.1041936
+      ]
+    },
+    "clientSeedId": 70,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 91,
+    "title": "Lorem Ipsum Project 91",
+    "description": "Proin eu mi. Nulla ac enim. In tempor, turpis nec euismod scelerisque, quam turpis adipiscing lorem, vitae mattis nibh ligula nec sem.\n\nDuis aliquam convallis nunc. Proin at turpis a pede posuere nonummy. Integer non velit.",
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "budget": 1229,
+    "deadline": "2025-03-05T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Gasi",
+      "latitude": 31.092719,
+      "longitude": 93.812858,
+      "type": "Point",
+      "coordinates": [
+        93.812858,
+        31.092719
+      ]
+    },
+    "clientSeedId": 71,
+    "assignedTalentSeedId": 31,
+    "proposals": []
+  },
+  {
+    "id": 92,
+    "title": "Lorem Ipsum Project 92",
+    "description": "Fusce posuere felis sed lacus. Morbi sem mauris, laoreet ut, rhoncus aliquet, pulvinar sed, nisl. Nunc rhoncus dui vel sem.",
+    "skills": [
+      "Node.js",
+      "MongoDB",
+      "Express"
+    ],
+    "budget": 10864,
+    "deadline": "2026-04-22T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Taungoo",
+      "latitude": 18.9398354,
+      "longitude": 96.4343621,
+      "type": "Point",
+      "coordinates": [
+        96.4343621,
+        18.9398354
+      ]
+    },
+    "clientSeedId": 72,
+    "assignedTalentSeedId": 32,
+    "proposals": []
+  },
+  {
+    "id": 93,
+    "title": "Lorem Ipsum Project 93",
+    "description": "Nulla ut erat id mauris vulputate elementum. Nullam varius. Nulla facilisi.",
+    "skills": [
+      "MongoDB",
+      "Express",
+      "TypeScript"
+    ],
+    "budget": 6116,
+    "deadline": "2026-01-11T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Huiyuan",
+      "latitude": 43.994424,
+      "longitude": 80.91137,
+      "type": "Point",
+      "coordinates": [
+        80.91137,
+        43.994424
+      ]
+    },
+    "clientSeedId": 73,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 94,
+    "title": "Lorem Ipsum Project 94",
+    "description": "Duis consequat dui nec nisi volutpat eleifend. Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.\n\nMauris enim leo, rhoncus sed, vestibulum sit amet, cursus id, turpis. Integer aliquet, massa id lobortis convallis, tortor risus dapibus augue, vel accumsan tellus nisi eu orci. Mauris lacinia sapien quis libero.\n\nNullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.",
+    "skills": [
+      "Express",
+      "TypeScript",
+      "Python"
+    ],
+    "budget": 11917,
+    "deadline": "2025-09-17T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Santa Cruz del Quiché",
+      "latitude": 15.0270435,
+      "longitude": -91.148259,
+      "type": "Point",
+      "coordinates": [
+        -91.148259,
+        15.0270435
+      ]
+    },
+    "clientSeedId": 74,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 95,
+    "title": "Lorem Ipsum Project 95",
+    "description": "Duis bibendum, felis sed interdum venenatis, turpis enim blandit mi, in porttitor pede justo eu massa. Donec dapibus. Duis at velit eu est congue elementum.",
+    "skills": [
+      "TypeScript",
+      "Python",
+      "AWS"
+    ],
+    "budget": 1080,
+    "deadline": "2028-04-23T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Buga",
+      "latitude": 3.8785364,
+      "longitude": -76.2981163,
+      "type": "Point",
+      "coordinates": [
+        -76.2981163,
+        3.8785364
+      ]
+    },
+    "clientSeedId": 75,
+    "assignedTalentSeedId": 35,
+    "proposals": []
+  },
+  {
+    "id": 96,
+    "title": "Lorem Ipsum Project 96",
+    "description": "Donec diam neque, vestibulum eget, vulputate ut, ultrices vel, augue. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec pharetra, magna vestibulum aliquet ultrices, erat tortor sollicitudin mi, sit amet lobortis sapien sapien non mi. Integer ac neque.\n\nDuis bibendum. Morbi non quam nec dui luctus rutrum. Nulla tellus.",
+    "skills": [
+      "Python",
+      "AWS",
+      "Docker"
+    ],
+    "budget": 3433,
+    "deadline": "2028-10-06T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Oras",
+      "latitude": 12.14428,
+      "longitude": 125.450296,
+      "type": "Point",
+      "coordinates": [
+        125.450296,
+        12.14428
+      ]
+    },
+    "clientSeedId": 76,
+    "assignedTalentSeedId": 36,
+    "proposals": []
+  },
+  {
+    "id": 97,
+    "title": "Lorem Ipsum Project 97",
+    "description": "Nullam sit amet turpis elementum ligula vehicula consequat. Morbi a ipsum. Integer a nibh.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Figma"
+    ],
+    "budget": 11225,
+    "deadline": "2025-07-15T18:30:00.000Z",
+    "status": "open",
+    "location": {
+      "city": "Mranggen",
+      "latitude": -7.0425557,
+      "longitude": 110.5096283,
+      "type": "Point",
+      "coordinates": [
+        110.5096283,
+        -7.0425557
+      ]
+    },
+    "clientSeedId": 77,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 98,
+    "title": "Lorem Ipsum Project 98",
+    "description": "Maecenas tristique, est et tempus semper, est quam pharetra magna, ac consequat metus sapien ut nunc. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Mauris viverra diam vitae quam. Suspendisse potenti.\n\nNullam porttitor lacus at turpis. Donec posuere metus vitae ipsum. Aliquam non mauris.",
+    "skills": [
+      "Docker",
+      "Figma",
+      "UI/UX"
+    ],
+    "budget": 16334,
+    "deadline": "2027-12-01T18:30:00.000Z",
+    "status": "accepted",
+    "location": {
+      "city": "Golcowa",
+      "latitude": 49.7708764,
+      "longitude": 22.0252771,
+      "type": "Point",
+      "coordinates": [
+        22.0252771,
+        49.7708764
+      ]
+    },
+    "clientSeedId": 78,
+    "assignedTalentSeedId": null,
+    "proposals": []
+  },
+  {
+    "id": 99,
+    "title": "Lorem Ipsum Project 99",
+    "description": "Morbi porttitor lorem id ligula. Suspendisse ornare consequat lectus. In est risus, auctor sed, tristique in, tempus sit amet, sem.\n\nFusce consequat. Nulla nisl. Nunc nisl.",
+    "skills": [
+      "Figma",
+      "UI/UX",
+      "React"
+    ],
+    "budget": 11119,
+    "deadline": "2027-05-30T18:30:00.000Z",
+    "status": "assigned",
+    "location": {
+      "city": "Gorbunki",
+      "latitude": 59.8095749,
+      "longitude": 29.9755395,
+      "type": "Point",
+      "coordinates": [
+        29.9755395,
+        59.8095749
+      ]
+    },
+    "clientSeedId": 79,
+    "assignedTalentSeedId": 39,
+    "proposals": []
+  },
+  {
+    "id": 100,
+    "title": "Lorem Ipsum Project 100",
+    "description": "Curabitur gravida nisi at nibh. In hac habitasse platea dictumst. Aliquam augue quam, sollicitudin vitae, consectetuer eget, rutrum at, lorem.\n\nInteger tincidunt ante vel ipsum. Praesent blandit lacinia erat. Vestibulum sed magna at nunc commodo placerat.\n\nPraesent blandit. Nam nulla. Integer pede justo, lacinia eget, tincidunt eget, tempus vel, pede.",
+    "skills": [
+      "UI/UX",
+      "React",
+      "Node.js"
+    ],
+    "budget": 19966,
+    "deadline": "2026-01-26T18:30:00.000Z",
+    "status": "completed",
+    "location": {
+      "city": "Sadabe",
+      "latitude": -18.617781,
+      "longitude": 47.709942,
+      "type": "Point",
+      "coordinates": [
+        47.709942,
+        -18.617781
+      ]
+    },
+    "clientSeedId": 80,
+    "assignedTalentSeedId": 40,
+    "proposals": []
+  }
+]

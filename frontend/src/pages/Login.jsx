@@ -3,8 +3,8 @@ import { Link, useNavigate } from 'react-router-dom';
 import { authAPI } from '../services/api';
 import { useAuth } from '../hooks/useAuth';
 
-const TESTER_EMAIL = 'tester.client@talent.local';
-const TESTER_PASSWORD = 'Test@12345';
+const TESTER_EMAIL = 'tester.admin@talent.local';
+const TESTER_PASSWORD = 'Password@123';
 
 function Login() {
 	const navigate = useNavigate();
@@ -34,7 +34,7 @@ function Login() {
 	const fillTesterCredentials = () => {
 		setEmail(TESTER_EMAIL);
 		setPassword(TESTER_PASSWORD);
-		setInfo('Tester credentials filled. Use Login to continue.');
+		setInfo('Admin credentials filled. Use Login to continue.');
 		setError('');
 	};
 
@@ -65,9 +65,9 @@ function Login() {
 
 							<div className="toolbar">
 								<button type="submit" disabled={loading}>{loading ? 'Signing in...' : 'Login'}</button>
-								<button type="button" onClick={fillTesterCredentials}>Use Tester Credentials</button>
+								<button type="button" onClick={fillTesterCredentials}>Use Admin Credentials</button>
 							</div>
-							<p className="helper-text">Tester account: {TESTER_EMAIL} / {TESTER_PASSWORD}</p>
+								<p className="helper-text">Admin account: {TESTER_EMAIL} / {TESTER_PASSWORD}</p>
 							
 							<div style={{ marginTop: '1rem', textAlign: 'center' }}>
 								<p className="helper-text">

@@ -1,100 +1,802 @@
-[{"id":1,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":19},
-{"id":2,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":16},
-{"id":3,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":10},
-{"id":4,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":28},
-{"id":5,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":16},
-{"id":6,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":39},
-{"id":7,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":4},
-{"id":8,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":35},
-{"id":9,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":2},
-{"id":10,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":27},
-{"id":11,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":2},
-{"id":12,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":40},
-{"id":13,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":6},
-{"id":14,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":33},
-{"id":15,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":16},
-{"id":16,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":0},
-{"id":17,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":5},
-{"id":18,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":22},
-{"id":19,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":2},
-{"id":20,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":17},
-{"id":21,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":13},
-{"id":22,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":37},
-{"id":23,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":20},
-{"id":24,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":5},
-{"id":25,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":38},
-{"id":26,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":27},
-{"id":27,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":38},
-{"id":28,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":40},
-{"id":29,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":36},
-{"id":30,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":33},
-{"id":31,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":33},
-{"id":32,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":22},
-{"id":33,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":28},
-{"id":34,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":16},
-{"id":35,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":15},
-{"id":36,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":29},
-{"id":37,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":15},
-{"id":38,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":26},
-{"id":39,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":37},
-{"id":40,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":3},
-{"id":41,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":2},
-{"id":42,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":26},
-{"id":43,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":35},
-{"id":44,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":27},
-{"id":45,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":26},
-{"id":46,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":15},
-{"id":47,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":13},
-{"id":48,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":5},
-{"id":49,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":20},
-{"id":50,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":20},
-{"id":51,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":36},
-{"id":52,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":32},
-{"id":53,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":28},
-{"id":54,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":18},
-{"id":55,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":18},
-{"id":56,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":36},
-{"id":57,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":28},
-{"id":58,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":14},
-{"id":59,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":17},
-{"id":60,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":19},
-{"id":61,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":23},
-{"id":62,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":28},
-{"id":63,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":6},
-{"id":64,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":27},
-{"id":65,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":5},
-{"id":66,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":36},
-{"id":67,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":29},
-{"id":68,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":31},
-{"id":69,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":21},
-{"id":70,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":6},
-{"id":71,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":40},
-{"id":72,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":15},
-{"id":73,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":18},
-{"id":74,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":23},
-{"id":75,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":39},
-{"id":76,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":20},
-{"id":77,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":26},
-{"id":78,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":13},
-{"id":79,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":22},
-{"id":80,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":33},
-{"id":81,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":26},
-{"id":82,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":22},
-{"id":83,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":32},
-{"id":84,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":19},
-{"id":85,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":31},
-{"id":86,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":21},
-{"id":87,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":19},
-{"id":88,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":28},
-{"id":89,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":17},
-{"id":90,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":20},
-{"id":91,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":17},
-{"id":92,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":23},
-{"id":93,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":35},
-{"id":94,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":4},
-{"id":95,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":31},
-{"id":96,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":29},
-{"id":97,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":30},
-{"id":98,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":35},
-{"id":99,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":20},
-{"id":100,"skillName":"error: undefined method `first' for nil:NilClass","category":"error: undefined method `first' for nil:NilClass","proficiencyLevel":"error: undefined method `first' for nil:NilClass","yearsExperience":13}]
+[
+  {
+    "id": 1,
+    "skillName": "React",
+    "category": "Frontend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 19,
+    "userSeedId": 1
+  },
+  {
+    "id": 2,
+    "skillName": "Node.js",
+    "category": "Backend Runtime",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 16,
+    "userSeedId": 2
+  },
+  {
+    "id": 3,
+    "skillName": "MongoDB",
+    "category": "Database",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 10,
+    "userSeedId": 3
+  },
+  {
+    "id": 4,
+    "skillName": "Express",
+    "category": "Backend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 4
+  },
+  {
+    "id": 5,
+    "skillName": "TypeScript",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 16,
+    "userSeedId": 5
+  },
+  {
+    "id": 6,
+    "skillName": "Python",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 6
+  },
+  {
+    "id": 7,
+    "skillName": "AWS",
+    "category": "Cloud Platform",
+    "proficiencyLevel": "intermediate",
+    "yearsExperience": 4,
+    "userSeedId": 7
+  },
+  {
+    "id": 8,
+    "skillName": "Docker",
+    "category": "DevOps",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 8
+  },
+  {
+    "id": 9,
+    "skillName": "Figma",
+    "category": "Design Tool",
+    "proficiencyLevel": "intermediate",
+    "yearsExperience": 2,
+    "userSeedId": 9
+  },
+  {
+    "id": 10,
+    "skillName": "UI/UX",
+    "category": "Design",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 10
+  },
+  {
+    "id": 11,
+    "skillName": "React",
+    "category": "Frontend Framework",
+    "proficiencyLevel": "intermediate",
+    "yearsExperience": 2,
+    "userSeedId": 11
+  },
+  {
+    "id": 12,
+    "skillName": "Node.js",
+    "category": "Backend Runtime",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 12
+  },
+  {
+    "id": 13,
+    "skillName": "MongoDB",
+    "category": "Database",
+    "proficiencyLevel": "advanced",
+    "yearsExperience": 6,
+    "userSeedId": 13
+  },
+  {
+    "id": 14,
+    "skillName": "Express",
+    "category": "Backend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 14
+  },
+  {
+    "id": 15,
+    "skillName": "TypeScript",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 16,
+    "userSeedId": 15
+  },
+  {
+    "id": 16,
+    "skillName": "Python",
+    "category": "Programming Language",
+    "proficiencyLevel": "beginner",
+    "yearsExperience": 0,
+    "userSeedId": 16
+  },
+  {
+    "id": 17,
+    "skillName": "AWS",
+    "category": "Cloud Platform",
+    "proficiencyLevel": "advanced",
+    "yearsExperience": 5,
+    "userSeedId": 17
+  },
+  {
+    "id": 18,
+    "skillName": "Docker",
+    "category": "DevOps",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 18
+  },
+  {
+    "id": 19,
+    "skillName": "Figma",
+    "category": "Design Tool",
+    "proficiencyLevel": "intermediate",
+    "yearsExperience": 2,
+    "userSeedId": 19
+  },
+  {
+    "id": 20,
+    "skillName": "UI/UX",
+    "category": "Design",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 17,
+    "userSeedId": 20
+  },
+  {
+    "id": 21,
+    "skillName": "React",
+    "category": "Frontend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 13,
+    "userSeedId": 21
+  },
+  {
+    "id": 22,
+    "skillName": "Node.js",
+    "category": "Backend Runtime",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 22
+  },
+  {
+    "id": 23,
+    "skillName": "MongoDB",
+    "category": "Database",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 23
+  },
+  {
+    "id": 24,
+    "skillName": "Express",
+    "category": "Backend Framework",
+    "proficiencyLevel": "advanced",
+    "yearsExperience": 5,
+    "userSeedId": 24
+  },
+  {
+    "id": 25,
+    "skillName": "TypeScript",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 25
+  },
+  {
+    "id": 26,
+    "skillName": "Python",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 26
+  },
+  {
+    "id": 27,
+    "skillName": "AWS",
+    "category": "Cloud Platform",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 27
+  },
+  {
+    "id": 28,
+    "skillName": "Docker",
+    "category": "DevOps",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 28
+  },
+  {
+    "id": 29,
+    "skillName": "Figma",
+    "category": "Design Tool",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 29
+  },
+  {
+    "id": 30,
+    "skillName": "UI/UX",
+    "category": "Design",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 30
+  },
+  {
+    "id": 31,
+    "skillName": "React",
+    "category": "Frontend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 31
+  },
+  {
+    "id": 32,
+    "skillName": "Node.js",
+    "category": "Backend Runtime",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 32
+  },
+  {
+    "id": 33,
+    "skillName": "MongoDB",
+    "category": "Database",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 33
+  },
+  {
+    "id": 34,
+    "skillName": "Express",
+    "category": "Backend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 16,
+    "userSeedId": 34
+  },
+  {
+    "id": 35,
+    "skillName": "TypeScript",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 15,
+    "userSeedId": 35
+  },
+  {
+    "id": 36,
+    "skillName": "Python",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 36
+  },
+  {
+    "id": 37,
+    "skillName": "AWS",
+    "category": "Cloud Platform",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 15,
+    "userSeedId": 37
+  },
+  {
+    "id": 38,
+    "skillName": "Docker",
+    "category": "DevOps",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 38
+  },
+  {
+    "id": 39,
+    "skillName": "Figma",
+    "category": "Design Tool",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 39
+  },
+  {
+    "id": 40,
+    "skillName": "UI/UX",
+    "category": "Design",
+    "proficiencyLevel": "intermediate",
+    "yearsExperience": 3,
+    "userSeedId": 40
+  },
+  {
+    "id": 41,
+    "skillName": "React",
+    "category": "Frontend Framework",
+    "proficiencyLevel": "intermediate",
+    "yearsExperience": 2,
+    "userSeedId": 41
+  },
+  {
+    "id": 42,
+    "skillName": "Node.js",
+    "category": "Backend Runtime",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 42
+  },
+  {
+    "id": 43,
+    "skillName": "MongoDB",
+    "category": "Database",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 43
+  },
+  {
+    "id": 44,
+    "skillName": "Express",
+    "category": "Backend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 44
+  },
+  {
+    "id": 45,
+    "skillName": "TypeScript",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 45
+  },
+  {
+    "id": 46,
+    "skillName": "Python",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 15,
+    "userSeedId": 46
+  },
+  {
+    "id": 47,
+    "skillName": "AWS",
+    "category": "Cloud Platform",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 13,
+    "userSeedId": 47
+  },
+  {
+    "id": 48,
+    "skillName": "Docker",
+    "category": "DevOps",
+    "proficiencyLevel": "advanced",
+    "yearsExperience": 5,
+    "userSeedId": 48
+  },
+  {
+    "id": 49,
+    "skillName": "Figma",
+    "category": "Design Tool",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 49
+  },
+  {
+    "id": 50,
+    "skillName": "UI/UX",
+    "category": "Design",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 50
+  },
+  {
+    "id": 51,
+    "skillName": "React",
+    "category": "Frontend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 51
+  },
+  {
+    "id": 52,
+    "skillName": "Node.js",
+    "category": "Backend Runtime",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 52
+  },
+  {
+    "id": 53,
+    "skillName": "MongoDB",
+    "category": "Database",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 53
+  },
+  {
+    "id": 54,
+    "skillName": "Express",
+    "category": "Backend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 18,
+    "userSeedId": 54
+  },
+  {
+    "id": 55,
+    "skillName": "TypeScript",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 18,
+    "userSeedId": 55
+  },
+  {
+    "id": 56,
+    "skillName": "Python",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 56
+  },
+  {
+    "id": 57,
+    "skillName": "AWS",
+    "category": "Cloud Platform",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 57
+  },
+  {
+    "id": 58,
+    "skillName": "Docker",
+    "category": "DevOps",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 14,
+    "userSeedId": 58
+  },
+  {
+    "id": 59,
+    "skillName": "Figma",
+    "category": "Design Tool",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 17,
+    "userSeedId": 59
+  },
+  {
+    "id": 60,
+    "skillName": "UI/UX",
+    "category": "Design",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 19,
+    "userSeedId": 60
+  },
+  {
+    "id": 61,
+    "skillName": "React",
+    "category": "Frontend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 61
+  },
+  {
+    "id": 62,
+    "skillName": "Node.js",
+    "category": "Backend Runtime",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 62
+  },
+  {
+    "id": 63,
+    "skillName": "MongoDB",
+    "category": "Database",
+    "proficiencyLevel": "advanced",
+    "yearsExperience": 6,
+    "userSeedId": 63
+  },
+  {
+    "id": 64,
+    "skillName": "Express",
+    "category": "Backend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 64
+  },
+  {
+    "id": 65,
+    "skillName": "TypeScript",
+    "category": "Programming Language",
+    "proficiencyLevel": "advanced",
+    "yearsExperience": 5,
+    "userSeedId": 65
+  },
+  {
+    "id": 66,
+    "skillName": "Python",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 66
+  },
+  {
+    "id": 67,
+    "skillName": "AWS",
+    "category": "Cloud Platform",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 67
+  },
+  {
+    "id": 68,
+    "skillName": "Docker",
+    "category": "DevOps",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 68
+  },
+  {
+    "id": 69,
+    "skillName": "Figma",
+    "category": "Design Tool",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 69
+  },
+  {
+    "id": 70,
+    "skillName": "UI/UX",
+    "category": "Design",
+    "proficiencyLevel": "advanced",
+    "yearsExperience": 6,
+    "userSeedId": 70
+  },
+  {
+    "id": 71,
+    "skillName": "React",
+    "category": "Frontend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 71
+  },
+  {
+    "id": 72,
+    "skillName": "Node.js",
+    "category": "Backend Runtime",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 15,
+    "userSeedId": 72
+  },
+  {
+    "id": 73,
+    "skillName": "MongoDB",
+    "category": "Database",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 18,
+    "userSeedId": 73
+  },
+  {
+    "id": 74,
+    "skillName": "Express",
+    "category": "Backend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 74
+  },
+  {
+    "id": 75,
+    "skillName": "TypeScript",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 75
+  },
+  {
+    "id": 76,
+    "skillName": "Python",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 76
+  },
+  {
+    "id": 77,
+    "skillName": "AWS",
+    "category": "Cloud Platform",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 77
+  },
+  {
+    "id": 78,
+    "skillName": "Docker",
+    "category": "DevOps",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 13,
+    "userSeedId": 78
+  },
+  {
+    "id": 79,
+    "skillName": "Figma",
+    "category": "Design Tool",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 79
+  },
+  {
+    "id": 80,
+    "skillName": "UI/UX",
+    "category": "Design",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 80
+  },
+  {
+    "id": 81,
+    "skillName": "React",
+    "category": "Frontend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 81
+  },
+  {
+    "id": 82,
+    "skillName": "Node.js",
+    "category": "Backend Runtime",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 82
+  },
+  {
+    "id": 83,
+    "skillName": "MongoDB",
+    "category": "Database",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 83
+  },
+  {
+    "id": 84,
+    "skillName": "Express",
+    "category": "Backend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 19,
+    "userSeedId": 84
+  },
+  {
+    "id": 85,
+    "skillName": "TypeScript",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 85
+  },
+  {
+    "id": 86,
+    "skillName": "Python",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 86
+  },
+  {
+    "id": 87,
+    "skillName": "AWS",
+    "category": "Cloud Platform",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 19,
+    "userSeedId": 87
+  },
+  {
+    "id": 88,
+    "skillName": "Docker",
+    "category": "DevOps",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 88
+  },
+  {
+    "id": 89,
+    "skillName": "Figma",
+    "category": "Design Tool",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 17,
+    "userSeedId": 89
+  },
+  {
+    "id": 90,
+    "skillName": "UI/UX",
+    "category": "Design",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 90
+  },
+  {
+    "id": 91,
+    "skillName": "React",
+    "category": "Frontend Framework",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 17,
+    "userSeedId": 91
+  },
+  {
+    "id": 92,
+    "skillName": "Node.js",
+    "category": "Backend Runtime",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 92
+  },
+  {
+    "id": 93,
+    "skillName": "MongoDB",
+    "category": "Database",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 93
+  },
+  {
+    "id": 94,
+    "skillName": "Express",
+    "category": "Backend Framework",
+    "proficiencyLevel": "intermediate",
+    "yearsExperience": 4,
+    "userSeedId": 94
+  },
+  {
+    "id": 95,
+    "skillName": "TypeScript",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 95
+  },
+  {
+    "id": 96,
+    "skillName": "Python",
+    "category": "Programming Language",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 96
+  },
+  {
+    "id": 97,
+    "skillName": "AWS",
+    "category": "Cloud Platform",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 97
+  },
+  {
+    "id": 98,
+    "skillName": "Docker",
+    "category": "DevOps",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 98
+  },
+  {
+    "id": 99,
+    "skillName": "Figma",
+    "category": "Design Tool",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 20,
+    "userSeedId": 99
+  },
+  {
+    "id": 100,
+    "skillName": "UI/UX",
+    "category": "Design",
+    "proficiencyLevel": "expert",
+    "yearsExperience": 13,
+    "userSeedId": 100
+  }
+]

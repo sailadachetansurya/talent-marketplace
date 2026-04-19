@@ -1223,3 +1223,141 @@
     align-items: flex-start;
   }
 }
+
+.admin-filter-panel {
+  margin-bottom: 1.25rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.admin-filter-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin-filter-head h3,
+.admin-chart-head h3 {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.admin-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.admin-kpis {
+  margin-bottom: 1.25rem;
+}
+
+.admin-analytics-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.admin-chart-panel {
+  min-height: 280px;
+}
+
+.admin-chart-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.85rem;
+}
+
+.admin-vertical-chart {
+  height: 210px;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.75rem;
+  align-items: end;
+}
+
+.admin-vertical-col {
+  display: grid;
+  justify-items: center;
+  gap: 0.3rem;
+}
+
+.admin-vertical-bar-wrap {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  display: flex;
+  align-items: end;
+  overflow: hidden;
+}
+
+.admin-vertical-bar {
+  width: 100%;
+  min-height: 4px;
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(180deg, #7f5eff, #00d8ff);
+}
+
+.admin-vertical-col span {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.admin-vertical-col strong {
+  font-size: 0.9rem;
+}
+
+.admin-table-wrap {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.admin-table th,
+.admin-table td {
+  text-align: left;
+  padding: 0.7rem 0.55rem;
+  border-bottom: 1px solid var(--border-primary);
+}
+
+.admin-table th {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.admin-table td a {
+  color: var(--accent-primary);
+}
+
+.status-badge {
+  font-size: 0.72rem;
+  text-transform: capitalize;
+}
+
+@media (max-width: 1100px) {
+  .admin-filter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-analytics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .admin-filter-grid {
+    grid-template-columns: 1fr;
+  }
+}

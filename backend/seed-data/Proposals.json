@@ -1,100 +1,1602 @@
-[{"pitch_message":"imperdiet nullam orci pede venenatis non sodales sed tincidunt eu","proposed_rate_usd":119,"rate_type":"hourly","status":"assigned","submission_date":"12/5/2022","portfolio_items":"at nibh in hac habitasse platea dictumst aliquam augue quam sollicitudin vitae consectetuer eget rutrum"},
-{"pitch_message":"ultricies eu nibh quisque id justo sit amet sapien dignissim vestibulum","proposed_rate_usd":99,"rate_type":"hourly","status":"assigned","submission_date":"3/27/2022","portfolio_items":"quis orci eget orci vehicula condimentum curabitur in libero ut"},
-{"pitch_message":"et eros vestibulum ac est lacinia nisi venenatis tristique fusce congue diam id ornare imperdiet sapien","proposed_rate_usd":32,"rate_type":"fixed","status":"rejected","submission_date":"9/11/2022","portfolio_items":"quisque id justo sit amet sapien dignissim vestibulum vestibulum ante ipsum primis in faucibus orci luctus et ultrices"},
-{"pitch_message":"cras mi pede malesuada in imperdiet et commodo vulputate justo in blandit ultrices enim lorem ipsum dolor sit amet consectetuer","proposed_rate_usd":79,"rate_type":"fixed","status":"submitted","submission_date":"2/19/2022","portfolio_items":"cras mi pede malesuada in imperdiet et commodo vulputate justo in blandit ultrices enim lorem ipsum dolor sit amet consectetuer"},
-{"pitch_message":"in magna bibendum imperdiet nullam orci pede venenatis non sodales sed","proposed_rate_usd":93,"rate_type":"hourly","status":"submitted","submission_date":"10/20/2022","portfolio_items":"dolor morbi vel lectus in quam fringilla rhoncus mauris enim leo rhoncus sed"},
-{"pitch_message":"mattis nibh ligula nec sem duis aliquam convallis nunc proin at","proposed_rate_usd":143,"rate_type":"hourly","status":"submitted","submission_date":"4/9/2022","portfolio_items":"nisl duis ac nibh fusce lacus purus aliquet at feugiat non pretium quis lectus suspendisse potenti in eleifend quam a"},
-{"pitch_message":"justo eu massa donec dapibus duis at velit eu est congue elementum in hac habitasse","proposed_rate_usd":45,"rate_type":"fixed","status":"assigned","submission_date":"11/19/2022","portfolio_items":"ac tellus semper interdum mauris ullamcorper purus sit amet nulla quisque arcu"},
-{"pitch_message":"donec dapibus duis at velit eu est congue elementum in hac habitasse platea dictumst morbi vestibulum velit id pretium iaculis","proposed_rate_usd":77,"rate_type":"fixed","status":"rejected","submission_date":"5/5/2022","portfolio_items":"ac nulla sed vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum"},
-{"pitch_message":"nulla tellus in sagittis dui vel nisl duis ac nibh fusce lacus purus aliquet at feugiat","proposed_rate_usd":148,"rate_type":"fixed","status":"assigned","submission_date":"12/2/2022","portfolio_items":"etiam justo etiam pretium iaculis justo in hac habitasse platea dictumst etiam faucibus cursus urna ut tellus nulla"},
-{"pitch_message":"sit amet eleifend pede libero quis orci nullam molestie nibh in lectus pellentesque at","proposed_rate_usd":125,"rate_type":"fixed","status":"assigned","submission_date":"9/9/2022","portfolio_items":"aliquam non mauris morbi non lectus aliquam sit amet diam in magna bibendum imperdiet"},
-{"pitch_message":"pretium iaculis justo in hac habitasse platea dictumst etiam faucibus cursus urna ut tellus nulla ut erat","proposed_rate_usd":90,"rate_type":"hourly","status":"submitted","submission_date":"6/24/2022","portfolio_items":"curae donec pharetra magna vestibulum aliquet ultrices erat tortor sollicitudin mi"},
-{"pitch_message":"diam cras pellentesque volutpat dui maecenas tristique est et tempus semper est quam pharetra magna ac consequat metus","proposed_rate_usd":91,"rate_type":"fixed","status":"submitted","submission_date":"1/28/2022","portfolio_items":"tellus semper interdum mauris ullamcorper purus sit amet nulla quisque arcu libero rutrum ac lobortis vel dapibus at diam nam"},
-{"pitch_message":"viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum ac tellus semper interdum mauris","proposed_rate_usd":93,"rate_type":"hourly","status":"rejected","submission_date":"3/12/2022","portfolio_items":"vulputate ut ultrices vel augue vestibulum ante ipsum primis in faucibus orci luctus"},
-{"pitch_message":"pede ac diam cras pellentesque volutpat dui maecenas tristique est et tempus semper est quam pharetra magna ac","proposed_rate_usd":136,"rate_type":"fixed","status":"submitted","submission_date":"5/3/2022","portfolio_items":"quam turpis adipiscing lorem vitae mattis nibh ligula nec sem duis aliquam convallis nunc proin"},
-{"pitch_message":"in lectus pellentesque at nulla suspendisse potenti cras in purus eu magna vulputate luctus cum sociis natoque","proposed_rate_usd":99,"rate_type":"hourly","status":"submitted","submission_date":"1/16/2022","portfolio_items":"augue vestibulum rutrum rutrum neque aenean auctor gravida sem praesent id massa id nisl venenatis lacinia"},
-{"pitch_message":"et magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus","proposed_rate_usd":88,"rate_type":"hourly","status":"assigned","submission_date":"8/3/2022","portfolio_items":"venenatis tristique fusce congue diam id ornare imperdiet sapien urna pretium nisl ut volutpat"},
-{"pitch_message":"ultrices posuere cubilia curae nulla dapibus dolor vel est donec odio justo sollicitudin ut suscipit a feugiat","proposed_rate_usd":69,"rate_type":"fixed","status":"submitted","submission_date":"2/27/2022","portfolio_items":"duis faucibus accumsan odio curabitur convallis duis consequat dui nec nisi volutpat eleifend donec ut dolor morbi vel"},
-{"pitch_message":"consectetuer adipiscing elit proin interdum mauris non ligula pellentesque ultrices phasellus id sapien in","proposed_rate_usd":78,"rate_type":"fixed","status":"rejected","submission_date":"2/23/2022","portfolio_items":"amet consectetuer adipiscing elit proin interdum mauris non ligula pellentesque ultrices phasellus id"},
-{"pitch_message":"curabitur in libero ut massa volutpat convallis morbi odio odio elementum eu interdum eu","proposed_rate_usd":74,"rate_type":"fixed","status":"assigned","submission_date":"1/5/2022","portfolio_items":"eget eleifend luctus ultricies eu nibh quisque id justo sit amet sapien dignissim vestibulum"},
-{"pitch_message":"potenti cras in purus eu magna vulputate luctus cum sociis natoque penatibus et magnis dis","proposed_rate_usd":142,"rate_type":"hourly","status":"rejected","submission_date":"4/18/2022","portfolio_items":"congue etiam justo etiam pretium iaculis justo in hac habitasse platea dictumst etiam"},
-{"pitch_message":"maecenas pulvinar lobortis est phasellus sit amet erat nulla tempus vivamus in felis eu","proposed_rate_usd":93,"rate_type":"fixed","status":"assigned","submission_date":"11/25/2022","portfolio_items":"ligula pellentesque ultrices phasellus id sapien in sapien iaculis congue vivamus metus arcu adipiscing molestie"},
-{"pitch_message":"consequat dui nec nisi volutpat eleifend donec ut dolor morbi vel lectus in quam fringilla rhoncus mauris enim leo","proposed_rate_usd":78,"rate_type":"hourly","status":"rejected","submission_date":"2/20/2022","portfolio_items":"posuere cubilia curae duis faucibus accumsan odio curabitur convallis duis consequat dui nec nisi"},
-{"pitch_message":"pede venenatis non sodales sed tincidunt eu felis fusce posuere felis sed","proposed_rate_usd":98,"rate_type":"fixed","status":"submitted","submission_date":"1/8/2022","portfolio_items":"in felis eu sapien cursus vestibulum proin eu mi nulla"},
-{"pitch_message":"consequat varius integer ac leo pellentesque ultrices mattis odio donec vitae nisi","proposed_rate_usd":100,"rate_type":"hourly","status":"submitted","submission_date":"6/6/2022","portfolio_items":"lectus pellentesque eget nunc donec quis orci eget orci vehicula condimentum curabitur"},
-{"pitch_message":"quisque id justo sit amet sapien dignissim vestibulum vestibulum ante","proposed_rate_usd":88,"rate_type":"fixed","status":"rejected","submission_date":"7/21/2022","portfolio_items":"cum sociis natoque penatibus et magnis dis parturient montes nascetur ridiculus mus"},
-{"pitch_message":"magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus","proposed_rate_usd":83,"rate_type":"fixed","status":"submitted","submission_date":"1/6/2022","portfolio_items":"ultrices erat tortor sollicitudin mi sit amet lobortis sapien sapien non mi integer ac neque duis bibendum morbi non quam"},
-{"pitch_message":"id nisl venenatis lacinia aenean sit amet justo morbi ut odio cras","proposed_rate_usd":97,"rate_type":"fixed","status":"rejected","submission_date":"2/4/2022","portfolio_items":"nam nulla integer pede justo lacinia eget tincidunt eget tempus vel pede morbi porttitor lorem id"},
-{"pitch_message":"consequat varius integer ac leo pellentesque ultrices mattis odio donec vitae nisi","proposed_rate_usd":115,"rate_type":"fixed","status":"submitted","submission_date":"4/14/2022","portfolio_items":"tellus in sagittis dui vel nisl duis ac nibh fusce"},
-{"pitch_message":"ligula pellentesque ultrices phasellus id sapien in sapien iaculis congue","proposed_rate_usd":125,"rate_type":"fixed","status":"rejected","submission_date":"2/8/2022","portfolio_items":"ultrices mattis odio donec vitae nisi nam ultrices libero non mattis pulvinar nulla pede"},
-{"pitch_message":"sed vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum ac tellus semper interdum","proposed_rate_usd":107,"rate_type":"hourly","status":"rejected","submission_date":"11/1/2022","portfolio_items":"eros viverra eget congue eget semper rutrum nulla nunc purus phasellus in felis"},
-{"pitch_message":"non velit nec nisi vulputate nonummy maecenas tincidunt lacus at velit vivamus","proposed_rate_usd":37,"rate_type":"fixed","status":"submitted","submission_date":"1/29/2022","portfolio_items":"fusce lacus purus aliquet at feugiat non pretium quis lectus suspendisse potenti in eleifend"},
-{"pitch_message":"in faucibus orci luctus et ultrices posuere cubilia curae duis faucibus accumsan odio curabitur convallis duis consequat dui","proposed_rate_usd":112,"rate_type":"fixed","status":"rejected","submission_date":"4/18/2022","portfolio_items":"ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia"},
-{"pitch_message":"id justo sit amet sapien dignissim vestibulum vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae","proposed_rate_usd":30,"rate_type":"hourly","status":"assigned","submission_date":"6/6/2022","portfolio_items":"consequat varius integer ac leo pellentesque ultrices mattis odio donec vitae nisi nam ultrices libero non mattis pulvinar nulla"},
-{"pitch_message":"risus semper porta volutpat quam pede lobortis ligula sit amet eleifend pede libero quis orci nullam molestie","proposed_rate_usd":35,"rate_type":"fixed","status":"assigned","submission_date":"9/3/2022","portfolio_items":"dui proin leo odio porttitor id consequat in consequat ut nulla sed accumsan felis ut at dolor quis odio"},
-{"pitch_message":"viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum ac tellus semper","proposed_rate_usd":76,"rate_type":"hourly","status":"submitted","submission_date":"4/23/2022","portfolio_items":"in porttitor pede justo eu massa donec dapibus duis at velit eu"},
-{"pitch_message":"semper rutrum nulla nunc purus phasellus in felis donec semper sapien a libero","proposed_rate_usd":59,"rate_type":"hourly","status":"assigned","submission_date":"7/16/2022","portfolio_items":"lacinia aenean sit amet justo morbi ut odio cras mi pede malesuada in imperdiet et commodo vulputate"},
-{"pitch_message":"eu mi nulla ac enim in tempor turpis nec euismod scelerisque quam turpis adipiscing","proposed_rate_usd":51,"rate_type":"fixed","status":"rejected","submission_date":"9/29/2022","portfolio_items":"amet eros suspendisse accumsan tortor quis turpis sed ante vivamus tortor duis mattis egestas metus aenean fermentum donec ut"},
-{"pitch_message":"et magnis dis parturient montes nascetur ridiculus mus etiam vel augue vestibulum rutrum rutrum neque aenean auctor gravida sem","proposed_rate_usd":75,"rate_type":"hourly","status":"submitted","submission_date":"2/5/2022","portfolio_items":"ultrices vel augue vestibulum ante ipsum primis in faucibus orci luctus"},
-{"pitch_message":"congue diam id ornare imperdiet sapien urna pretium nisl ut","proposed_rate_usd":127,"rate_type":"fixed","status":"submitted","submission_date":"7/5/2022","portfolio_items":"justo eu massa donec dapibus duis at velit eu est congue elementum in hac habitasse platea dictumst morbi"},
-{"pitch_message":"ultricies eu nibh quisque id justo sit amet sapien dignissim vestibulum vestibulum ante ipsum primis in faucibus orci luctus et","proposed_rate_usd":38,"rate_type":"hourly","status":"rejected","submission_date":"11/4/2022","portfolio_items":"ultrices erat tortor sollicitudin mi sit amet lobortis sapien sapien non mi integer"},
-{"pitch_message":"mattis odio donec vitae nisi nam ultrices libero non mattis pulvinar nulla pede ullamcorper augue a suscipit nulla elit ac","proposed_rate_usd":42,"rate_type":"hourly","status":"submitted","submission_date":"11/5/2022","portfolio_items":"et magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus et"},
-{"pitch_message":"ut erat curabitur gravida nisi at nibh in hac habitasse platea","proposed_rate_usd":134,"rate_type":"hourly","status":"rejected","submission_date":"2/12/2022","portfolio_items":"interdum mauris non ligula pellentesque ultrices phasellus id sapien in sapien iaculis congue vivamus metus arcu adipiscing molestie hendrerit"},
-{"pitch_message":"interdum in ante vestibulum ante ipsum primis in faucibus orci luctus et ultrices","proposed_rate_usd":51,"rate_type":"hourly","status":"assigned","submission_date":"5/6/2022","portfolio_items":"lectus suspendisse potenti in eleifend quam a odio in hac habitasse platea dictumst maecenas ut massa"},
-{"pitch_message":"est donec odio justo sollicitudin ut suscipit a feugiat et eros vestibulum ac est lacinia nisi venenatis","proposed_rate_usd":47,"rate_type":"fixed","status":"rejected","submission_date":"9/18/2022","portfolio_items":"elit ac nulla sed vel enim sit amet nunc viverra"},
-{"pitch_message":"nullam orci pede venenatis non sodales sed tincidunt eu felis fusce posuere felis sed lacus morbi","proposed_rate_usd":125,"rate_type":"hourly","status":"submitted","submission_date":"11/18/2022","portfolio_items":"vel lectus in quam fringilla rhoncus mauris enim leo rhoncus"},
-{"pitch_message":"sapien cursus vestibulum proin eu mi nulla ac enim in tempor turpis nec euismod scelerisque quam","proposed_rate_usd":139,"rate_type":"fixed","status":"assigned","submission_date":"4/15/2022","portfolio_items":"pharetra magna vestibulum aliquet ultrices erat tortor sollicitudin mi sit amet lobortis sapien sapien non mi"},
-{"pitch_message":"et magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis","proposed_rate_usd":32,"rate_type":"hourly","status":"rejected","submission_date":"3/29/2022","portfolio_items":"mattis odio donec vitae nisi nam ultrices libero non mattis pulvinar"},
-{"pitch_message":"ultrices libero non mattis pulvinar nulla pede ullamcorper augue a suscipit nulla elit ac nulla","proposed_rate_usd":86,"rate_type":"hourly","status":"submitted","submission_date":"5/19/2022","portfolio_items":"eget semper rutrum nulla nunc purus phasellus in felis donec"},
-{"pitch_message":"massa quis augue luctus tincidunt nulla mollis molestie lorem quisque ut erat curabitur gravida","proposed_rate_usd":55,"rate_type":"fixed","status":"assigned","submission_date":"6/23/2022","portfolio_items":"integer tincidunt ante vel ipsum praesent blandit lacinia erat vestibulum sed magna at nunc commodo placerat praesent blandit"},
-{"pitch_message":"erat curabitur gravida nisi at nibh in hac habitasse platea dictumst aliquam augue quam sollicitudin vitae","proposed_rate_usd":107,"rate_type":"hourly","status":"assigned","submission_date":"2/1/2022","portfolio_items":"id consequat in consequat ut nulla sed accumsan felis ut at dolor quis odio consequat varius integer ac leo"},
-{"pitch_message":"pede lobortis ligula sit amet eleifend pede libero quis orci nullam","proposed_rate_usd":50,"rate_type":"fixed","status":"assigned","submission_date":"9/29/2022","portfolio_items":"vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum ac tellus semper interdum mauris"},
-{"pitch_message":"ut odio cras mi pede malesuada in imperdiet et commodo vulputate justo in blandit ultrices enim lorem ipsum","proposed_rate_usd":69,"rate_type":"fixed","status":"submitted","submission_date":"12/25/2022","portfolio_items":"ante vel ipsum praesent blandit lacinia erat vestibulum sed magna at nunc commodo placerat praesent"},
-{"pitch_message":"quis turpis sed ante vivamus tortor duis mattis egestas metus aenean fermentum donec ut mauris eget","proposed_rate_usd":34,"rate_type":"fixed","status":"rejected","submission_date":"10/11/2022","portfolio_items":"at nibh in hac habitasse platea dictumst aliquam augue quam sollicitudin vitae consectetuer eget rutrum at lorem"},
-{"pitch_message":"nulla tempus vivamus in felis eu sapien cursus vestibulum proin eu mi nulla ac","proposed_rate_usd":97,"rate_type":"fixed","status":"submitted","submission_date":"12/6/2022","portfolio_items":"duis at velit eu est congue elementum in hac habitasse platea dictumst morbi vestibulum velit id pretium iaculis diam"},
-{"pitch_message":"eget tincidunt eget tempus vel pede morbi porttitor lorem id ligula suspendisse ornare consequat lectus in est risus auctor","proposed_rate_usd":86,"rate_type":"hourly","status":"rejected","submission_date":"8/9/2022","portfolio_items":"sed vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus"},
-{"pitch_message":"ut massa volutpat convallis morbi odio odio elementum eu interdum eu tincidunt in leo maecenas pulvinar lobortis est phasellus sit","proposed_rate_usd":115,"rate_type":"fixed","status":"assigned","submission_date":"5/17/2022","portfolio_items":"elit proin risus praesent lectus vestibulum quam sapien varius ut blandit"},
-{"pitch_message":"semper rutrum nulla nunc purus phasellus in felis donec semper sapien a libero nam dui proin","proposed_rate_usd":128,"rate_type":"fixed","status":"assigned","submission_date":"4/12/2022","portfolio_items":"fusce congue diam id ornare imperdiet sapien urna pretium nisl ut volutpat"},
-{"pitch_message":"tortor risus dapibus augue vel accumsan tellus nisi eu orci","proposed_rate_usd":55,"rate_type":"hourly","status":"assigned","submission_date":"3/28/2022","portfolio_items":"sem mauris laoreet ut rhoncus aliquet pulvinar sed nisl nunc rhoncus dui vel sem sed sagittis nam congue risus semper"},
-{"pitch_message":"pulvinar nulla pede ullamcorper augue a suscipit nulla elit ac nulla sed vel enim sit amet nunc viverra dapibus nulla","proposed_rate_usd":109,"rate_type":"fixed","status":"rejected","submission_date":"2/25/2022","portfolio_items":"mollis molestie lorem quisque ut erat curabitur gravida nisi at nibh in hac habitasse platea"},
-{"pitch_message":"etiam vel augue vestibulum rutrum rutrum neque aenean auctor gravida sem","proposed_rate_usd":85,"rate_type":"fixed","status":"assigned","submission_date":"4/5/2022","portfolio_items":"ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae nulla dapibus dolor"},
-{"pitch_message":"quam pede lobortis ligula sit amet eleifend pede libero quis orci nullam molestie nibh in lectus pellentesque","proposed_rate_usd":114,"rate_type":"hourly","status":"rejected","submission_date":"1/17/2022","portfolio_items":"in hac habitasse platea dictumst morbi vestibulum velit id pretium iaculis diam erat fermentum justo nec condimentum neque sapien placerat"},
-{"pitch_message":"tincidunt eu felis fusce posuere felis sed lacus morbi sem mauris","proposed_rate_usd":148,"rate_type":"fixed","status":"submitted","submission_date":"12/5/2022","portfolio_items":"vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus"},
-{"pitch_message":"tempor turpis nec euismod scelerisque quam turpis adipiscing lorem vitae mattis nibh","proposed_rate_usd":95,"rate_type":"hourly","status":"rejected","submission_date":"1/18/2022","portfolio_items":"lectus pellentesque eget nunc donec quis orci eget orci vehicula condimentum curabitur in libero ut"},
-{"pitch_message":"posuere cubilia curae mauris viverra diam vitae quam suspendisse potenti","proposed_rate_usd":42,"rate_type":"fixed","status":"assigned","submission_date":"8/10/2022","portfolio_items":"curabitur gravida nisi at nibh in hac habitasse platea dictumst aliquam augue quam sollicitudin vitae"},
-{"pitch_message":"nulla mollis molestie lorem quisque ut erat curabitur gravida nisi at nibh in hac","proposed_rate_usd":88,"rate_type":"hourly","status":"assigned","submission_date":"11/22/2022","portfolio_items":"porttitor id consequat in consequat ut nulla sed accumsan felis ut at dolor quis odio consequat varius"},
-{"pitch_message":"vulputate elementum nullam varius nulla facilisi cras non velit nec nisi","proposed_rate_usd":72,"rate_type":"fixed","status":"rejected","submission_date":"4/25/2022","portfolio_items":"consectetuer eget rutrum at lorem integer tincidunt ante vel ipsum praesent"},
-{"pitch_message":"vel enim sit amet nunc viverra dapibus nulla suscipit ligula","proposed_rate_usd":150,"rate_type":"hourly","status":"assigned","submission_date":"11/3/2022","portfolio_items":"integer pede justo lacinia eget tincidunt eget tempus vel pede morbi porttitor lorem id ligula suspendisse ornare consequat lectus in"},
-{"pitch_message":"vel est donec odio justo sollicitudin ut suscipit a feugiat","proposed_rate_usd":39,"rate_type":"hourly","status":"submitted","submission_date":"4/22/2022","portfolio_items":"luctus et ultrices posuere cubilia curae donec pharetra magna vestibulum"},
-{"pitch_message":"tincidunt eu felis fusce posuere felis sed lacus morbi sem mauris laoreet ut rhoncus aliquet pulvinar","proposed_rate_usd":72,"rate_type":"hourly","status":"assigned","submission_date":"2/11/2022","portfolio_items":"est lacinia nisi venenatis tristique fusce congue diam id ornare imperdiet sapien urna pretium nisl ut volutpat sapien"},
-{"pitch_message":"consequat lectus in est risus auctor sed tristique in tempus sit amet sem fusce","proposed_rate_usd":72,"rate_type":"fixed","status":"rejected","submission_date":"11/24/2022","portfolio_items":"orci vehicula condimentum curabitur in libero ut massa volutpat convallis morbi odio odio elementum eu interdum eu tincidunt in leo"},
-{"pitch_message":"dignissim vestibulum vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae nulla dapibus dolor","proposed_rate_usd":110,"rate_type":"fixed","status":"rejected","submission_date":"2/21/2022","portfolio_items":"luctus tincidunt nulla mollis molestie lorem quisque ut erat curabitur gravida nisi at nibh"},
-{"pitch_message":"mattis pulvinar nulla pede ullamcorper augue a suscipit nulla elit ac nulla sed vel enim sit amet nunc viverra dapibus","proposed_rate_usd":39,"rate_type":"fixed","status":"assigned","submission_date":"9/8/2022","portfolio_items":"cursus urna ut tellus nulla ut erat id mauris vulputate elementum nullam varius"},
-{"pitch_message":"sollicitudin mi sit amet lobortis sapien sapien non mi integer ac neque duis bibendum","proposed_rate_usd":105,"rate_type":"hourly","status":"rejected","submission_date":"2/12/2022","portfolio_items":"sit amet sem fusce consequat nulla nisl nunc nisl duis bibendum"},
-{"pitch_message":"nibh ligula nec sem duis aliquam convallis nunc proin at turpis a pede posuere nonummy integer non velit donec","proposed_rate_usd":124,"rate_type":"hourly","status":"assigned","submission_date":"1/21/2022","portfolio_items":"ultrices mattis odio donec vitae nisi nam ultrices libero non"},
-{"pitch_message":"odio donec vitae nisi nam ultrices libero non mattis pulvinar nulla pede ullamcorper augue a","proposed_rate_usd":71,"rate_type":"fixed","status":"rejected","submission_date":"11/11/2022","portfolio_items":"at velit vivamus vel nulla eget eros elementum pellentesque quisque porta volutpat erat quisque erat eros viverra eget congue"},
-{"pitch_message":"volutpat convallis morbi odio odio elementum eu interdum eu tincidunt in leo maecenas pulvinar lobortis est phasellus sit","proposed_rate_usd":79,"rate_type":"fixed","status":"submitted","submission_date":"8/6/2022","portfolio_items":"nulla integer pede justo lacinia eget tincidunt eget tempus vel pede morbi"},
-{"pitch_message":"non velit donec diam neque vestibulum eget vulputate ut ultrices vel augue vestibulum ante ipsum primis in","proposed_rate_usd":33,"rate_type":"fixed","status":"rejected","submission_date":"2/11/2022","portfolio_items":"neque vestibulum eget vulputate ut ultrices vel augue vestibulum ante ipsum primis in faucibus"},
-{"pitch_message":"porttitor lacus at turpis donec posuere metus vitae ipsum aliquam non mauris morbi non lectus aliquam sit","proposed_rate_usd":128,"rate_type":"fixed","status":"assigned","submission_date":"9/18/2022","portfolio_items":"id consequat in consequat ut nulla sed accumsan felis ut at dolor quis odio consequat varius integer ac leo"},
-{"pitch_message":"mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus et magnis","proposed_rate_usd":76,"rate_type":"fixed","status":"submitted","submission_date":"6/30/2022","portfolio_items":"justo pellentesque viverra pede ac diam cras pellentesque volutpat dui maecenas tristique est et tempus semper est quam pharetra"},
-{"pitch_message":"sociis natoque penatibus et magnis dis parturient montes nascetur ridiculus mus etiam vel augue vestibulum rutrum rutrum neque","proposed_rate_usd":67,"rate_type":"hourly","status":"submitted","submission_date":"5/3/2022","portfolio_items":"sed tristique in tempus sit amet sem fusce consequat nulla nisl nunc nisl"},
-{"pitch_message":"sollicitudin mi sit amet lobortis sapien sapien non mi integer ac neque duis bibendum morbi","proposed_rate_usd":141,"rate_type":"hourly","status":"submitted","submission_date":"10/30/2022","portfolio_items":"praesent lectus vestibulum quam sapien varius ut blandit non interdum in ante vestibulum ante ipsum primis in faucibus"},
-{"pitch_message":"sapien iaculis congue vivamus metus arcu adipiscing molestie hendrerit at vulputate vitae nisl aenean lectus pellentesque","proposed_rate_usd":142,"rate_type":"fixed","status":"submitted","submission_date":"8/24/2022","portfolio_items":"a libero nam dui proin leo odio porttitor id consequat in consequat ut nulla sed"},
-{"pitch_message":"quam pharetra magna ac consequat metus sapien ut nunc vestibulum ante ipsum primis in faucibus orci","proposed_rate_usd":45,"rate_type":"hourly","status":"assigned","submission_date":"3/6/2022","portfolio_items":"purus phasellus in felis donec semper sapien a libero nam dui proin leo odio"},
-{"pitch_message":"aliquet massa id lobortis convallis tortor risus dapibus augue vel accumsan tellus nisi eu orci mauris lacinia sapien","proposed_rate_usd":45,"rate_type":"fixed","status":"assigned","submission_date":"8/21/2022","portfolio_items":"ornare consequat lectus in est risus auctor sed tristique in tempus sit amet sem fusce consequat"},
-{"pitch_message":"tellus in sagittis dui vel nisl duis ac nibh fusce lacus purus","proposed_rate_usd":41,"rate_type":"fixed","status":"submitted","submission_date":"7/29/2022","portfolio_items":"eget massa tempor convallis nulla neque libero convallis eget eleifend luctus ultricies eu nibh quisque id justo"},
-{"pitch_message":"magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus et","proposed_rate_usd":68,"rate_type":"hourly","status":"rejected","submission_date":"6/18/2022","portfolio_items":"nisl nunc rhoncus dui vel sem sed sagittis nam congue risus semper porta volutpat quam pede lobortis ligula"},
-{"pitch_message":"ultrices aliquet maecenas leo odio condimentum id luctus nec molestie sed justo pellentesque viverra pede ac diam cras pellentesque","proposed_rate_usd":31,"rate_type":"hourly","status":"submitted","submission_date":"3/26/2022","portfolio_items":"in imperdiet et commodo vulputate justo in blandit ultrices enim lorem ipsum dolor"},
-{"pitch_message":"et ultrices posuere cubilia curae duis faucibus accumsan odio curabitur convallis duis consequat dui nec nisi volutpat eleifend donec ut","proposed_rate_usd":113,"rate_type":"fixed","status":"submitted","submission_date":"12/25/2022","portfolio_items":"metus vitae ipsum aliquam non mauris morbi non lectus aliquam sit amet"},
-{"pitch_message":"felis sed lacus morbi sem mauris laoreet ut rhoncus aliquet pulvinar sed nisl nunc rhoncus dui vel sem sed sagittis","proposed_rate_usd":31,"rate_type":"fixed","status":"submitted","submission_date":"9/1/2022","portfolio_items":"ipsum praesent blandit lacinia erat vestibulum sed magna at nunc commodo placerat praesent blandit nam nulla integer"},
-{"pitch_message":"aliquet maecenas leo odio condimentum id luctus nec molestie sed justo pellentesque viverra pede ac diam cras","proposed_rate_usd":62,"rate_type":"hourly","status":"submitted","submission_date":"4/18/2022","portfolio_items":"rhoncus mauris enim leo rhoncus sed vestibulum sit amet cursus"},
-{"pitch_message":"magna vulputate luctus cum sociis natoque penatibus et magnis dis parturient montes nascetur ridiculus","proposed_rate_usd":110,"rate_type":"fixed","status":"submitted","submission_date":"7/1/2022","portfolio_items":"cras pellentesque volutpat dui maecenas tristique est et tempus semper est quam pharetra magna ac consequat metus sapien ut nunc"},
-{"pitch_message":"cras non velit nec nisi vulputate nonummy maecenas tincidunt lacus at velit vivamus","proposed_rate_usd":108,"rate_type":"fixed","status":"assigned","submission_date":"5/18/2022","portfolio_items":"suspendisse potenti cras in purus eu magna vulputate luctus cum sociis natoque"},
-{"pitch_message":"sed lacus morbi sem mauris laoreet ut rhoncus aliquet pulvinar sed nisl","proposed_rate_usd":87,"rate_type":"hourly","status":"submitted","submission_date":"2/9/2022","portfolio_items":"in purus eu magna vulputate luctus cum sociis natoque penatibus et magnis dis parturient montes nascetur"},
-{"pitch_message":"quisque erat eros viverra eget congue eget semper rutrum nulla nunc purus","proposed_rate_usd":93,"rate_type":"fixed","status":"assigned","submission_date":"5/23/2022","portfolio_items":"phasellus sit amet erat nulla tempus vivamus in felis eu"},
-{"pitch_message":"non quam nec dui luctus rutrum nulla tellus in sagittis dui","proposed_rate_usd":36,"rate_type":"fixed","status":"rejected","submission_date":"7/5/2022","portfolio_items":"morbi porttitor lorem id ligula suspendisse ornare consequat lectus in est risus auctor sed tristique in tempus sit amet sem"},
-{"pitch_message":"quam fringilla rhoncus mauris enim leo rhoncus sed vestibulum sit amet cursus id turpis integer aliquet massa id","proposed_rate_usd":131,"rate_type":"fixed","status":"assigned","submission_date":"8/31/2022","portfolio_items":"eu nibh quisque id justo sit amet sapien dignissim vestibulum vestibulum"},
-{"pitch_message":"in consequat ut nulla sed accumsan felis ut at dolor quis odio consequat varius integer","proposed_rate_usd":109,"rate_type":"hourly","status":"rejected","submission_date":"11/9/2022","portfolio_items":"sapien iaculis congue vivamus metus arcu adipiscing molestie hendrerit at vulputate vitae nisl aenean lectus pellentesque eget nunc donec quis"},
-{"pitch_message":"scelerisque quam turpis adipiscing lorem vitae mattis nibh ligula nec","proposed_rate_usd":54,"rate_type":"hourly","status":"rejected","submission_date":"12/16/2022","portfolio_items":"vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere"},
-{"pitch_message":"mauris laoreet ut rhoncus aliquet pulvinar sed nisl nunc rhoncus dui vel sem","proposed_rate_usd":99,"rate_type":"hourly","status":"rejected","submission_date":"5/18/2022","portfolio_items":"congue elementum in hac habitasse platea dictumst morbi vestibulum velit id pretium iaculis diam erat fermentum"},
-{"pitch_message":"primis in faucibus orci luctus et ultrices posuere cubilia curae duis faucibus accumsan odio","proposed_rate_usd":59,"rate_type":"hourly","status":"assigned","submission_date":"5/15/2022","portfolio_items":"sollicitudin ut suscipit a feugiat et eros vestibulum ac est"}]
+[
+  {
+    "pitch_message": "imperdiet nullam orci pede venenatis non sodales sed tincidunt eu",
+    "proposed_rate_usd": 119,
+    "rate_type": "hourly",
+    "status": "assigned",
+    "submission_date": "12/5/2022",
+    "portfolio_items": "at nibh in hac habitasse platea dictumst aliquam augue quam sollicitudin vitae consectetuer eget rutrum",
+    "pitch": "imperdiet nullam orci pede venenatis non sodales sed tincidunt eu",
+    "rate": 119,
+    "portfolio": [
+      "at nibh in hac habitasse platea dictumst aliquam augue quam sollicitudin vitae consectetuer eget rutrum"
+    ],
+    "projectSeedId": 1,
+    "talentSeedId": 1,
+    "submittedAt": "2022-12-04T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "ultricies eu nibh quisque id justo sit amet sapien dignissim vestibulum",
+    "proposed_rate_usd": 99,
+    "rate_type": "hourly",
+    "status": "assigned",
+    "submission_date": "3/27/2022",
+    "portfolio_items": "quis orci eget orci vehicula condimentum curabitur in libero ut",
+    "pitch": "ultricies eu nibh quisque id justo sit amet sapien dignissim vestibulum",
+    "rate": 99,
+    "portfolio": [
+      "quis orci eget orci vehicula condimentum curabitur in libero ut"
+    ],
+    "projectSeedId": 2,
+    "talentSeedId": 2,
+    "submittedAt": "2022-03-26T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "et eros vestibulum ac est lacinia nisi venenatis tristique fusce congue diam id ornare imperdiet sapien",
+    "proposed_rate_usd": 32,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "9/11/2022",
+    "portfolio_items": "quisque id justo sit amet sapien dignissim vestibulum vestibulum ante ipsum primis in faucibus orci luctus et ultrices",
+    "pitch": "et eros vestibulum ac est lacinia nisi venenatis tristique fusce congue diam id ornare imperdiet sapien",
+    "rate": 32,
+    "portfolio": [
+      "quisque id justo sit amet sapien dignissim vestibulum vestibulum ante ipsum primis in faucibus orci luctus et ultrices"
+    ],
+    "projectSeedId": 3,
+    "talentSeedId": 3,
+    "submittedAt": "2022-09-10T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "cras mi pede malesuada in imperdiet et commodo vulputate justo in blandit ultrices enim lorem ipsum dolor sit amet consectetuer",
+    "proposed_rate_usd": 79,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "2/19/2022",
+    "portfolio_items": "cras mi pede malesuada in imperdiet et commodo vulputate justo in blandit ultrices enim lorem ipsum dolor sit amet consectetuer",
+    "pitch": "cras mi pede malesuada in imperdiet et commodo vulputate justo in blandit ultrices enim lorem ipsum dolor sit amet consectetuer",
+    "rate": 79,
+    "portfolio": [
+      "cras mi pede malesuada in imperdiet et commodo vulputate justo in blandit ultrices enim lorem ipsum dolor sit amet consectetuer"
+    ],
+    "projectSeedId": 4,
+    "talentSeedId": 4,
+    "submittedAt": "2022-02-18T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "in magna bibendum imperdiet nullam orci pede venenatis non sodales sed",
+    "proposed_rate_usd": 93,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "10/20/2022",
+    "portfolio_items": "dolor morbi vel lectus in quam fringilla rhoncus mauris enim leo rhoncus sed",
+    "pitch": "in magna bibendum imperdiet nullam orci pede venenatis non sodales sed",
+    "rate": 93,
+    "portfolio": [
+      "dolor morbi vel lectus in quam fringilla rhoncus mauris enim leo rhoncus sed"
+    ],
+    "projectSeedId": 5,
+    "talentSeedId": 5,
+    "submittedAt": "2022-10-19T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "mattis nibh ligula nec sem duis aliquam convallis nunc proin at",
+    "proposed_rate_usd": 143,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "4/9/2022",
+    "portfolio_items": "nisl duis ac nibh fusce lacus purus aliquet at feugiat non pretium quis lectus suspendisse potenti in eleifend quam a",
+    "pitch": "mattis nibh ligula nec sem duis aliquam convallis nunc proin at",
+    "rate": 143,
+    "portfolio": [
+      "nisl duis ac nibh fusce lacus purus aliquet at feugiat non pretium quis lectus suspendisse potenti in eleifend quam a"
+    ],
+    "projectSeedId": 6,
+    "talentSeedId": 6,
+    "submittedAt": "2022-04-08T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "justo eu massa donec dapibus duis at velit eu est congue elementum in hac habitasse",
+    "proposed_rate_usd": 45,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "11/19/2022",
+    "portfolio_items": "ac tellus semper interdum mauris ullamcorper purus sit amet nulla quisque arcu",
+    "pitch": "justo eu massa donec dapibus duis at velit eu est congue elementum in hac habitasse",
+    "rate": 45,
+    "portfolio": [
+      "ac tellus semper interdum mauris ullamcorper purus sit amet nulla quisque arcu"
+    ],
+    "projectSeedId": 7,
+    "talentSeedId": 7,
+    "submittedAt": "2022-11-18T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "donec dapibus duis at velit eu est congue elementum in hac habitasse platea dictumst morbi vestibulum velit id pretium iaculis",
+    "proposed_rate_usd": 77,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "5/5/2022",
+    "portfolio_items": "ac nulla sed vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum",
+    "pitch": "donec dapibus duis at velit eu est congue elementum in hac habitasse platea dictumst morbi vestibulum velit id pretium iaculis",
+    "rate": 77,
+    "portfolio": [
+      "ac nulla sed vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum"
+    ],
+    "projectSeedId": 8,
+    "talentSeedId": 8,
+    "submittedAt": "2022-05-04T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "nulla tellus in sagittis dui vel nisl duis ac nibh fusce lacus purus aliquet at feugiat",
+    "proposed_rate_usd": 148,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "12/2/2022",
+    "portfolio_items": "etiam justo etiam pretium iaculis justo in hac habitasse platea dictumst etiam faucibus cursus urna ut tellus nulla",
+    "pitch": "nulla tellus in sagittis dui vel nisl duis ac nibh fusce lacus purus aliquet at feugiat",
+    "rate": 148,
+    "portfolio": [
+      "etiam justo etiam pretium iaculis justo in hac habitasse platea dictumst etiam faucibus cursus urna ut tellus nulla"
+    ],
+    "projectSeedId": 9,
+    "talentSeedId": 9,
+    "submittedAt": "2022-12-01T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "sit amet eleifend pede libero quis orci nullam molestie nibh in lectus pellentesque at",
+    "proposed_rate_usd": 125,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "9/9/2022",
+    "portfolio_items": "aliquam non mauris morbi non lectus aliquam sit amet diam in magna bibendum imperdiet",
+    "pitch": "sit amet eleifend pede libero quis orci nullam molestie nibh in lectus pellentesque at",
+    "rate": 125,
+    "portfolio": [
+      "aliquam non mauris morbi non lectus aliquam sit amet diam in magna bibendum imperdiet"
+    ],
+    "projectSeedId": 10,
+    "talentSeedId": 10,
+    "submittedAt": "2022-09-08T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "pretium iaculis justo in hac habitasse platea dictumst etiam faucibus cursus urna ut tellus nulla ut erat",
+    "proposed_rate_usd": 90,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "6/24/2022",
+    "portfolio_items": "curae donec pharetra magna vestibulum aliquet ultrices erat tortor sollicitudin mi",
+    "pitch": "pretium iaculis justo in hac habitasse platea dictumst etiam faucibus cursus urna ut tellus nulla ut erat",
+    "rate": 90,
+    "portfolio": [
+      "curae donec pharetra magna vestibulum aliquet ultrices erat tortor sollicitudin mi"
+    ],
+    "projectSeedId": 11,
+    "talentSeedId": 11,
+    "submittedAt": "2022-06-23T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "diam cras pellentesque volutpat dui maecenas tristique est et tempus semper est quam pharetra magna ac consequat metus",
+    "proposed_rate_usd": 91,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "1/28/2022",
+    "portfolio_items": "tellus semper interdum mauris ullamcorper purus sit amet nulla quisque arcu libero rutrum ac lobortis vel dapibus at diam nam",
+    "pitch": "diam cras pellentesque volutpat dui maecenas tristique est et tempus semper est quam pharetra magna ac consequat metus",
+    "rate": 91,
+    "portfolio": [
+      "tellus semper interdum mauris ullamcorper purus sit amet nulla quisque arcu libero rutrum ac lobortis vel dapibus at diam nam"
+    ],
+    "projectSeedId": 12,
+    "talentSeedId": 12,
+    "submittedAt": "2022-01-27T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum ac tellus semper interdum mauris",
+    "proposed_rate_usd": 93,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "3/12/2022",
+    "portfolio_items": "vulputate ut ultrices vel augue vestibulum ante ipsum primis in faucibus orci luctus",
+    "pitch": "viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum ac tellus semper interdum mauris",
+    "rate": 93,
+    "portfolio": [
+      "vulputate ut ultrices vel augue vestibulum ante ipsum primis in faucibus orci luctus"
+    ],
+    "projectSeedId": 13,
+    "talentSeedId": 13,
+    "submittedAt": "2022-03-11T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "pede ac diam cras pellentesque volutpat dui maecenas tristique est et tempus semper est quam pharetra magna ac",
+    "proposed_rate_usd": 136,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "5/3/2022",
+    "portfolio_items": "quam turpis adipiscing lorem vitae mattis nibh ligula nec sem duis aliquam convallis nunc proin",
+    "pitch": "pede ac diam cras pellentesque volutpat dui maecenas tristique est et tempus semper est quam pharetra magna ac",
+    "rate": 136,
+    "portfolio": [
+      "quam turpis adipiscing lorem vitae mattis nibh ligula nec sem duis aliquam convallis nunc proin"
+    ],
+    "projectSeedId": 14,
+    "talentSeedId": 14,
+    "submittedAt": "2022-05-02T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "in lectus pellentesque at nulla suspendisse potenti cras in purus eu magna vulputate luctus cum sociis natoque",
+    "proposed_rate_usd": 99,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "1/16/2022",
+    "portfolio_items": "augue vestibulum rutrum rutrum neque aenean auctor gravida sem praesent id massa id nisl venenatis lacinia",
+    "pitch": "in lectus pellentesque at nulla suspendisse potenti cras in purus eu magna vulputate luctus cum sociis natoque",
+    "rate": 99,
+    "portfolio": [
+      "augue vestibulum rutrum rutrum neque aenean auctor gravida sem praesent id massa id nisl venenatis lacinia"
+    ],
+    "projectSeedId": 15,
+    "talentSeedId": 15,
+    "submittedAt": "2022-01-15T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "et magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus",
+    "proposed_rate_usd": 88,
+    "rate_type": "hourly",
+    "status": "assigned",
+    "submission_date": "8/3/2022",
+    "portfolio_items": "venenatis tristique fusce congue diam id ornare imperdiet sapien urna pretium nisl ut volutpat",
+    "pitch": "et magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus",
+    "rate": 88,
+    "portfolio": [
+      "venenatis tristique fusce congue diam id ornare imperdiet sapien urna pretium nisl ut volutpat"
+    ],
+    "projectSeedId": 16,
+    "talentSeedId": 16,
+    "submittedAt": "2022-08-02T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "ultrices posuere cubilia curae nulla dapibus dolor vel est donec odio justo sollicitudin ut suscipit a feugiat",
+    "proposed_rate_usd": 69,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "2/27/2022",
+    "portfolio_items": "duis faucibus accumsan odio curabitur convallis duis consequat dui nec nisi volutpat eleifend donec ut dolor morbi vel",
+    "pitch": "ultrices posuere cubilia curae nulla dapibus dolor vel est donec odio justo sollicitudin ut suscipit a feugiat",
+    "rate": 69,
+    "portfolio": [
+      "duis faucibus accumsan odio curabitur convallis duis consequat dui nec nisi volutpat eleifend donec ut dolor morbi vel"
+    ],
+    "projectSeedId": 17,
+    "talentSeedId": 17,
+    "submittedAt": "2022-02-26T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "consectetuer adipiscing elit proin interdum mauris non ligula pellentesque ultrices phasellus id sapien in",
+    "proposed_rate_usd": 78,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "2/23/2022",
+    "portfolio_items": "amet consectetuer adipiscing elit proin interdum mauris non ligula pellentesque ultrices phasellus id",
+    "pitch": "consectetuer adipiscing elit proin interdum mauris non ligula pellentesque ultrices phasellus id sapien in",
+    "rate": 78,
+    "portfolio": [
+      "amet consectetuer adipiscing elit proin interdum mauris non ligula pellentesque ultrices phasellus id"
+    ],
+    "projectSeedId": 18,
+    "talentSeedId": 18,
+    "submittedAt": "2022-02-22T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "curabitur in libero ut massa volutpat convallis morbi odio odio elementum eu interdum eu",
+    "proposed_rate_usd": 74,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "1/5/2022",
+    "portfolio_items": "eget eleifend luctus ultricies eu nibh quisque id justo sit amet sapien dignissim vestibulum",
+    "pitch": "curabitur in libero ut massa volutpat convallis morbi odio odio elementum eu interdum eu",
+    "rate": 74,
+    "portfolio": [
+      "eget eleifend luctus ultricies eu nibh quisque id justo sit amet sapien dignissim vestibulum"
+    ],
+    "projectSeedId": 19,
+    "talentSeedId": 19,
+    "submittedAt": "2022-01-04T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "potenti cras in purus eu magna vulputate luctus cum sociis natoque penatibus et magnis dis",
+    "proposed_rate_usd": 142,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "4/18/2022",
+    "portfolio_items": "congue etiam justo etiam pretium iaculis justo in hac habitasse platea dictumst etiam",
+    "pitch": "potenti cras in purus eu magna vulputate luctus cum sociis natoque penatibus et magnis dis",
+    "rate": 142,
+    "portfolio": [
+      "congue etiam justo etiam pretium iaculis justo in hac habitasse platea dictumst etiam"
+    ],
+    "projectSeedId": 20,
+    "talentSeedId": 20,
+    "submittedAt": "2022-04-17T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "maecenas pulvinar lobortis est phasellus sit amet erat nulla tempus vivamus in felis eu",
+    "proposed_rate_usd": 93,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "11/25/2022",
+    "portfolio_items": "ligula pellentesque ultrices phasellus id sapien in sapien iaculis congue vivamus metus arcu adipiscing molestie",
+    "pitch": "maecenas pulvinar lobortis est phasellus sit amet erat nulla tempus vivamus in felis eu",
+    "rate": 93,
+    "portfolio": [
+      "ligula pellentesque ultrices phasellus id sapien in sapien iaculis congue vivamus metus arcu adipiscing molestie"
+    ],
+    "projectSeedId": 21,
+    "talentSeedId": 21,
+    "submittedAt": "2022-11-24T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "consequat dui nec nisi volutpat eleifend donec ut dolor morbi vel lectus in quam fringilla rhoncus mauris enim leo",
+    "proposed_rate_usd": 78,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "2/20/2022",
+    "portfolio_items": "posuere cubilia curae duis faucibus accumsan odio curabitur convallis duis consequat dui nec nisi",
+    "pitch": "consequat dui nec nisi volutpat eleifend donec ut dolor morbi vel lectus in quam fringilla rhoncus mauris enim leo",
+    "rate": 78,
+    "portfolio": [
+      "posuere cubilia curae duis faucibus accumsan odio curabitur convallis duis consequat dui nec nisi"
+    ],
+    "projectSeedId": 22,
+    "talentSeedId": 22,
+    "submittedAt": "2022-02-19T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "pede venenatis non sodales sed tincidunt eu felis fusce posuere felis sed",
+    "proposed_rate_usd": 98,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "1/8/2022",
+    "portfolio_items": "in felis eu sapien cursus vestibulum proin eu mi nulla",
+    "pitch": "pede venenatis non sodales sed tincidunt eu felis fusce posuere felis sed",
+    "rate": 98,
+    "portfolio": [
+      "in felis eu sapien cursus vestibulum proin eu mi nulla"
+    ],
+    "projectSeedId": 23,
+    "talentSeedId": 23,
+    "submittedAt": "2022-01-07T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "consequat varius integer ac leo pellentesque ultrices mattis odio donec vitae nisi",
+    "proposed_rate_usd": 100,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "6/6/2022",
+    "portfolio_items": "lectus pellentesque eget nunc donec quis orci eget orci vehicula condimentum curabitur",
+    "pitch": "consequat varius integer ac leo pellentesque ultrices mattis odio donec vitae nisi",
+    "rate": 100,
+    "portfolio": [
+      "lectus pellentesque eget nunc donec quis orci eget orci vehicula condimentum curabitur"
+    ],
+    "projectSeedId": 24,
+    "talentSeedId": 24,
+    "submittedAt": "2022-06-05T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "quisque id justo sit amet sapien dignissim vestibulum vestibulum ante",
+    "proposed_rate_usd": 88,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "7/21/2022",
+    "portfolio_items": "cum sociis natoque penatibus et magnis dis parturient montes nascetur ridiculus mus",
+    "pitch": "quisque id justo sit amet sapien dignissim vestibulum vestibulum ante",
+    "rate": 88,
+    "portfolio": [
+      "cum sociis natoque penatibus et magnis dis parturient montes nascetur ridiculus mus"
+    ],
+    "projectSeedId": 25,
+    "talentSeedId": 25,
+    "submittedAt": "2022-07-20T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus",
+    "proposed_rate_usd": 83,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "1/6/2022",
+    "portfolio_items": "ultrices erat tortor sollicitudin mi sit amet lobortis sapien sapien non mi integer ac neque duis bibendum morbi non quam",
+    "pitch": "magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus",
+    "rate": 83,
+    "portfolio": [
+      "ultrices erat tortor sollicitudin mi sit amet lobortis sapien sapien non mi integer ac neque duis bibendum morbi non quam"
+    ],
+    "projectSeedId": 26,
+    "talentSeedId": 26,
+    "submittedAt": "2022-01-05T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "id nisl venenatis lacinia aenean sit amet justo morbi ut odio cras",
+    "proposed_rate_usd": 97,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "2/4/2022",
+    "portfolio_items": "nam nulla integer pede justo lacinia eget tincidunt eget tempus vel pede morbi porttitor lorem id",
+    "pitch": "id nisl venenatis lacinia aenean sit amet justo morbi ut odio cras",
+    "rate": 97,
+    "portfolio": [
+      "nam nulla integer pede justo lacinia eget tincidunt eget tempus vel pede morbi porttitor lorem id"
+    ],
+    "projectSeedId": 27,
+    "talentSeedId": 27,
+    "submittedAt": "2022-02-03T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "consequat varius integer ac leo pellentesque ultrices mattis odio donec vitae nisi",
+    "proposed_rate_usd": 115,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "4/14/2022",
+    "portfolio_items": "tellus in sagittis dui vel nisl duis ac nibh fusce",
+    "pitch": "consequat varius integer ac leo pellentesque ultrices mattis odio donec vitae nisi",
+    "rate": 115,
+    "portfolio": [
+      "tellus in sagittis dui vel nisl duis ac nibh fusce"
+    ],
+    "projectSeedId": 28,
+    "talentSeedId": 28,
+    "submittedAt": "2022-04-13T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "ligula pellentesque ultrices phasellus id sapien in sapien iaculis congue",
+    "proposed_rate_usd": 125,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "2/8/2022",
+    "portfolio_items": "ultrices mattis odio donec vitae nisi nam ultrices libero non mattis pulvinar nulla pede",
+    "pitch": "ligula pellentesque ultrices phasellus id sapien in sapien iaculis congue",
+    "rate": 125,
+    "portfolio": [
+      "ultrices mattis odio donec vitae nisi nam ultrices libero non mattis pulvinar nulla pede"
+    ],
+    "projectSeedId": 29,
+    "talentSeedId": 29,
+    "submittedAt": "2022-02-07T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "sed vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum ac tellus semper interdum",
+    "proposed_rate_usd": 107,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "11/1/2022",
+    "portfolio_items": "eros viverra eget congue eget semper rutrum nulla nunc purus phasellus in felis",
+    "pitch": "sed vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum ac tellus semper interdum",
+    "rate": 107,
+    "portfolio": [
+      "eros viverra eget congue eget semper rutrum nulla nunc purus phasellus in felis"
+    ],
+    "projectSeedId": 30,
+    "talentSeedId": 30,
+    "submittedAt": "2022-10-31T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "non velit nec nisi vulputate nonummy maecenas tincidunt lacus at velit vivamus",
+    "proposed_rate_usd": 37,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "1/29/2022",
+    "portfolio_items": "fusce lacus purus aliquet at feugiat non pretium quis lectus suspendisse potenti in eleifend",
+    "pitch": "non velit nec nisi vulputate nonummy maecenas tincidunt lacus at velit vivamus",
+    "rate": 37,
+    "portfolio": [
+      "fusce lacus purus aliquet at feugiat non pretium quis lectus suspendisse potenti in eleifend"
+    ],
+    "projectSeedId": 31,
+    "talentSeedId": 31,
+    "submittedAt": "2022-01-28T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "in faucibus orci luctus et ultrices posuere cubilia curae duis faucibus accumsan odio curabitur convallis duis consequat dui",
+    "proposed_rate_usd": 112,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "4/18/2022",
+    "portfolio_items": "ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia",
+    "pitch": "in faucibus orci luctus et ultrices posuere cubilia curae duis faucibus accumsan odio curabitur convallis duis consequat dui",
+    "rate": 112,
+    "portfolio": [
+      "ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia"
+    ],
+    "projectSeedId": 32,
+    "talentSeedId": 32,
+    "submittedAt": "2022-04-17T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "id justo sit amet sapien dignissim vestibulum vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae",
+    "proposed_rate_usd": 30,
+    "rate_type": "hourly",
+    "status": "assigned",
+    "submission_date": "6/6/2022",
+    "portfolio_items": "consequat varius integer ac leo pellentesque ultrices mattis odio donec vitae nisi nam ultrices libero non mattis pulvinar nulla",
+    "pitch": "id justo sit amet sapien dignissim vestibulum vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae",
+    "rate": 30,
+    "portfolio": [
+      "consequat varius integer ac leo pellentesque ultrices mattis odio donec vitae nisi nam ultrices libero non mattis pulvinar nulla"
+    ],
+    "projectSeedId": 33,
+    "talentSeedId": 33,
+    "submittedAt": "2022-06-05T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "risus semper porta volutpat quam pede lobortis ligula sit amet eleifend pede libero quis orci nullam molestie",
+    "proposed_rate_usd": 35,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "9/3/2022",
+    "portfolio_items": "dui proin leo odio porttitor id consequat in consequat ut nulla sed accumsan felis ut at dolor quis odio",
+    "pitch": "risus semper porta volutpat quam pede lobortis ligula sit amet eleifend pede libero quis orci nullam molestie",
+    "rate": 35,
+    "portfolio": [
+      "dui proin leo odio porttitor id consequat in consequat ut nulla sed accumsan felis ut at dolor quis odio"
+    ],
+    "projectSeedId": 34,
+    "talentSeedId": 34,
+    "submittedAt": "2022-09-02T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum ac tellus semper",
+    "proposed_rate_usd": 76,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "4/23/2022",
+    "portfolio_items": "in porttitor pede justo eu massa donec dapibus duis at velit eu",
+    "pitch": "viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum ac tellus semper",
+    "rate": 76,
+    "portfolio": [
+      "in porttitor pede justo eu massa donec dapibus duis at velit eu"
+    ],
+    "projectSeedId": 35,
+    "talentSeedId": 35,
+    "submittedAt": "2022-04-22T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "semper rutrum nulla nunc purus phasellus in felis donec semper sapien a libero",
+    "proposed_rate_usd": 59,
+    "rate_type": "hourly",
+    "status": "assigned",
+    "submission_date": "7/16/2022",
+    "portfolio_items": "lacinia aenean sit amet justo morbi ut odio cras mi pede malesuada in imperdiet et commodo vulputate",
+    "pitch": "semper rutrum nulla nunc purus phasellus in felis donec semper sapien a libero",
+    "rate": 59,
+    "portfolio": [
+      "lacinia aenean sit amet justo morbi ut odio cras mi pede malesuada in imperdiet et commodo vulputate"
+    ],
+    "projectSeedId": 36,
+    "talentSeedId": 36,
+    "submittedAt": "2022-07-15T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "eu mi nulla ac enim in tempor turpis nec euismod scelerisque quam turpis adipiscing",
+    "proposed_rate_usd": 51,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "9/29/2022",
+    "portfolio_items": "amet eros suspendisse accumsan tortor quis turpis sed ante vivamus tortor duis mattis egestas metus aenean fermentum donec ut",
+    "pitch": "eu mi nulla ac enim in tempor turpis nec euismod scelerisque quam turpis adipiscing",
+    "rate": 51,
+    "portfolio": [
+      "amet eros suspendisse accumsan tortor quis turpis sed ante vivamus tortor duis mattis egestas metus aenean fermentum donec ut"
+    ],
+    "projectSeedId": 37,
+    "talentSeedId": 37,
+    "submittedAt": "2022-09-28T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "et magnis dis parturient montes nascetur ridiculus mus etiam vel augue vestibulum rutrum rutrum neque aenean auctor gravida sem",
+    "proposed_rate_usd": 75,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "2/5/2022",
+    "portfolio_items": "ultrices vel augue vestibulum ante ipsum primis in faucibus orci luctus",
+    "pitch": "et magnis dis parturient montes nascetur ridiculus mus etiam vel augue vestibulum rutrum rutrum neque aenean auctor gravida sem",
+    "rate": 75,
+    "portfolio": [
+      "ultrices vel augue vestibulum ante ipsum primis in faucibus orci luctus"
+    ],
+    "projectSeedId": 38,
+    "talentSeedId": 38,
+    "submittedAt": "2022-02-04T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "congue diam id ornare imperdiet sapien urna pretium nisl ut",
+    "proposed_rate_usd": 127,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "7/5/2022",
+    "portfolio_items": "justo eu massa donec dapibus duis at velit eu est congue elementum in hac habitasse platea dictumst morbi",
+    "pitch": "congue diam id ornare imperdiet sapien urna pretium nisl ut",
+    "rate": 127,
+    "portfolio": [
+      "justo eu massa donec dapibus duis at velit eu est congue elementum in hac habitasse platea dictumst morbi"
+    ],
+    "projectSeedId": 39,
+    "talentSeedId": 39,
+    "submittedAt": "2022-07-04T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "ultricies eu nibh quisque id justo sit amet sapien dignissim vestibulum vestibulum ante ipsum primis in faucibus orci luctus et",
+    "proposed_rate_usd": 38,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "11/4/2022",
+    "portfolio_items": "ultrices erat tortor sollicitudin mi sit amet lobortis sapien sapien non mi integer",
+    "pitch": "ultricies eu nibh quisque id justo sit amet sapien dignissim vestibulum vestibulum ante ipsum primis in faucibus orci luctus et",
+    "rate": 38,
+    "portfolio": [
+      "ultrices erat tortor sollicitudin mi sit amet lobortis sapien sapien non mi integer"
+    ],
+    "projectSeedId": 40,
+    "talentSeedId": 40,
+    "submittedAt": "2022-11-03T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "mattis odio donec vitae nisi nam ultrices libero non mattis pulvinar nulla pede ullamcorper augue a suscipit nulla elit ac",
+    "proposed_rate_usd": 42,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "11/5/2022",
+    "portfolio_items": "et magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus et",
+    "pitch": "mattis odio donec vitae nisi nam ultrices libero non mattis pulvinar nulla pede ullamcorper augue a suscipit nulla elit ac",
+    "rate": 42,
+    "portfolio": [
+      "et magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus et"
+    ],
+    "projectSeedId": 41,
+    "talentSeedId": 41,
+    "submittedAt": "2022-11-04T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "ut erat curabitur gravida nisi at nibh in hac habitasse platea",
+    "proposed_rate_usd": 134,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "2/12/2022",
+    "portfolio_items": "interdum mauris non ligula pellentesque ultrices phasellus id sapien in sapien iaculis congue vivamus metus arcu adipiscing molestie hendrerit",
+    "pitch": "ut erat curabitur gravida nisi at nibh in hac habitasse platea",
+    "rate": 134,
+    "portfolio": [
+      "interdum mauris non ligula pellentesque ultrices phasellus id sapien in sapien iaculis congue vivamus metus arcu adipiscing molestie hendrerit"
+    ],
+    "projectSeedId": 42,
+    "talentSeedId": 42,
+    "submittedAt": "2022-02-11T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "interdum in ante vestibulum ante ipsum primis in faucibus orci luctus et ultrices",
+    "proposed_rate_usd": 51,
+    "rate_type": "hourly",
+    "status": "assigned",
+    "submission_date": "5/6/2022",
+    "portfolio_items": "lectus suspendisse potenti in eleifend quam a odio in hac habitasse platea dictumst maecenas ut massa",
+    "pitch": "interdum in ante vestibulum ante ipsum primis in faucibus orci luctus et ultrices",
+    "rate": 51,
+    "portfolio": [
+      "lectus suspendisse potenti in eleifend quam a odio in hac habitasse platea dictumst maecenas ut massa"
+    ],
+    "projectSeedId": 43,
+    "talentSeedId": 43,
+    "submittedAt": "2022-05-05T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "est donec odio justo sollicitudin ut suscipit a feugiat et eros vestibulum ac est lacinia nisi venenatis",
+    "proposed_rate_usd": 47,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "9/18/2022",
+    "portfolio_items": "elit ac nulla sed vel enim sit amet nunc viverra",
+    "pitch": "est donec odio justo sollicitudin ut suscipit a feugiat et eros vestibulum ac est lacinia nisi venenatis",
+    "rate": 47,
+    "portfolio": [
+      "elit ac nulla sed vel enim sit amet nunc viverra"
+    ],
+    "projectSeedId": 44,
+    "talentSeedId": 44,
+    "submittedAt": "2022-09-17T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "nullam orci pede venenatis non sodales sed tincidunt eu felis fusce posuere felis sed lacus morbi",
+    "proposed_rate_usd": 125,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "11/18/2022",
+    "portfolio_items": "vel lectus in quam fringilla rhoncus mauris enim leo rhoncus",
+    "pitch": "nullam orci pede venenatis non sodales sed tincidunt eu felis fusce posuere felis sed lacus morbi",
+    "rate": 125,
+    "portfolio": [
+      "vel lectus in quam fringilla rhoncus mauris enim leo rhoncus"
+    ],
+    "projectSeedId": 45,
+    "talentSeedId": 45,
+    "submittedAt": "2022-11-17T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "sapien cursus vestibulum proin eu mi nulla ac enim in tempor turpis nec euismod scelerisque quam",
+    "proposed_rate_usd": 139,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "4/15/2022",
+    "portfolio_items": "pharetra magna vestibulum aliquet ultrices erat tortor sollicitudin mi sit amet lobortis sapien sapien non mi",
+    "pitch": "sapien cursus vestibulum proin eu mi nulla ac enim in tempor turpis nec euismod scelerisque quam",
+    "rate": 139,
+    "portfolio": [
+      "pharetra magna vestibulum aliquet ultrices erat tortor sollicitudin mi sit amet lobortis sapien sapien non mi"
+    ],
+    "projectSeedId": 46,
+    "talentSeedId": 46,
+    "submittedAt": "2022-04-14T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "et magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis",
+    "proposed_rate_usd": 32,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "3/29/2022",
+    "portfolio_items": "mattis odio donec vitae nisi nam ultrices libero non mattis pulvinar",
+    "pitch": "et magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis",
+    "rate": 32,
+    "portfolio": [
+      "mattis odio donec vitae nisi nam ultrices libero non mattis pulvinar"
+    ],
+    "projectSeedId": 47,
+    "talentSeedId": 47,
+    "submittedAt": "2022-03-28T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "ultrices libero non mattis pulvinar nulla pede ullamcorper augue a suscipit nulla elit ac nulla",
+    "proposed_rate_usd": 86,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "5/19/2022",
+    "portfolio_items": "eget semper rutrum nulla nunc purus phasellus in felis donec",
+    "pitch": "ultrices libero non mattis pulvinar nulla pede ullamcorper augue a suscipit nulla elit ac nulla",
+    "rate": 86,
+    "portfolio": [
+      "eget semper rutrum nulla nunc purus phasellus in felis donec"
+    ],
+    "projectSeedId": 48,
+    "talentSeedId": 48,
+    "submittedAt": "2022-05-18T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "massa quis augue luctus tincidunt nulla mollis molestie lorem quisque ut erat curabitur gravida",
+    "proposed_rate_usd": 55,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "6/23/2022",
+    "portfolio_items": "integer tincidunt ante vel ipsum praesent blandit lacinia erat vestibulum sed magna at nunc commodo placerat praesent blandit",
+    "pitch": "massa quis augue luctus tincidunt nulla mollis molestie lorem quisque ut erat curabitur gravida",
+    "rate": 55,
+    "portfolio": [
+      "integer tincidunt ante vel ipsum praesent blandit lacinia erat vestibulum sed magna at nunc commodo placerat praesent blandit"
+    ],
+    "projectSeedId": 49,
+    "talentSeedId": 49,
+    "submittedAt": "2022-06-22T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "erat curabitur gravida nisi at nibh in hac habitasse platea dictumst aliquam augue quam sollicitudin vitae",
+    "proposed_rate_usd": 107,
+    "rate_type": "hourly",
+    "status": "assigned",
+    "submission_date": "2/1/2022",
+    "portfolio_items": "id consequat in consequat ut nulla sed accumsan felis ut at dolor quis odio consequat varius integer ac leo",
+    "pitch": "erat curabitur gravida nisi at nibh in hac habitasse platea dictumst aliquam augue quam sollicitudin vitae",
+    "rate": 107,
+    "portfolio": [
+      "id consequat in consequat ut nulla sed accumsan felis ut at dolor quis odio consequat varius integer ac leo"
+    ],
+    "projectSeedId": 50,
+    "talentSeedId": 50,
+    "submittedAt": "2022-01-31T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "pede lobortis ligula sit amet eleifend pede libero quis orci nullam",
+    "proposed_rate_usd": 50,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "9/29/2022",
+    "portfolio_items": "vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum ac tellus semper interdum mauris",
+    "pitch": "pede lobortis ligula sit amet eleifend pede libero quis orci nullam",
+    "rate": 50,
+    "portfolio": [
+      "vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus curabitur at ipsum ac tellus semper interdum mauris"
+    ],
+    "projectSeedId": 51,
+    "talentSeedId": 51,
+    "submittedAt": "2022-09-28T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "ut odio cras mi pede malesuada in imperdiet et commodo vulputate justo in blandit ultrices enim lorem ipsum",
+    "proposed_rate_usd": 69,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "12/25/2022",
+    "portfolio_items": "ante vel ipsum praesent blandit lacinia erat vestibulum sed magna at nunc commodo placerat praesent",
+    "pitch": "ut odio cras mi pede malesuada in imperdiet et commodo vulputate justo in blandit ultrices enim lorem ipsum",
+    "rate": 69,
+    "portfolio": [
+      "ante vel ipsum praesent blandit lacinia erat vestibulum sed magna at nunc commodo placerat praesent"
+    ],
+    "projectSeedId": 52,
+    "talentSeedId": 52,
+    "submittedAt": "2022-12-24T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "quis turpis sed ante vivamus tortor duis mattis egestas metus aenean fermentum donec ut mauris eget",
+    "proposed_rate_usd": 34,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "10/11/2022",
+    "portfolio_items": "at nibh in hac habitasse platea dictumst aliquam augue quam sollicitudin vitae consectetuer eget rutrum at lorem",
+    "pitch": "quis turpis sed ante vivamus tortor duis mattis egestas metus aenean fermentum donec ut mauris eget",
+    "rate": 34,
+    "portfolio": [
+      "at nibh in hac habitasse platea dictumst aliquam augue quam sollicitudin vitae consectetuer eget rutrum at lorem"
+    ],
+    "projectSeedId": 53,
+    "talentSeedId": 53,
+    "submittedAt": "2022-10-10T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "nulla tempus vivamus in felis eu sapien cursus vestibulum proin eu mi nulla ac",
+    "proposed_rate_usd": 97,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "12/6/2022",
+    "portfolio_items": "duis at velit eu est congue elementum in hac habitasse platea dictumst morbi vestibulum velit id pretium iaculis diam",
+    "pitch": "nulla tempus vivamus in felis eu sapien cursus vestibulum proin eu mi nulla ac",
+    "rate": 97,
+    "portfolio": [
+      "duis at velit eu est congue elementum in hac habitasse platea dictumst morbi vestibulum velit id pretium iaculis diam"
+    ],
+    "projectSeedId": 54,
+    "talentSeedId": 54,
+    "submittedAt": "2022-12-05T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "eget tincidunt eget tempus vel pede morbi porttitor lorem id ligula suspendisse ornare consequat lectus in est risus auctor",
+    "proposed_rate_usd": 86,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "8/9/2022",
+    "portfolio_items": "sed vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus",
+    "pitch": "eget tincidunt eget tempus vel pede morbi porttitor lorem id ligula suspendisse ornare consequat lectus in est risus auctor",
+    "rate": 86,
+    "portfolio": [
+      "sed vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus"
+    ],
+    "projectSeedId": 55,
+    "talentSeedId": 55,
+    "submittedAt": "2022-08-08T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "ut massa volutpat convallis morbi odio odio elementum eu interdum eu tincidunt in leo maecenas pulvinar lobortis est phasellus sit",
+    "proposed_rate_usd": 115,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "5/17/2022",
+    "portfolio_items": "elit proin risus praesent lectus vestibulum quam sapien varius ut blandit",
+    "pitch": "ut massa volutpat convallis morbi odio odio elementum eu interdum eu tincidunt in leo maecenas pulvinar lobortis est phasellus sit",
+    "rate": 115,
+    "portfolio": [
+      "elit proin risus praesent lectus vestibulum quam sapien varius ut blandit"
+    ],
+    "projectSeedId": 56,
+    "talentSeedId": 56,
+    "submittedAt": "2022-05-16T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "semper rutrum nulla nunc purus phasellus in felis donec semper sapien a libero nam dui proin",
+    "proposed_rate_usd": 128,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "4/12/2022",
+    "portfolio_items": "fusce congue diam id ornare imperdiet sapien urna pretium nisl ut volutpat",
+    "pitch": "semper rutrum nulla nunc purus phasellus in felis donec semper sapien a libero nam dui proin",
+    "rate": 128,
+    "portfolio": [
+      "fusce congue diam id ornare imperdiet sapien urna pretium nisl ut volutpat"
+    ],
+    "projectSeedId": 57,
+    "talentSeedId": 57,
+    "submittedAt": "2022-04-11T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "tortor risus dapibus augue vel accumsan tellus nisi eu orci",
+    "proposed_rate_usd": 55,
+    "rate_type": "hourly",
+    "status": "assigned",
+    "submission_date": "3/28/2022",
+    "portfolio_items": "sem mauris laoreet ut rhoncus aliquet pulvinar sed nisl nunc rhoncus dui vel sem sed sagittis nam congue risus semper",
+    "pitch": "tortor risus dapibus augue vel accumsan tellus nisi eu orci",
+    "rate": 55,
+    "portfolio": [
+      "sem mauris laoreet ut rhoncus aliquet pulvinar sed nisl nunc rhoncus dui vel sem sed sagittis nam congue risus semper"
+    ],
+    "projectSeedId": 58,
+    "talentSeedId": 58,
+    "submittedAt": "2022-03-27T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "pulvinar nulla pede ullamcorper augue a suscipit nulla elit ac nulla sed vel enim sit amet nunc viverra dapibus nulla",
+    "proposed_rate_usd": 109,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "2/25/2022",
+    "portfolio_items": "mollis molestie lorem quisque ut erat curabitur gravida nisi at nibh in hac habitasse platea",
+    "pitch": "pulvinar nulla pede ullamcorper augue a suscipit nulla elit ac nulla sed vel enim sit amet nunc viverra dapibus nulla",
+    "rate": 109,
+    "portfolio": [
+      "mollis molestie lorem quisque ut erat curabitur gravida nisi at nibh in hac habitasse platea"
+    ],
+    "projectSeedId": 59,
+    "talentSeedId": 59,
+    "submittedAt": "2022-02-24T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "etiam vel augue vestibulum rutrum rutrum neque aenean auctor gravida sem",
+    "proposed_rate_usd": 85,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "4/5/2022",
+    "portfolio_items": "ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae nulla dapibus dolor",
+    "pitch": "etiam vel augue vestibulum rutrum rutrum neque aenean auctor gravida sem",
+    "rate": 85,
+    "portfolio": [
+      "ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae nulla dapibus dolor"
+    ],
+    "projectSeedId": 60,
+    "talentSeedId": 60,
+    "submittedAt": "2022-04-04T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "quam pede lobortis ligula sit amet eleifend pede libero quis orci nullam molestie nibh in lectus pellentesque",
+    "proposed_rate_usd": 114,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "1/17/2022",
+    "portfolio_items": "in hac habitasse platea dictumst morbi vestibulum velit id pretium iaculis diam erat fermentum justo nec condimentum neque sapien placerat",
+    "pitch": "quam pede lobortis ligula sit amet eleifend pede libero quis orci nullam molestie nibh in lectus pellentesque",
+    "rate": 114,
+    "portfolio": [
+      "in hac habitasse platea dictumst morbi vestibulum velit id pretium iaculis diam erat fermentum justo nec condimentum neque sapien placerat"
+    ],
+    "projectSeedId": 61,
+    "talentSeedId": 1,
+    "submittedAt": "2022-01-16T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "tincidunt eu felis fusce posuere felis sed lacus morbi sem mauris",
+    "proposed_rate_usd": 148,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "12/5/2022",
+    "portfolio_items": "vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus",
+    "pitch": "tincidunt eu felis fusce posuere felis sed lacus morbi sem mauris",
+    "rate": 148,
+    "portfolio": [
+      "vel enim sit amet nunc viverra dapibus nulla suscipit ligula in lacus"
+    ],
+    "projectSeedId": 62,
+    "talentSeedId": 2,
+    "submittedAt": "2022-12-04T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "tempor turpis nec euismod scelerisque quam turpis adipiscing lorem vitae mattis nibh",
+    "proposed_rate_usd": 95,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "1/18/2022",
+    "portfolio_items": "lectus pellentesque eget nunc donec quis orci eget orci vehicula condimentum curabitur in libero ut",
+    "pitch": "tempor turpis nec euismod scelerisque quam turpis adipiscing lorem vitae mattis nibh",
+    "rate": 95,
+    "portfolio": [
+      "lectus pellentesque eget nunc donec quis orci eget orci vehicula condimentum curabitur in libero ut"
+    ],
+    "projectSeedId": 63,
+    "talentSeedId": 3,
+    "submittedAt": "2022-01-17T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "posuere cubilia curae mauris viverra diam vitae quam suspendisse potenti",
+    "proposed_rate_usd": 42,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "8/10/2022",
+    "portfolio_items": "curabitur gravida nisi at nibh in hac habitasse platea dictumst aliquam augue quam sollicitudin vitae",
+    "pitch": "posuere cubilia curae mauris viverra diam vitae quam suspendisse potenti",
+    "rate": 42,
+    "portfolio": [
+      "curabitur gravida nisi at nibh in hac habitasse platea dictumst aliquam augue quam sollicitudin vitae"
+    ],
+    "projectSeedId": 64,
+    "talentSeedId": 4,
+    "submittedAt": "2022-08-09T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "nulla mollis molestie lorem quisque ut erat curabitur gravida nisi at nibh in hac",
+    "proposed_rate_usd": 88,
+    "rate_type": "hourly",
+    "status": "assigned",
+    "submission_date": "11/22/2022",
+    "portfolio_items": "porttitor id consequat in consequat ut nulla sed accumsan felis ut at dolor quis odio consequat varius",
+    "pitch": "nulla mollis molestie lorem quisque ut erat curabitur gravida nisi at nibh in hac",
+    "rate": 88,
+    "portfolio": [
+      "porttitor id consequat in consequat ut nulla sed accumsan felis ut at dolor quis odio consequat varius"
+    ],
+    "projectSeedId": 65,
+    "talentSeedId": 5,
+    "submittedAt": "2022-11-21T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "vulputate elementum nullam varius nulla facilisi cras non velit nec nisi",
+    "proposed_rate_usd": 72,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "4/25/2022",
+    "portfolio_items": "consectetuer eget rutrum at lorem integer tincidunt ante vel ipsum praesent",
+    "pitch": "vulputate elementum nullam varius nulla facilisi cras non velit nec nisi",
+    "rate": 72,
+    "portfolio": [
+      "consectetuer eget rutrum at lorem integer tincidunt ante vel ipsum praesent"
+    ],
+    "projectSeedId": 66,
+    "talentSeedId": 6,
+    "submittedAt": "2022-04-24T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "vel enim sit amet nunc viverra dapibus nulla suscipit ligula",
+    "proposed_rate_usd": 150,
+    "rate_type": "hourly",
+    "status": "assigned",
+    "submission_date": "11/3/2022",
+    "portfolio_items": "integer pede justo lacinia eget tincidunt eget tempus vel pede morbi porttitor lorem id ligula suspendisse ornare consequat lectus in",
+    "pitch": "vel enim sit amet nunc viverra dapibus nulla suscipit ligula",
+    "rate": 150,
+    "portfolio": [
+      "integer pede justo lacinia eget tincidunt eget tempus vel pede morbi porttitor lorem id ligula suspendisse ornare consequat lectus in"
+    ],
+    "projectSeedId": 67,
+    "talentSeedId": 7,
+    "submittedAt": "2022-11-02T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "vel est donec odio justo sollicitudin ut suscipit a feugiat",
+    "proposed_rate_usd": 39,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "4/22/2022",
+    "portfolio_items": "luctus et ultrices posuere cubilia curae donec pharetra magna vestibulum",
+    "pitch": "vel est donec odio justo sollicitudin ut suscipit a feugiat",
+    "rate": 39,
+    "portfolio": [
+      "luctus et ultrices posuere cubilia curae donec pharetra magna vestibulum"
+    ],
+    "projectSeedId": 68,
+    "talentSeedId": 8,
+    "submittedAt": "2022-04-21T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "tincidunt eu felis fusce posuere felis sed lacus morbi sem mauris laoreet ut rhoncus aliquet pulvinar",
+    "proposed_rate_usd": 72,
+    "rate_type": "hourly",
+    "status": "assigned",
+    "submission_date": "2/11/2022",
+    "portfolio_items": "est lacinia nisi venenatis tristique fusce congue diam id ornare imperdiet sapien urna pretium nisl ut volutpat sapien",
+    "pitch": "tincidunt eu felis fusce posuere felis sed lacus morbi sem mauris laoreet ut rhoncus aliquet pulvinar",
+    "rate": 72,
+    "portfolio": [
+      "est lacinia nisi venenatis tristique fusce congue diam id ornare imperdiet sapien urna pretium nisl ut volutpat sapien"
+    ],
+    "projectSeedId": 69,
+    "talentSeedId": 9,
+    "submittedAt": "2022-02-10T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "consequat lectus in est risus auctor sed tristique in tempus sit amet sem fusce",
+    "proposed_rate_usd": 72,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "11/24/2022",
+    "portfolio_items": "orci vehicula condimentum curabitur in libero ut massa volutpat convallis morbi odio odio elementum eu interdum eu tincidunt in leo",
+    "pitch": "consequat lectus in est risus auctor sed tristique in tempus sit amet sem fusce",
+    "rate": 72,
+    "portfolio": [
+      "orci vehicula condimentum curabitur in libero ut massa volutpat convallis morbi odio odio elementum eu interdum eu tincidunt in leo"
+    ],
+    "projectSeedId": 70,
+    "talentSeedId": 10,
+    "submittedAt": "2022-11-23T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "dignissim vestibulum vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae nulla dapibus dolor",
+    "proposed_rate_usd": 110,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "2/21/2022",
+    "portfolio_items": "luctus tincidunt nulla mollis molestie lorem quisque ut erat curabitur gravida nisi at nibh",
+    "pitch": "dignissim vestibulum vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae nulla dapibus dolor",
+    "rate": 110,
+    "portfolio": [
+      "luctus tincidunt nulla mollis molestie lorem quisque ut erat curabitur gravida nisi at nibh"
+    ],
+    "projectSeedId": 71,
+    "talentSeedId": 11,
+    "submittedAt": "2022-02-20T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "mattis pulvinar nulla pede ullamcorper augue a suscipit nulla elit ac nulla sed vel enim sit amet nunc viverra dapibus",
+    "proposed_rate_usd": 39,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "9/8/2022",
+    "portfolio_items": "cursus urna ut tellus nulla ut erat id mauris vulputate elementum nullam varius",
+    "pitch": "mattis pulvinar nulla pede ullamcorper augue a suscipit nulla elit ac nulla sed vel enim sit amet nunc viverra dapibus",
+    "rate": 39,
+    "portfolio": [
+      "cursus urna ut tellus nulla ut erat id mauris vulputate elementum nullam varius"
+    ],
+    "projectSeedId": 72,
+    "talentSeedId": 12,
+    "submittedAt": "2022-09-07T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "sollicitudin mi sit amet lobortis sapien sapien non mi integer ac neque duis bibendum",
+    "proposed_rate_usd": 105,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "2/12/2022",
+    "portfolio_items": "sit amet sem fusce consequat nulla nisl nunc nisl duis bibendum",
+    "pitch": "sollicitudin mi sit amet lobortis sapien sapien non mi integer ac neque duis bibendum",
+    "rate": 105,
+    "portfolio": [
+      "sit amet sem fusce consequat nulla nisl nunc nisl duis bibendum"
+    ],
+    "projectSeedId": 73,
+    "talentSeedId": 13,
+    "submittedAt": "2022-02-11T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "nibh ligula nec sem duis aliquam convallis nunc proin at turpis a pede posuere nonummy integer non velit donec",
+    "proposed_rate_usd": 124,
+    "rate_type": "hourly",
+    "status": "assigned",
+    "submission_date": "1/21/2022",
+    "portfolio_items": "ultrices mattis odio donec vitae nisi nam ultrices libero non",
+    "pitch": "nibh ligula nec sem duis aliquam convallis nunc proin at turpis a pede posuere nonummy integer non velit donec",
+    "rate": 124,
+    "portfolio": [
+      "ultrices mattis odio donec vitae nisi nam ultrices libero non"
+    ],
+    "projectSeedId": 74,
+    "talentSeedId": 14,
+    "submittedAt": "2022-01-20T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "odio donec vitae nisi nam ultrices libero non mattis pulvinar nulla pede ullamcorper augue a",
+    "proposed_rate_usd": 71,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "11/11/2022",
+    "portfolio_items": "at velit vivamus vel nulla eget eros elementum pellentesque quisque porta volutpat erat quisque erat eros viverra eget congue",
+    "pitch": "odio donec vitae nisi nam ultrices libero non mattis pulvinar nulla pede ullamcorper augue a",
+    "rate": 71,
+    "portfolio": [
+      "at velit vivamus vel nulla eget eros elementum pellentesque quisque porta volutpat erat quisque erat eros viverra eget congue"
+    ],
+    "projectSeedId": 75,
+    "talentSeedId": 15,
+    "submittedAt": "2022-11-10T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "volutpat convallis morbi odio odio elementum eu interdum eu tincidunt in leo maecenas pulvinar lobortis est phasellus sit",
+    "proposed_rate_usd": 79,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "8/6/2022",
+    "portfolio_items": "nulla integer pede justo lacinia eget tincidunt eget tempus vel pede morbi",
+    "pitch": "volutpat convallis morbi odio odio elementum eu interdum eu tincidunt in leo maecenas pulvinar lobortis est phasellus sit",
+    "rate": 79,
+    "portfolio": [
+      "nulla integer pede justo lacinia eget tincidunt eget tempus vel pede morbi"
+    ],
+    "projectSeedId": 76,
+    "talentSeedId": 16,
+    "submittedAt": "2022-08-05T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "non velit donec diam neque vestibulum eget vulputate ut ultrices vel augue vestibulum ante ipsum primis in",
+    "proposed_rate_usd": 33,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "2/11/2022",
+    "portfolio_items": "neque vestibulum eget vulputate ut ultrices vel augue vestibulum ante ipsum primis in faucibus",
+    "pitch": "non velit donec diam neque vestibulum eget vulputate ut ultrices vel augue vestibulum ante ipsum primis in",
+    "rate": 33,
+    "portfolio": [
+      "neque vestibulum eget vulputate ut ultrices vel augue vestibulum ante ipsum primis in faucibus"
+    ],
+    "projectSeedId": 77,
+    "talentSeedId": 17,
+    "submittedAt": "2022-02-10T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "porttitor lacus at turpis donec posuere metus vitae ipsum aliquam non mauris morbi non lectus aliquam sit",
+    "proposed_rate_usd": 128,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "9/18/2022",
+    "portfolio_items": "id consequat in consequat ut nulla sed accumsan felis ut at dolor quis odio consequat varius integer ac leo",
+    "pitch": "porttitor lacus at turpis donec posuere metus vitae ipsum aliquam non mauris morbi non lectus aliquam sit",
+    "rate": 128,
+    "portfolio": [
+      "id consequat in consequat ut nulla sed accumsan felis ut at dolor quis odio consequat varius integer ac leo"
+    ],
+    "projectSeedId": 78,
+    "talentSeedId": 18,
+    "submittedAt": "2022-09-17T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus et magnis",
+    "proposed_rate_usd": 76,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "6/30/2022",
+    "portfolio_items": "justo pellentesque viverra pede ac diam cras pellentesque volutpat dui maecenas tristique est et tempus semper est quam pharetra",
+    "pitch": "mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus et magnis",
+    "rate": 76,
+    "portfolio": [
+      "justo pellentesque viverra pede ac diam cras pellentesque volutpat dui maecenas tristique est et tempus semper est quam pharetra"
+    ],
+    "projectSeedId": 79,
+    "talentSeedId": 19,
+    "submittedAt": "2022-06-29T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "sociis natoque penatibus et magnis dis parturient montes nascetur ridiculus mus etiam vel augue vestibulum rutrum rutrum neque",
+    "proposed_rate_usd": 67,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "5/3/2022",
+    "portfolio_items": "sed tristique in tempus sit amet sem fusce consequat nulla nisl nunc nisl",
+    "pitch": "sociis natoque penatibus et magnis dis parturient montes nascetur ridiculus mus etiam vel augue vestibulum rutrum rutrum neque",
+    "rate": 67,
+    "portfolio": [
+      "sed tristique in tempus sit amet sem fusce consequat nulla nisl nunc nisl"
+    ],
+    "projectSeedId": 80,
+    "talentSeedId": 20,
+    "submittedAt": "2022-05-02T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "sollicitudin mi sit amet lobortis sapien sapien non mi integer ac neque duis bibendum morbi",
+    "proposed_rate_usd": 141,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "10/30/2022",
+    "portfolio_items": "praesent lectus vestibulum quam sapien varius ut blandit non interdum in ante vestibulum ante ipsum primis in faucibus",
+    "pitch": "sollicitudin mi sit amet lobortis sapien sapien non mi integer ac neque duis bibendum morbi",
+    "rate": 141,
+    "portfolio": [
+      "praesent lectus vestibulum quam sapien varius ut blandit non interdum in ante vestibulum ante ipsum primis in faucibus"
+    ],
+    "projectSeedId": 81,
+    "talentSeedId": 21,
+    "submittedAt": "2022-10-29T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "sapien iaculis congue vivamus metus arcu adipiscing molestie hendrerit at vulputate vitae nisl aenean lectus pellentesque",
+    "proposed_rate_usd": 142,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "8/24/2022",
+    "portfolio_items": "a libero nam dui proin leo odio porttitor id consequat in consequat ut nulla sed",
+    "pitch": "sapien iaculis congue vivamus metus arcu adipiscing molestie hendrerit at vulputate vitae nisl aenean lectus pellentesque",
+    "rate": 142,
+    "portfolio": [
+      "a libero nam dui proin leo odio porttitor id consequat in consequat ut nulla sed"
+    ],
+    "projectSeedId": 82,
+    "talentSeedId": 22,
+    "submittedAt": "2022-08-23T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "quam pharetra magna ac consequat metus sapien ut nunc vestibulum ante ipsum primis in faucibus orci",
+    "proposed_rate_usd": 45,
+    "rate_type": "hourly",
+    "status": "assigned",
+    "submission_date": "3/6/2022",
+    "portfolio_items": "purus phasellus in felis donec semper sapien a libero nam dui proin leo odio",
+    "pitch": "quam pharetra magna ac consequat metus sapien ut nunc vestibulum ante ipsum primis in faucibus orci",
+    "rate": 45,
+    "portfolio": [
+      "purus phasellus in felis donec semper sapien a libero nam dui proin leo odio"
+    ],
+    "projectSeedId": 83,
+    "talentSeedId": 23,
+    "submittedAt": "2022-03-05T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "aliquet massa id lobortis convallis tortor risus dapibus augue vel accumsan tellus nisi eu orci mauris lacinia sapien",
+    "proposed_rate_usd": 45,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "8/21/2022",
+    "portfolio_items": "ornare consequat lectus in est risus auctor sed tristique in tempus sit amet sem fusce consequat",
+    "pitch": "aliquet massa id lobortis convallis tortor risus dapibus augue vel accumsan tellus nisi eu orci mauris lacinia sapien",
+    "rate": 45,
+    "portfolio": [
+      "ornare consequat lectus in est risus auctor sed tristique in tempus sit amet sem fusce consequat"
+    ],
+    "projectSeedId": 84,
+    "talentSeedId": 24,
+    "submittedAt": "2022-08-20T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "tellus in sagittis dui vel nisl duis ac nibh fusce lacus purus",
+    "proposed_rate_usd": 41,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "7/29/2022",
+    "portfolio_items": "eget massa tempor convallis nulla neque libero convallis eget eleifend luctus ultricies eu nibh quisque id justo",
+    "pitch": "tellus in sagittis dui vel nisl duis ac nibh fusce lacus purus",
+    "rate": 41,
+    "portfolio": [
+      "eget massa tempor convallis nulla neque libero convallis eget eleifend luctus ultricies eu nibh quisque id justo"
+    ],
+    "projectSeedId": 85,
+    "talentSeedId": 25,
+    "submittedAt": "2022-07-28T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus et",
+    "proposed_rate_usd": 68,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "6/18/2022",
+    "portfolio_items": "nisl nunc rhoncus dui vel sem sed sagittis nam congue risus semper porta volutpat quam pede lobortis ligula",
+    "pitch": "magnis dis parturient montes nascetur ridiculus mus vivamus vestibulum sagittis sapien cum sociis natoque penatibus et",
+    "rate": 68,
+    "portfolio": [
+      "nisl nunc rhoncus dui vel sem sed sagittis nam congue risus semper porta volutpat quam pede lobortis ligula"
+    ],
+    "projectSeedId": 86,
+    "talentSeedId": 26,
+    "submittedAt": "2022-06-17T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "ultrices aliquet maecenas leo odio condimentum id luctus nec molestie sed justo pellentesque viverra pede ac diam cras pellentesque",
+    "proposed_rate_usd": 31,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "3/26/2022",
+    "portfolio_items": "in imperdiet et commodo vulputate justo in blandit ultrices enim lorem ipsum dolor",
+    "pitch": "ultrices aliquet maecenas leo odio condimentum id luctus nec molestie sed justo pellentesque viverra pede ac diam cras pellentesque",
+    "rate": 31,
+    "portfolio": [
+      "in imperdiet et commodo vulputate justo in blandit ultrices enim lorem ipsum dolor"
+    ],
+    "projectSeedId": 87,
+    "talentSeedId": 27,
+    "submittedAt": "2022-03-25T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "et ultrices posuere cubilia curae duis faucibus accumsan odio curabitur convallis duis consequat dui nec nisi volutpat eleifend donec ut",
+    "proposed_rate_usd": 113,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "12/25/2022",
+    "portfolio_items": "metus vitae ipsum aliquam non mauris morbi non lectus aliquam sit amet",
+    "pitch": "et ultrices posuere cubilia curae duis faucibus accumsan odio curabitur convallis duis consequat dui nec nisi volutpat eleifend donec ut",
+    "rate": 113,
+    "portfolio": [
+      "metus vitae ipsum aliquam non mauris morbi non lectus aliquam sit amet"
+    ],
+    "projectSeedId": 88,
+    "talentSeedId": 28,
+    "submittedAt": "2022-12-24T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "felis sed lacus morbi sem mauris laoreet ut rhoncus aliquet pulvinar sed nisl nunc rhoncus dui vel sem sed sagittis",
+    "proposed_rate_usd": 31,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "9/1/2022",
+    "portfolio_items": "ipsum praesent blandit lacinia erat vestibulum sed magna at nunc commodo placerat praesent blandit nam nulla integer",
+    "pitch": "felis sed lacus morbi sem mauris laoreet ut rhoncus aliquet pulvinar sed nisl nunc rhoncus dui vel sem sed sagittis",
+    "rate": 31,
+    "portfolio": [
+      "ipsum praesent blandit lacinia erat vestibulum sed magna at nunc commodo placerat praesent blandit nam nulla integer"
+    ],
+    "projectSeedId": 89,
+    "talentSeedId": 29,
+    "submittedAt": "2022-08-31T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "aliquet maecenas leo odio condimentum id luctus nec molestie sed justo pellentesque viverra pede ac diam cras",
+    "proposed_rate_usd": 62,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "4/18/2022",
+    "portfolio_items": "rhoncus mauris enim leo rhoncus sed vestibulum sit amet cursus",
+    "pitch": "aliquet maecenas leo odio condimentum id luctus nec molestie sed justo pellentesque viverra pede ac diam cras",
+    "rate": 62,
+    "portfolio": [
+      "rhoncus mauris enim leo rhoncus sed vestibulum sit amet cursus"
+    ],
+    "projectSeedId": 90,
+    "talentSeedId": 30,
+    "submittedAt": "2022-04-17T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "magna vulputate luctus cum sociis natoque penatibus et magnis dis parturient montes nascetur ridiculus",
+    "proposed_rate_usd": 110,
+    "rate_type": "fixed",
+    "status": "submitted",
+    "submission_date": "7/1/2022",
+    "portfolio_items": "cras pellentesque volutpat dui maecenas tristique est et tempus semper est quam pharetra magna ac consequat metus sapien ut nunc",
+    "pitch": "magna vulputate luctus cum sociis natoque penatibus et magnis dis parturient montes nascetur ridiculus",
+    "rate": 110,
+    "portfolio": [
+      "cras pellentesque volutpat dui maecenas tristique est et tempus semper est quam pharetra magna ac consequat metus sapien ut nunc"
+    ],
+    "projectSeedId": 91,
+    "talentSeedId": 31,
+    "submittedAt": "2022-06-30T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "cras non velit nec nisi vulputate nonummy maecenas tincidunt lacus at velit vivamus",
+    "proposed_rate_usd": 108,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "5/18/2022",
+    "portfolio_items": "suspendisse potenti cras in purus eu magna vulputate luctus cum sociis natoque",
+    "pitch": "cras non velit nec nisi vulputate nonummy maecenas tincidunt lacus at velit vivamus",
+    "rate": 108,
+    "portfolio": [
+      "suspendisse potenti cras in purus eu magna vulputate luctus cum sociis natoque"
+    ],
+    "projectSeedId": 92,
+    "talentSeedId": 32,
+    "submittedAt": "2022-05-17T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "sed lacus morbi sem mauris laoreet ut rhoncus aliquet pulvinar sed nisl",
+    "proposed_rate_usd": 87,
+    "rate_type": "hourly",
+    "status": "submitted",
+    "submission_date": "2/9/2022",
+    "portfolio_items": "in purus eu magna vulputate luctus cum sociis natoque penatibus et magnis dis parturient montes nascetur",
+    "pitch": "sed lacus morbi sem mauris laoreet ut rhoncus aliquet pulvinar sed nisl",
+    "rate": 87,
+    "portfolio": [
+      "in purus eu magna vulputate luctus cum sociis natoque penatibus et magnis dis parturient montes nascetur"
+    ],
+    "projectSeedId": 93,
+    "talentSeedId": 33,
+    "submittedAt": "2022-02-08T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "quisque erat eros viverra eget congue eget semper rutrum nulla nunc purus",
+    "proposed_rate_usd": 93,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "5/23/2022",
+    "portfolio_items": "phasellus sit amet erat nulla tempus vivamus in felis eu",
+    "pitch": "quisque erat eros viverra eget congue eget semper rutrum nulla nunc purus",
+    "rate": 93,
+    "portfolio": [
+      "phasellus sit amet erat nulla tempus vivamus in felis eu"
+    ],
+    "projectSeedId": 94,
+    "talentSeedId": 34,
+    "submittedAt": "2022-05-22T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "non quam nec dui luctus rutrum nulla tellus in sagittis dui",
+    "proposed_rate_usd": 36,
+    "rate_type": "fixed",
+    "status": "rejected",
+    "submission_date": "7/5/2022",
+    "portfolio_items": "morbi porttitor lorem id ligula suspendisse ornare consequat lectus in est risus auctor sed tristique in tempus sit amet sem",
+    "pitch": "non quam nec dui luctus rutrum nulla tellus in sagittis dui",
+    "rate": 36,
+    "portfolio": [
+      "morbi porttitor lorem id ligula suspendisse ornare consequat lectus in est risus auctor sed tristique in tempus sit amet sem"
+    ],
+    "projectSeedId": 95,
+    "talentSeedId": 35,
+    "submittedAt": "2022-07-04T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "quam fringilla rhoncus mauris enim leo rhoncus sed vestibulum sit amet cursus id turpis integer aliquet massa id",
+    "proposed_rate_usd": 131,
+    "rate_type": "fixed",
+    "status": "assigned",
+    "submission_date": "8/31/2022",
+    "portfolio_items": "eu nibh quisque id justo sit amet sapien dignissim vestibulum vestibulum",
+    "pitch": "quam fringilla rhoncus mauris enim leo rhoncus sed vestibulum sit amet cursus id turpis integer aliquet massa id",
+    "rate": 131,
+    "portfolio": [
+      "eu nibh quisque id justo sit amet sapien dignissim vestibulum vestibulum"
+    ],
+    "projectSeedId": 96,
+    "talentSeedId": 36,
+    "submittedAt": "2022-08-30T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "in consequat ut nulla sed accumsan felis ut at dolor quis odio consequat varius integer",
+    "proposed_rate_usd": 109,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "11/9/2022",
+    "portfolio_items": "sapien iaculis congue vivamus metus arcu adipiscing molestie hendrerit at vulputate vitae nisl aenean lectus pellentesque eget nunc donec quis",
+    "pitch": "in consequat ut nulla sed accumsan felis ut at dolor quis odio consequat varius integer",
+    "rate": 109,
+    "portfolio": [
+      "sapien iaculis congue vivamus metus arcu adipiscing molestie hendrerit at vulputate vitae nisl aenean lectus pellentesque eget nunc donec quis"
+    ],
+    "projectSeedId": 97,
+    "talentSeedId": 37,
+    "submittedAt": "2022-11-08T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "scelerisque quam turpis adipiscing lorem vitae mattis nibh ligula nec",
+    "proposed_rate_usd": 54,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "12/16/2022",
+    "portfolio_items": "vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere",
+    "pitch": "scelerisque quam turpis adipiscing lorem vitae mattis nibh ligula nec",
+    "rate": 54,
+    "portfolio": [
+      "vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere"
+    ],
+    "projectSeedId": 98,
+    "talentSeedId": 38,
+    "submittedAt": "2022-12-15T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "mauris laoreet ut rhoncus aliquet pulvinar sed nisl nunc rhoncus dui vel sem",
+    "proposed_rate_usd": 99,
+    "rate_type": "hourly",
+    "status": "rejected",
+    "submission_date": "5/18/2022",
+    "portfolio_items": "congue elementum in hac habitasse platea dictumst morbi vestibulum velit id pretium iaculis diam erat fermentum",
+    "pitch": "mauris laoreet ut rhoncus aliquet pulvinar sed nisl nunc rhoncus dui vel sem",
+    "rate": 99,
+    "portfolio": [
+      "congue elementum in hac habitasse platea dictumst morbi vestibulum velit id pretium iaculis diam erat fermentum"
+    ],
+    "projectSeedId": 99,
+    "talentSeedId": 39,
+    "submittedAt": "2022-05-17T18:30:00.000Z"
+  },
+  {
+    "pitch_message": "primis in faucibus orci luctus et ultrices posuere cubilia curae duis faucibus accumsan odio",
+    "proposed_rate_usd": 59,
+    "rate_type": "hourly",
+    "status": "assigned",
+    "submission_date": "5/15/2022",
+    "portfolio_items": "sollicitudin ut suscipit a feugiat et eros vestibulum ac est",
+    "pitch": "primis in faucibus orci luctus et ultrices posuere cubilia curae duis faucibus accumsan odio",
+    "rate": 59,
+    "portfolio": [
+      "sollicitudin ut suscipit a feugiat et eros vestibulum ac est"
+    ],
+    "projectSeedId": 100,
+    "talentSeedId": 40,
+    "submittedAt": "2022-05-14T18:30:00.000Z"
+  }
+]

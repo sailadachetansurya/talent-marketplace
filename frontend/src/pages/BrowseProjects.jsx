@@ -17,11 +17,12 @@ function BrowseProjects() {
 	const [showLocationPrompt, setShowLocationPrompt] = useState(false);
 	const [manualLocation, setManualLocation] = useState({ lat: '', lng: '' });
 
-	const runSearch = async (searchQuery) => {
+	const runSearch = async (searchQuery = query) => {
 		setError('');
 		try {
+			const normalizedQuery = typeof searchQuery === 'string' ? searchQuery : query;
 			const response = await projectsAPI.search({
-				q: searchQuery,
+				q: normalizedQuery,
 				location: locationMode,
 				lat: coordinates.lat,
 				lng: coordinates.lng
@@ -69,10 +70,17 @@ function BrowseProjects() {
 	};
 
 	useEffect(() => {
-		if (!query) {
-			loadNearby(coordinates);
+		if (query) {
+			return;
 		}
-	}, [coordinates.lat, coordinates.lng, query]);
+
+		if (locationMode === 'nearby') {
+			loadNearby(coordinates);
+			return;
+		}
+
+		runSearch('');
+	}, [coordinates.lat, coordinates.lng, query, locationMode]);
 
 	const handleUseCurrentLocation = () => {
 		if (navigator.geolocation) {
@@ -192,7 +200,7 @@ function BrowseProjects() {
 						</div>
 
 						<div className="field" style={{ marginTop: '1rem' }}>
-							<button type="button" onClick={runSearch} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem' }}>
+							<button type="button" onClick={() => runSearch(query)} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem' }}>
 								<Search size={16} /> Apply Filters
 							</button>
 							<button type="button" onClick={() => loadNearby()} className="btn-secondary" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem', padding: '0.85rem' }}>
