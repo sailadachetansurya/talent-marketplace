@@ -10,7 +10,13 @@ const registerUser = async ({
   email,
   role = 'client',
   password = 'Secret123!',
-  location = { lat: 12.9716, lng: 77.5946 }
+  location = {
+    city: 'Bengaluru',
+    state: 'KA',
+    country: 'India',
+    lat: 12.9716,
+    lng: 77.5946
+  }
 }) => {
   const response = await request(app)
     .post('/api/auth/register')
@@ -73,6 +79,7 @@ describe('Projects API', () => {
     expect(response.body.project.title).toBe(payload.title);
     expect(response.body.project.location.type).toBe('Point');
     expect(response.body.project.location.coordinates).toEqual([77.6001, 12.9701]);
+    expect(response.body.project.location.city).toBe('Bengaluru');
   });
 
   test('GET /api/projects/my-projects returns only authenticated user projects', async () => {
@@ -141,6 +148,7 @@ describe('Projects API', () => {
     expect(response.body.projects).toHaveLength(2);
     expect(response.body.projects[0].title).toBe('Near Project');
     expect(response.body.projects[0].distanceKm).toBeLessThanOrEqual(response.body.projects[1].distanceKm);
+    expect(response.body.projects[0].location.city).toBe('Bengaluru');
   });
 
   test('GET /api/projects/search?q=python returns only matching skill projects', async () => {

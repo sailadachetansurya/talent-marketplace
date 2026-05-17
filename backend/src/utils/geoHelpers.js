@@ -39,6 +39,34 @@ const getPointFromBodyOrUser = (requestBodyLocation, userLocation) => {
 	return null;
 };
 
+const normalizeLocationDetails = (location = {}, fallbackLocation = {}) => {
+	const source = location && typeof location === 'object' ? location : {};
+	const fallback = fallbackLocation && typeof fallbackLocation === 'object' ? fallbackLocation : {};
+	const sourceCoordinates = Array.isArray(source.coordinates) && source.coordinates.length === 2
+		? [toNumber(source.coordinates[0]), toNumber(source.coordinates[1])]
+		: [null, null];
+	const fallbackCoordinates = Array.isArray(fallback.coordinates) && fallback.coordinates.length === 2
+		? [toNumber(fallback.coordinates[0]), toNumber(fallback.coordinates[1])]
+		: [null, null];
+
+	const longitude = toNumber(source.lng ?? source.longitude ?? sourceCoordinates[0] ?? fallback.lng ?? fallback.longitude ?? fallbackCoordinates[0]);
+	const latitude = toNumber(source.lat ?? source.latitude ?? sourceCoordinates[1] ?? fallback.lat ?? fallback.latitude ?? fallbackCoordinates[1]);
+
+	if (longitude === null || latitude === null) {
+		return null;
+	}
+
+	return {
+		city: String(source.city ?? fallback.city ?? '').trim(),
+		state: String(source.state ?? fallback.state ?? '').trim(),
+		country: String(source.country ?? fallback.country ?? '').trim(),
+		latitude,
+		longitude,
+		type: 'Point',
+		coordinates: [longitude, latitude]
+	};
+};
+
 const toRadians = (degrees) => (degrees * Math.PI) / 180;
 
 const haversineDistanceKm = (from, to) => {
@@ -60,5 +88,6 @@ const haversineDistanceKm = (from, to) => {
 module.exports = {
 	parseCoordinates,
 	getPointFromBodyOrUser,
+	normalizeLocationDetails,
 	haversineDistanceKm
 };

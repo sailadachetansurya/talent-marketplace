@@ -229,7 +229,7 @@ function BrowseProjects() {
 					<div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
 						<h2 style={{ margin: 0 }}>{projects.length} Results Found</h2>
 					</div>
-					<NearbyProjectsList projects={projects} />
+					<NearbyProjectsList projects={projects} viewerCoordinates={[coordinates.lng, coordinates.lat]} />
 				</section>
 			</div>
 		</main>

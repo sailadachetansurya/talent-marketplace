@@ -7,6 +7,11 @@ const projectSchema = new mongoose.Schema({
   budget: { type: Number, required: true },
   deadline: { type: Date, required: true },
   location: {
+    city: { type: String, default: '' },
+    state: { type: String, default: '' },
+    country: { type: String, default: '' },
+    latitude: { type: Number, default: 0 },
+    longitude: { type: Number, default: 0 },
     type: { type: String, default: 'Point' },
     coordinates: { type: [Number], required: true }
   },

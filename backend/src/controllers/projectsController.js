@@ -2,7 +2,7 @@ const mongoose = require('mongoose');
 const Project = require('../models/Project');
 const Proposal = require('../models/Proposal');
 const User = require('../models/User');
-const { parseCoordinates, getPointFromBodyOrUser, haversineDistanceKm } = require('../utils/geoHelpers');
+const { parseCoordinates, normalizeLocationDetails, haversineDistanceKm } = require('../utils/geoHelpers');
 const {
 	toTrimmedString,
 	sanitizeSearchQuery,
@@ -15,6 +15,32 @@ const withProjectAlias = (project) => ({
 	...project,
 	projectId: String(project?._id || project?.projectId || '')
 });
+
+const buildProjectResponse = (project, distanceKm = null) => {
+	const normalizedLocation = normalizeLocationDetails(project?.location, project?.location) || {
+		city: '',
+		state: '',
+		country: '',
+		latitude: 0,
+		longitude: 0,
+		type: 'Point',
+		coordinates: [0, 0]
+	};
+
+	return {
+		...withProjectAlias(project),
+		location: normalizedLocation,
+		distanceKm
+	};
+};
+
+const calculateDistanceKm = (viewerCoords, projectLocation) => {
+	if (!viewerCoords || !projectLocation?.coordinates || projectLocation.coordinates.length !== 2) {
+		return null;
+	}
+
+	return Number(haversineDistanceKm(viewerCoords, projectLocation.coordinates).toFixed(2));
+};
 
 const withProposalAlias = (proposal) => ({
 	...proposal,
@@ -42,8 +68,8 @@ exports.createProject = async (req, res) => {
 			return res.status(400).json({ error: 'title, description, budget and deadline are required' });
 		}
 
-		const projectPoint = getPointFromBodyOrUser(location, req.user?.location);
-		if (!projectPoint) {
+		const projectLocation = normalizeLocationDetails(location, req.user?.location);
+		if (!projectLocation) {
 			return res.status(400).json({ error: 'Valid location is required (lng/lat)' });
 		}
 
@@ -53,12 +79,12 @@ exports.createProject = async (req, res) => {
 			skills: normalizedSkills,
 			budget: budgetNumber,
 			deadline: deadlineDate,
-			location: projectPoint,
+			location: projectLocation,
 			clientId: req.user._id,
 			status: 'open'
 		});
 
-		return res.status(201).json({ project: withProjectAlias(project.toObject()) });
+		return res.status(201).json({ project: buildProjectResponse(project.toObject()) });
 	} catch (error) {
 		return res.status(400).json({ error: error.message });
 	}
@@ -75,6 +101,7 @@ exports.getMyProjects = async (req, res) => {
 		const normalizedProjects = projects.map((project) => ({
 			...project,
 			projectId: String(project._id),
+			location: normalizeLocationDetails(project.location, project.location) || project.location,
 			status: project.status || 'open'
 		}));
 
@@ -105,9 +132,7 @@ exports.getNearbyProjects = async (req, res) => {
 
 		return res.json({
 			projects: projects.map((project) => ({
-				...project,
-				projectId: String(project._id),
-				distanceKm: Number((project.distanceMeters / 1000).toFixed(2))
+				...buildProjectResponse(project, Number((project.distanceMeters / 1000).toFixed(2)))
 			}))
 		});
 	} catch (error) {
@@ -161,15 +186,20 @@ exports.searchProjects = async (req, res) => {
 
 			return res.json({
 				projects: filteredProjects.map((project) => ({
-					...project,
-					projectId: String(project._id),
-					distanceKm: Number((project.distanceMeters / 1000).toFixed(2))
+					...buildProjectResponse(project, Number((project.distanceMeters / 1000).toFixed(2)))
 				}))
 			});
 		}
 
 		const projects = await Project.find({}).sort({ createdAt: -1 }).lean();
-		return res.json({ projects: projects.filter(matchesQuery).map(withProjectAlias) });
+		return res.json({
+			projects: projects
+				.filter(matchesQuery)
+				.map((project) => {
+					const viewerCoords = parseCoordinates(req.query);
+					return buildProjectResponse(project, calculateDistanceKm(viewerCoords, project.location));
+				})
+		});
 	} catch (error) {
 		return res.status(500).json({ error: error.message });
 	}
@@ -199,10 +229,7 @@ exports.getProjectById = async (req, res) => {
 		}
 
 		return res.json({
-			project: {
-				...withProjectAlias(project),
-				distanceKm
-			}
+			project: buildProjectResponse(project, distanceKm)
 		});
 	} catch (error) {
 		return res.status(500).json({ error: error.message });
